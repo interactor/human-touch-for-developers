@@ -23,6 +23,26 @@
 
 Winograd·Flores 『Understanding Computers and Cognition』의 language/action 관련 선별 챕터와 Lucy Suchman의 The Coordinator 비판을 짝지어 읽는다. 약속 구조를 설계하는 렌즈와 그 한계를 함께 얻는다. 2주차에는 개요로 짧게 연다.
 
+## 최근 HCI 연구 (선별·토론용)
+
+화면을 만드는 사람에서 위임을 설계하는 사람으로 전제가 옮겨 가면서, 기초 렌즈 위에 얹는 최근 연구다. 전문 완독 부담으로 얹지 않는다. 각자 관심 있는 한 편을 골라 선별해 읽고, 아래 질문을 들고 세션에서 토론한다.
+
+- **Amershi et al., “Guidelines for Human-AI Interaction” (CHI 2019)** — AI가 틀릴 수 있을 때 상호작용은 무엇을 알려주고, 사용자가 어떻게 바로잡을 수 있게 해야 하는가?
+- **He, Demartini & Gadiraju, “Plan-Then-Execute: An Empirical Study of User Trust and Team Performance When Using LLM Agents As A Daily Assistant” (CHI 2025)** — 실행 전에 계획을 먼저 보여주면 신뢰와 성과는 어떻게 달라지며, 감독 지점은 어디에 둬야 하는가?
+- **Russell, “The Challenges of Synthetic Users in UX Research” (ACM Interactions, 2025)** — 합성 사용자는 실제 사용자 조사를 어디까지 대신할 수 있고, 어디서부터 증거가 되지 못하는가?
+- **Yoo et al., “More-Than-Human Perspectives and Values in Human-Computer Interaction” (CHI EA 2023)** — 설계의 이해관계자를 인간 너머로 넓히면 무엇을 다르게 결정하게 되는가?
+- **Xu & Ge, “AI as a Child of Mother Earth: Regrounding Human-AI Interaction in Ecological Thinking” (CHI EA 2024)** — AI를 생태계 안에 있는 존재로 보면 책임과 돌봄의 범위는 어떻게 달라지는가?
+
+## 몸과 환경으로 넓히는 인지 — 4E 인지 (선별·토론용)
+
+인지 렌즈가 머리 안의 개인 판단에만 머물지 않게 교정하는 자료다. 인지는 몸에 체화되고(embodied), 환경에 놓이며(embedded), 행동으로 만들어지고(enactive), 도구로 확장된다(extended). 완독이 아니라 선별·토론용이며, 예측 처리(predictive processing)는 확정된 교리로 받아들이기보다 토론 렌즈로만 조심스럽게 다룬다.
+
+- **Clark & Chalmers, “The Extended Mind” (1998)** — 도구와 AI는 어디서부터 내 사고의 일부이며, 그 경계가 책임 설계를 어떻게 바꾸는가?
+- **Hutchins, 『Cognition in the Wild』** — 판단은 한 사람의 머리가 아니라 사람·도구·환경의 체계에서 어떻게 일어나는가?
+- **Dourish, 『Where the Action Is』** — 상호작용의 의미는 화면이 아니라 몸과 상황이 만나는 자리에서 어떻게 만들어지는가?
+- **Kirsh, “Embodied cognition and the magical future of interaction design” (2013)** — 몸과 환경을 사고의 자원으로 설계하면 무엇이 달라지고, 과장된 약속은 무엇인가?
+- **Gibson, 『The Ecological Approach to Visual Perception』** — 사용자는 화면을 해석하는가, 환경이 제공하는 행동 가능성을 직접 지각하는가?
+
 ## 선별 챕터·참고 도서 (필수 아님, 관심 있는 주에만)
 
 - **도널드 노먼 『디자인 오브 에브리데이 씽즈』** — 2주차의 중심 텍스트. 개념 모델·시스템 이미지, 어포던스·시그니파이어·피드백·매핑, 일곱 단계, slip/mistake, 감성 디자인을 선별해 읽는다. Nielsen 휴리스틱은 실습 점검표로만 쓴다.
