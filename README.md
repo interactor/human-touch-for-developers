@@ -103,8 +103,37 @@ Dan Maccarone의 “Human-led is a losing brand”가 짚듯, 누구나 같은 A
 
 과제 형식은 think first 메모 → 실행 또는 AI 산출물 → redline → 결정 로그 → 실행 증거다. 이 다섯 조각이 매주 쌓이면 캡스톤은 새로 만드는 발표가 아니라 12주의 판단 기록을 정리하는 일이 된다.
 
+## Skill Set — 각자의 AI로 공부하기
+
+각자 AI와 공부하는 세상에서 교안은 자료 묶음이 아니라, 각자의 AI가 학습을 운영하는 절차여야 한다. 그래서 이 커리큘럼은 Agent Skills 형식의 스킬 세트로도 구성돼 있다. 각 스킬은 학습자의 AI에게 무엇을 가르치고 어떻게 가르칠지를 지시한다. 답을 먼저 주지 않고, 진단하고, 질문하고, 인출하게 하고, 증거 산출물이 있어야 다음으로 넘어간다.
+
+```
+skills/
+  tutor-protocol/              # 모든 스킬 공통: 진단, 힌트 사다리, 증거 로그, 난이도 조절
+  fast-thinking-slow-judgment/ # 1주 Kahneman: 빠른 생각, 느린 판단
+  conceptual-models/           # 2주 Norman: 개념 모델과 오류
+  user-interviews/             # 3–4주 인터뷰와 합성
+  discovery-habits/            # 5–6·8주 성과, 기회-솔루션 트리, 가정 실험
+  conversation-action/         # language/action: speech act와 약속 지도
+  positioning/                 # 9주 포지셔닝
+  brand-judgment/              # 10주 정답이 없는 선택
+  capstone-evidence/           # 11–12주 증거로 발표하기
+learner-state/                 # 각자의 AI가 유지하는 진도·증거·복습 상태 양식
+```
+
+사용법은 이렇다.
+
+1. 저장소를 클론하고, 자기 AI에게 먼저 [skills/tutor-protocol](skills/tutor-protocol/SKILL.md)을 읽힌다.
+2. [skills/README.md](skills/README.md)의 순서대로 한 번에 하나의 스킬을 연다. 진도는 날짜가 아니라 증거 게이트 통과가 정한다.
+3. [learner-state](learner-state/README.md) 양식으로 진도·증거·복습 일정을 자기 AI가 유지하게 한다. 학습 상태는 학습자 소유이며 기본값으로 공개 커밋하지 않는다.
+4. 사람과 모이는 세션에서는 지식 전달을 하지 않는다. 비평, 취향의 비교, 약속의 주체를 따지는 토론, 실제 결정처럼 AI가 대신할 수 없는 것만 한다.
+
+설계 원칙은 학습과학에 기대어 있다. 인출 연습과 분산 연습, 바람직한 어려움, 의도적 수련, 거꾸로 설계(원하는 결과 → 증거 → 학습 계획), 그리고 가드레일 없는 AI가 학습을 해친다는 증거까지. competent한 설명은 AI가 공짜로 준다. 교안의 일은 그 설명을 판단의 훈련으로 바꾸는 절차를 제공하는 것이다.
+
 ## 문서 안내
 
+- [skills/README.md](skills/README.md) — 스킬 세트 인덱스, 순서와 증거 게이트
+- [learner-state/README.md](learner-state/README.md) — 학습 상태 유지 방식과 양식
 - [curriculum.md](curriculum.md) — 12주 주차별 상세 실행 계획
 - [modules.md](modules.md) — language/action 시그니처 모듈, Double Diamond 단계별 증거 기준, 『함께 자라기』 스레드, 판단력·취향 훈련 장치
 - [templates.md](templates.md) — 인터뷰 가이드부터 약속 지도까지 복사해서 쓰는 템플릿
