@@ -52,7 +52,7 @@
 | 자료 | 난이도 | 왜 읽나 · 어떤 결정에 도움이 되나 | 언제 |
 |---|---|---|---|
 | Winograd·Flores 『Understanding Computers and Cognition』 중 language/action 부분만 | 어려움 | 요청, 약속, 완료 보고를 나눠 봐서, 누가 무엇을 책임지는지 정할 수 있습니다. | 2주에 짧게, 7주에 집중 |
-| Lucy Suchman의 The Coordinator 비판 | 어려움 | 약속을 정해 두는 방식의 한계를 알아서, 실제 상황에서 어긋날 때 어떻게 고칠지 생각할 수 있습니다. | 7주 |
+| Lucy Suchman, [“Do Categories Have Politics? The language/action perspective reconsidered”](https://www.lri.fr/~mbl/ENS/CSCW/2012/papers/Suchman-JCSCW94.pdf) (CSCW 1994) | 어려움 | 약속을 정해 두는 방식의 한계를 알아서, 실제 상황에서 어긋날 때 어떻게 고칠지 생각할 수 있습니다. | 7주 |
 
 어려우면 용어집의 “말과 약속” 부분부터 읽으세요.
 
@@ -60,20 +60,20 @@
 
 필수가 아닙니다. 관심 있는 것 하나만 골라 읽어도 됩니다.
 
-- **쉬움** — Amershi et al., “Guidelines for Human-AI Interaction” (CHI 2019): AI가 틀릴 수 있을 때 무엇을 알려 주고, 사용자가 어떻게 고칠 수 있게 할지 정하는 데 도움이 됩니다.
-- **보통** — He, Demartini & Gadiraju, “Plan-Then-Execute: An Empirical Study of User Trust and Team Performance When Using LLM Agents As A Daily Assistant” (CHI 2025): AI가 일하기 전에 계획을 먼저 보여 줄지, 어디서 사람이 확인할지 정하는 데 도움이 됩니다.
-- **보통** — Russell, “The Challenges of Synthetic Users in UX Research” (ACM Interactions, 2025): AI가 만든 가상의 사용자 답을 어디까지 믿을지 정하는 데 도움이 됩니다.
-- **어려움** — Yoo et al., “More-Than-Human Perspectives and Values in Human-Computer Interaction” (CHI EA 2023): 사람만이 아니라 환경과 동물까지 생각하면 어떤 결정을 바꾸게 되는지 살펴볼 수 있습니다.
-- **어려움** — Xu & Ge, “AI as a Child of Mother Earth: Regrounding Human-AI Interaction in Ecological Thinking” (CHI EA 2024): AI를 생태계 안에 있는 존재로 보면 책임의 범위를 어디까지 넓힐지 생각할 수 있습니다.
+- **쉬움** — Amershi et al., [“Guidelines for Human-AI Interaction”](https://doi.org/10.1145/3290605.3300233) (CHI 2019): AI가 틀릴 수 있을 때 무엇을 알려 주고, 사용자가 어떻게 고칠 수 있게 할지 정하는 데 도움이 됩니다.
+- **보통** — He, Demartini & Gadiraju, [“Plan-Then-Execute: An Empirical Study of User Trust and Team Performance When Using LLM Agents As A Daily Assistant”](https://doi.org/10.1145/3706598.3713218) (CHI 2025, [arXiv 공개본](https://arxiv.org/abs/2502.01390)): AI가 일하기 전에 계획을 먼저 보여 줄지, 어디서 사람이 확인할지 정하는 데 도움이 됩니다.
+- **보통** — Russell, [“The Challenges of Synthetic Users in UX Research”](https://interactions.acm.org/archive/view/january-february-2026/the-challenges-of-synthetic-users-in-ux-research) (ACM Interactions): AI가 만든 가상의 사용자 답을 어디까지 믿을지 정하는 데 도움이 됩니다.
+- **어려움** — Yoo et al., [“More-Than-Human Perspectives and Values in Human-Computer Interaction”](https://doi.org/10.1145/3544549.3583174) (CHI EA 2023): 사람만이 아니라 환경과 동물까지 생각하면 어떤 결정을 바꾸게 되는지 살펴볼 수 있습니다.
+- **어려움** — Xu & Ge, [“AI as a Child of Mother Earth: Regrounding Human-AI Interaction in Ecological Thinking”](https://doi.org/10.1145/3613905.3644065) (CHI EA 2024, [arXiv 공개본](https://arxiv.org/abs/2403.06943)): AI를 생태계 안에 있는 존재로 보면 책임의 범위를 어디까지 넓힐지 생각할 수 있습니다.
 
 ## 몸과 환경으로 생각 넓히기
 
 생각은 머리 안에만 있지 않습니다. 몸, 주변 환경, 행동, 도구와 함께 일어납니다(4E 인지). 아래 자료는 나중에 읽어도 됩니다.
 
-- **어려움** — Clark & Chalmers, “The Extended Mind” (1998): 노트와 AI를 어디서부터 내 생각의 일부로 볼지, 책임을 어떻게 나눌지 생각할 수 있습니다.
+- **어려움** — Clark & Chalmers, [“The Extended Mind”](https://doi.org/10.1093/analys/58.1.7) (Analysis, 1998): 노트와 AI를 어디서부터 내 생각의 일부로 볼지, 책임을 어떻게 나눌지 생각할 수 있습니다.
 - **어려움** — Hutchins, 『Cognition in the Wild』: 판단이 한 사람이 아니라 사람, 도구, 환경이 함께 만드는 일임을 볼 수 있습니다.
 - **어려움** — Dourish, 『Where the Action Is』: 화면만이 아니라 몸과 상황이 만나는 자리에서 의미가 생긴다는 것을 볼 수 있습니다.
-- **보통** — Kirsh, “Embodied cognition and the magical future of interaction design” (2013): 몸과 환경을 생각의 도구로 쓰면 무엇이 달라지는지, 과장된 약속은 무엇인지 가릴 수 있습니다.
+- **보통** — Kirsh, [“Embodied cognition and the magical future of interaction design”](https://doi.org/10.1145/2442106.2442109) (ACM TOCHI, 2013): 몸과 환경을 생각의 도구로 쓰면 무엇이 달라지는지, 과장된 약속은 무엇인지 가릴 수 있습니다.
 - **어려움** — Gibson, 『The Ecological Approach to Visual Perception』: 사람이 화면을 해석하는지, 환경이 알려 주는 행동을 바로 알아보는지 생각할 수 있습니다.
 
 ## 골라 읽는 책
@@ -101,13 +101,3 @@
 | April Dunford 인터뷰, “Why Great Products Get Ignored” (영상) — https://www.youtube.com/watch?v=f3STTSAqp3Q | 보통 | 좋은 제품이 왜 무시되는지 알고, 어떤 비교 속에서 보여 줄지 정할 수 있습니다. | 약 30분 |
 | 현대카드 DIVE, “1강. Sales vs Marketing vs Branding — 정태영” (영상) — https://www.youtube.com/watch?v=S6J8texGR0U | 보통 | 브랜드의 성격과 말투를 어떻게 한결같이 지킬지 정할 수 있습니다. | 약 30분 |
 | 브런치, “기획자/PO/PM을 위한 자료, 이거면 됩니다” (글) — https://brunch.co.kr/@dldydwo815/10 | 쉬움 | 공부가 끝난 뒤 더 찾을 자료를 어디서 시작할지 정할 수 있습니다. | 훑기 15분 |
-
-## 책을 구하는 법
-
-전부 살 필요는 없습니다.
-
-- **사서 읽을 책:** 얇고, 밑줄을 긋고, 다시 펼칠 책만 사세요. 『엄마 테스트』와 『함께 자라기』가 그 후보입니다.
-- **함께 볼 책:** 같이 공부하는 사람들과 한 세트를 나눠 봐도 됩니다.
-- **빌려 볼 책:** 필요한 부분만 읽는 책은 도서관이나 전자책으로 충분합니다.
-
-다시 펼칠 책만 사고, 나머지는 빌리거나 나눠 봅니다.
