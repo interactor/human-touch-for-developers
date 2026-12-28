@@ -1,6 +1,6 @@
 ---
 name: positioning
-description: "읽은 제품의 자리 잡기(positioning)를 내 제품에 적용해 체득하게 돕는 연습 도우미 스킬. 먼저 curriculum 9주차, modules 확장 모듈 4, reading-list의 Obviously Awesome 부분을 읽고 온 뒤 쓴다. 동네 가게 같은 일상 장면에서 시작해, 우리 제품이 없으면 고객이 무엇을 쓰는지부터 차례로 정리해 소개 한 문장을 만든다. 트리거 키워드 — 포지셔닝, 경쟁 대안, 차별 가치, 시장 범주, 카테고리, 왜 우리인가, 제품 소개 문장, 맥락 설정, positioning, competitive alternatives, differentiated value."
+description: "읽은 제품의 자리 잡기(positioning)를 내 제품에 적용해 체득하게 돕는 연습 도우미 스킬. 먼저 curriculum 9주차, modules 확장 모듈 4, reading-list의 Obviously Awesome 부분을 읽고 온 뒤 쓴다. 동네 가게 같은 일상 장면에서 시작해, 우리 제품이 없으면 고객이 무엇을 쓰는지부터 차례로 정리해 소개 한 문장을 만든다. 트리거 키워드 — 포지셔닝, 경쟁 대안, 차별 가치, 시장 범주, 카테고리, 왜 우리인가, 제품 소개 문장, 맥락 설정, 정신적 가용성, 구별 요소, positioning, competitive alternatives, differentiated value, mental availability, distinctive brand assets."
 license: CC-BY-4.0
 ---
 
@@ -201,6 +201,14 @@ value)입니다.
 되풀이할 수 있나요? 못 하면 어느 요소가 흐린지 학습자가
 지목합니다.
 
+마지막으로 기억되는 법을 묻습니다. 고객이 이 제품을
+떠올려야 하는 순간은 언제인가요? 그 순간에 떠오르는 정도가
+정신적 가용성(mental availability)입니다. 이름이 없어도
+우리 것임을 알아보게 하는 단서, 로고와 색, 말투, 소리 같은
+구별 요소(distinctive brand assets)는 무엇인가요? 남과
+다르게 보이는 이유와 한눈에 알아보는 단서는 다른 일이니
+나눠 적게 하세요. 단서가 없으면 없다고 적는 것도 진단입니다.
+
 ### 8단계. 마무리 (5분)
 
 물으세요. 오늘 계획대로 됐나요? 가장 약한 고리는 어디인가요?
@@ -254,6 +262,7 @@ value)입니다.
 - [ ] 버린 종류, 버린 대상과 그 이유를 적은 결정 기록
   한 줄 ([../../templates.md](../../templates.md) 템플릿 G).
 - [ ] 증거가 없는 주장 목록과, 그것을 확인할 다음 행동 1개.
+- [ ] 떠오르는 상황 한 줄과 구별 요소 목록(없으면 “없음” 표시).
 
 못 통과하면 같은 단계를 다른 실제 사례로 다시 연습하세요.
 설명 반복이 아니라 재료를 바꾸는 겁니다.
@@ -310,9 +319,11 @@ value)입니다.
   Double Diamond, 판단력·취향 훈련 장치
 - 템플릿 D 포지셔닝 캔버스, 템플릿 G redline·결정 로그:
   [../../templates.md](../../templates.md)
-- 용어: 포지셔닝 · 경쟁 대안 · 차별화 가설 · redline ·
+- 용어: 포지셔닝 · 경쟁 대안 · 차별화 가설 · 정신적 가용성 ·
+  구별 요소 · redline ·
   think first — [../../glossary.md](../../glossary.md)
 - 책(제목만): April Dunford 『Obviously Awesome』,
-  알 리스·잭 트라우트 『포지셔닝』 — 읽는 방식은
+  알 리스·잭 트라우트 『포지셔닝』,
+  Byron Sharp 『How Brands Grow』 — 읽는 방식은
   [../../reading-list.md](../../reading-list.md)
 - 학습 상태 기록: [../../learner-state/README.md](../../learner-state/README.md)
