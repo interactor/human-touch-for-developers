@@ -113,4 +113,4 @@ Dan Maccarone의 “Human-led is a losing brand”가 짚듯, 누구나 같은 A
 
 ## 라이선스
 
-이 저장소의 문서는 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)으로 공개한다. 출처를 밝히면 자유롭게 가져다 쓰고 고칠 수 있다. 자세한 내용은 [LICENSE.md](LICENSE.md)를 본다. 인용된 책·아티클·영상의 권리는 각 저작권자에게 있다.
+이 저장소의 문서는 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)으로 공개한다. 출처만 밝히면 자유롭게 가져다 쓰고 고칠 수 있으며, 상업적 이용도 가능하다. 자세한 내용은 [LICENSE.md](LICENSE.md)를 본다. 인용된 책·아티클·영상의 권리는 각 저작권자에게 있다.
