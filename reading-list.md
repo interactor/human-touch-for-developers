@@ -8,7 +8,7 @@
 
 ### 1주차에 꼭 읽을 것
 
-1주차 필수는 두 가지입니다. [모듈 1. 매끄러운 답을 바로 믿지 않기](modules.md#1-매끄러운-답을-바로-믿지-않기)와 Dan Maccarone의 “Human-led is a losing brand”입니다. Maccarone의 글은 보통 수준으로, AI가 만든 평범한 결과 위에서 무엇을 더 잘 골라야 하는지 생각하게 합니다. 제목과 저자 이름을 함께 검색해서 찾으세요. 검색어는 “Human-led is a losing brand” Dan Maccarone입니다.
+1주차 필수는 세 가지입니다. [커리큘럼 1주차](curriculum.md#1주차--빠른-생각-느린-판단--ai-시대에-속지-않는-법), [모듈 1. 매끄러운 답을 바로 믿지 않기](modules.md#1-매끄러운-답을-바로-믿지-않기)와 Dan Maccarone의 [“Human-led is a losing brand”](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8)(저자 원문)입니다. 보통 수준으로, AI가 만든 평범한 결과 위에서 무엇을 더 잘 골라야 하는지 생각하게 합니다.
 
 글을 찾지 못하거나 열리지 않으면 거기서 멈추지 마세요. [README의 ‘왜 지금 이런 스터디인가’](README.md#왜-지금-이런-스터디인가)와 모듈 1을 읽으면 1주차 연습을 시작할 수 있습니다.
 
@@ -98,7 +98,7 @@ Gibson의 『The Ecological Approach to Visual Perception』은 어려움 수준
 
 영상은 빠르게 봐도 됩니다. 중요한 부분만 다시 보세요.
 
-Dan Maccarone의 “Human-led is a losing brand”(글)는 1주차 필수 읽을거리로, 보통 수준이며 약 30분 걸립니다. AI가 만든 평범한 결과 위에서 판단과 취향을 어떻게 키울지 생각할 수 있습니다. 제목과 저자 이름을 함께 검색해서 찾으세요. 검색어는 “Human-led is a losing brand” Dan Maccarone입니다. 찾지 못하거나 열리지 않으면 [README의 ‘왜 지금 이런 스터디인가’](README.md#왜-지금-이런-스터디인가)와 [모듈 1](modules.md#1-매끄러운-답을-바로-믿지-않기)을 읽고 1주차 연습을 시작하세요.
+Dan Maccarone의 [“Human-led is a losing brand”](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8)(저자 원문, 글)는 1주차 필수 읽을거리로, 보통 수준이며 약 30분 걸립니다. AI가 만든 평범한 결과 위에서 판단과 취향을 어떻게 키울지 생각할 수 있습니다. 찾지 못하거나 열리지 않으면 [README의 ‘왜 지금 이런 스터디인가’](README.md#왜-지금-이런-스터디인가)와 [모듈 1](modules.md#1-매끄러운-답을-바로-믿지-않기)을 읽고 1주차 연습을 시작하세요.
 
 NN/g의 “10 Usability Heuristics for User Interface Design”(글)은 쉬움 수준이고 훑는 데 약 10분 걸립니다. 화면에서 빠진 안내와 반응을 빠르게 점검할 수 있습니다. https://www.nngroup.com/articles/ten-usability-heuristics/
 
