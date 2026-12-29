@@ -16,7 +16,7 @@ UX나 제품 기획을 해본 적이 없어도 됩니다. 어려운 용어는 �
 
 읽기 전에 종이로 10분만 해 보세요. AI 답은 아직 보지 않습니다. ① 3분: 주문 기록 “10:02 접수 확인, 10:04 매장 확인 전”을 읽습니다. ② 2분: 손님이 무엇을 예상할지 적습니다. ③ 3분: “접수됐으니 조리 중입니다”를 기록에 맞게 고쳐 씁니다. ④ 2분: 누가 무엇을 확인해야 하는지 적습니다.
 
-*First 10 minutes, on paper (no AI yet): ① 3 min — read this order record: “10:02 received; 10:04 not yet confirmed by the store.” ② 2 min — write what the customer probably expects. ③ 3 min — rewrite “Received, so we are preparing it” to match the record. ④ 2 min — write who must check what.*
+*First 10 minutes, on paper (no AI yet): ① 3 min — read this order record: “10:02 received; 10:04 not yet confirmed by the store.” ② 2 min — write what the customer probably expects. ③ 3 min — rewrite “Received, so we are preparing it” to match the record. ④ 2 min — write who must check what. Then check your first answer against three facts: order received confirmed / cooking not confirmed / store confirmation needed. If your sentence says more than that, rewrite it once. Next reading: [Week 1 required reading](reading-list.md#1주차에-꼭-읽을-것).*
 
 다 읽은 뒤에는 종이 양식이나 스킬로 연습합니다. 스킬은 읽은 내용을 몸에 익히게 돕는 보조 도구일 뿐, 읽지 않은 내용을 AI와 문답으로 때우는 구조가 아닙니다.
 
@@ -28,6 +28,14 @@ flowchart LR
     D --> E["다음 주"]
     E -.-> A
 ```
+
+도식을 순서 목록으로 읽으면 이렇습니다.
+
+1. 그 주차 글과 읽을거리 읽기
+2. 종이 양식이나 스킬로 연습하기 (읽은 뒤에만)
+3. 기록 들고 모임 가기
+4. 기록 남기고 작게 실행하기
+5. 다음 주에 1번으로 돌아가기
 
 한 주는 읽는 데서 시작해 기록과 실행으로 닫힙니다. 개념을 읽는 순서와 모임에서 체험하는 순서는 [curriculum.md의 안내](curriculum.md#읽기-먼저와-체험-먼저는-다르다)에 나눠 적어 뒀습니다.
 
@@ -131,6 +139,12 @@ flowchart LR
     B4 --> C1
 ```
 
+도식을 순서 목록으로 읽으면 이렇습니다.
+
+1. 1–4주 이해하기: 빠른 생각·느린 판단 → 오류는 사용자 잘못이 아니다 → 인터뷰 질문 → 반복되는 문제 고르기
+2. 5–8주 고르고 시험하기: 바뀐 행동에서 출발 → 문제 고르고 해결책 비교 → 약속과 맡기기 설계 → 가장 위험한 생각 싸게 시험
+3. 9–12주 자리 잡기와 발표: 왜 우리인가 → 정답 없는 브랜드 판단 → 근거로 설득하기 → 해본 증거로 발표
+
 앞에서 모은 이해가 가운데에서 선택과 시험으로 이어지고, 마지막에는 그 기록이 발표의 근거가 됩니다.
 
 4주차에 인터뷰에서 찾은 문제를 하나 고릅니다. 함께 실험해도 각자 맡은 일과 결정 이유는 따로 적습니다. 주차별 자세한 내용은 [curriculum.md](curriculum.md)에 있습니다.
@@ -146,6 +160,8 @@ flowchart LR
 역할은 매주 바꿉니다. 발표 담당은 준비한 내용을 짧게 요약하고 자기 일과 연결합니다. 기록 담당은 결정과 반대 의견, 남은 질문을 적습니다. 조사 담당은 실습에 필요한 사람과 자료, 사례를 준비합니다. 2명이면 기록과 조사를 한 사람이 겸하고 발표를 번갈아 맡으며, 조가 여럿이면 조마다 기록 담당을 둡니다. 혼자 공부하면 역할 나누기는 건너뜁니다.
 
 진행자는 경험을 강의로 쏟아붓지 않습니다. 매주 무엇을 노렸는지, 증거는 무엇인지, 다르게 할 점은 무엇인지 묻습니다. 진행자도 자기 초안을 같은 방식으로 고침받습니다.
+
+침묵을 만족이나 동의로 세지 않습니다. 진행자가 "괜찮죠?"라고 묻고 넘어가는 대신, 이름을 드러내지 않고 이의를 남길 비공개 채널(익명 양식이나 진행자에게만 보내는 메시지 등)을 모임 전에 정해 둡니다. 음성이나 실시간 참여가 어려운 사람은 텍스트로 비동기 참여해 같은 반례 교환과 피드백을 받습니다. 개인 답과 이의, 재시험 결과는 키보드와 화면낭독기로 읽고 쓸 수 있는 텍스트로 제출할 수 있게 하고, 도식은 순서 목록 대안을 함께 둡니다.
 
 준비 시간(읽기+스킬)은 90분을 넘기지 않습니다. 길어지면 진행자가 자릅니다. 못 한 과제는 흠이 아닙니다. 못 한 이유와 막힌 곳을 가져오면 그 자체가 토론 재료가 됩니다. 반대 의견은 환영합니다. 결정과 근거는 비판하되 사람은 평가하지 않습니다. 기록 공유는 거부하거나 이름 없이 낼 수 있습니다.
 
