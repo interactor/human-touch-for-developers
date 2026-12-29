@@ -1,6 +1,6 @@
 # human-touch-for-developers
 
-한국어로 쓴, 개발자를 위한 12주 스터디 커리큘럼입니다. 본문과 양식, 스킬은 한국어이고, 아래 첫 10분 과제만 영어로도 적어 뒀습니다. 영어판 전체는 아직 없습니다.
+[Start in English](#first-ten-minutes) · [12-week core course](english.md) · [45-minute paper lesson](english.md#paper-lesson)
 
 개발자를 위한 12주 스터디 커리큘럼입니다. 서비스 기획, 사용자 리서치, 브랜딩을 다룹니다. 다만 기획서 쓰는 법이나 디자인 툴 사용법을 가르치는 과정은 아닙니다.
 
@@ -16,9 +16,13 @@ UX나 제품 기획을 해본 적이 없어도 됩니다. 어려운 용어는 �
 
 읽는 순서는 이렇습니다. 이 README를 먼저 읽고, [curriculum.md](curriculum.md)에서 그 주차 부분만 읽습니다. 주차마다 읽을거리가 정해져 있는데, [reading-list.md](reading-list.md)에서 골라 둔 부분만 읽으면 됩니다. 책을 통째로 읽는 과제는 없습니다. 주차마다 무엇을 남기면 최소 완료인지는 [curriculum.md의 주차별 최소 완료표](curriculum.md#주차별-최소-완료) 한곳에 모아 뒀습니다.
 
-읽기 전에 종이로 10분만 해 보세요. AI 답은 아직 보지 않습니다. ① 3분: 주문 기록 “10:02 접수 확인, 10:04 매장 확인 전”을 읽습니다. ② 2분: 손님이 무엇을 예상할지 적습니다. ③ 3분: “접수됐으니 조리 중입니다”를 기록에 맞게 고쳐 씁니다. ④ 2분: 누가 무엇을 확인해야 하는지 적습니다.
+### 첫 10분
 
-*First 10 minutes, on paper (no AI yet): ① 3 min — read this order record: “10:02 received; 10:04 not yet confirmed by the store.” ② 2 min — write what the customer probably expects. ③ 3 min — rewrite “Received, so we are preparing it” to match the record. ④ 2 min — write who must check what. Then check your first answer against three facts: order received confirmed / cooking not confirmed / store confirmation needed. If your sentence says more than that, rewrite it once. Next reading: [Week 1 required reading](reading-list.md#1주차에-꼭-읽을-것).*
+종이로 시작합니다. 3분 동안 “10:02 주문 접수, 10:04 매장 확인 전”을 읽고, 2분 동안 손님의 예상을 적으세요. 3분 동안 “접수됐으니 조리 중입니다”를 고쳐 씁니다. **마지막 2분**에는 접수 사실, 매장 확인 전이라는 점, 누가 조리 여부를 확인할지가 모두 있는지 봅니다. “기다려 주세요”는 사실을 빠뜨렸고 “아직 조리 전입니다”는 모르는 일을 단정했습니다. 빠진 말은 넣고 지나친 말은 덜어 다시 쓰세요. 예를 들면 “주문은 접수됐고 매장 확인을 기다리고 있습니다. 매장 담당자가 조리 여부를 확인해 알려 드립니다.” 다음은 [1주차 읽기](reading-list.md#1주차에-꼭-읽을-것)입니다.
+
+### First ten minutes
+
+On paper, read “10:02 order received. 10:04 store confirmation pending” (3 minutes). Write what the customer expects (2 minutes). Rewrite “Received, so we're cooking” (3 minutes). **Use the last 2 minutes to check and rewrite.** Did you include receipt, pending store confirmation and who checks cooking? “Please wait” omits facts. “Cooking hasn't started” claims more than you know. Try “We received your order. Store confirmation is pending. Store staff will check whether cooking has started.” Continue to [week 1 and the reading rules](english.md#weekly-route) or try the [45-minute paper class](english.md#paper-lesson).
 
 다 읽은 뒤에는 종이 양식이나 스킬로 연습합니다. 스킬은 읽은 내용을 몸에 익히게 돕는 보조 도구일 뿐, 읽지 않은 내용을 AI와 문답으로 때우는 구조가 아닙니다.
 
@@ -157,13 +161,13 @@ flowchart LR
 
 주 1회 90분 모임, 총 12주입니다. 모임 전 준비 시간은 읽기+스킬 연습 기준이며 주차마다 50–80분 안팎입니다(11주는 발표 준비 60–90분, 12주는 정리 30–60분). 여기에 매주 적용·기록 10–30분(상한 30분), 4주 인터뷰 1건 30–45분, 8주 실험의 능동 작업 1–2시간(대기 시간 제외, 상한 2시간)이 따로 듭니다. 선택 영상과 선택 심화 읽기를 빼고 필수 최소 경로만으로 계산한 12주 하한은 모임 18시간을 포함해 약 34시간입니다. 혼자 전체 세션(80–90분)으로 깊게 하는 주와 간격 복습, 인터뷰 섭외 시간은 이 하한에 들어 있지 않습니다. 강의만 듣지 않습니다. 2–3명이면 한 조로, 4명 이상이면 실습 조를 2–3명씩 나누고, 마지막 발표 조도 최대 3명으로 합니다. 4명이 2명씩 두 조로 발표하면 조마다 40분이라 발표 구간 60분 중 20분이 남습니다. 그 20분에는 두 조가 서로의 반례와 버린 근거를 교환해 질문합니다.
 
-한 주의 흐름은 이렇습니다. 먼저 그 주차 글과 읽을거리를 읽고, 읽은 뒤에 스킬로 연습합니다. 모임에서는 지난 기록을 보고, 설명과 사례를 듣고, 토론하고, 실습하며 고쳐 씁니다. 모임 뒤에는 기록을 남기고 작은 실행을 합니다.
+한 주의 흐름은 이렇습니다. 먼저 그 주차 글과 읽을거리를 읽고, 읽은 뒤에 종이나 스킬로 연습합니다. 모임에서는 지난 기록을 보고, 설명과 사례를 듣고, 토론하고, 실습하며 고쳐 씁니다. 모임 뒤에는 기록을 남기고 작은 실행을 합니다.
 
 시작 전에 정해 둘 것이 있습니다. 진행자(매주 돌아가며 맡아도 됩니다), 익명 이의 채널, 책을 구할 방법, 인터뷰 상대 후보, 결석했을 때 기록을 주고받을 짝입니다. 1주차 모임에서 정하면 첫 실습이 늦어집니다. 역할은 매주 바꿉니다. 발표 담당은 준비한 내용을 짧게 요약하고 자기 일과 연결합니다. 기록 담당은 결정과 반대 의견, 남은 질문을 적습니다. 조사 담당은 실습에 필요한 사람과 자료, 사례를 준비합니다. 2명이면 기록과 조사를 한 사람이 겸하고 발표를 번갈아 맡으며, 조가 여럿이면 조마다 기록 담당을 둡니다. 혼자 공부하면 역할 나누기는 건너뜁니다.
 
 진행자는 경험을 강의로 쏟아붓지 않습니다. 매주 무엇을 노렸는지, 증거는 무엇인지, 다르게 할 점은 무엇인지 묻습니다. 진행자도 자기 초안을 같은 방식으로 고침받습니다.
 
-침묵을 만족이나 동의로 세지 않습니다. 진행자가 "괜찮죠?"라고 묻고 넘어가는 대신, 이름을 드러내지 않고 이의를 남길 비공개 채널(익명 양식이나 진행자에게만 보내는 메시지 등)을 모임 전에 정해 둡니다. 음성이나 실시간 참여가 어려운 사람은 텍스트로 비동기 참여해 같은 반례 교환과 피드백을 받습니다. 개인 답과 이의, 재시험 결과는 키보드와 화면낭독기로 읽고 쓸 수 있는 텍스트로 제출할 수 있게 하고, 도식은 순서 목록 대안을 함께 둡니다.
+침묵을 만족이나 동의로 세지 않습니다. 로그인과 이름·메일 수집을 끈 양식이나 무기명 쪽지로 반례와 임의 번호를 받습니다. 진행자는 다음 모임 전 번호별로 답을 올립니다. 개인 메시지는 받는 사람에게 이름이 보여 익명 이의와 구분합니다. 음성이나 실시간 참여가 어려운 사람은 텍스트로 비동기 참여해 같은 반례 교환과 피드백을 받습니다. 개인 답과 이의, 재시험 결과는 키보드와 화면낭독기로 읽고 쓸 수 있는 텍스트로 제출할 수 있게 하고, 도식은 순서 목록 대안을 함께 둡니다.
 
 준비 시간(읽기+스킬 최소 경로)은 90분을 넘기지 않습니다. 모임 90분에는 중간에 5분 쉬는 시간을 넣고, 그만큼 마지막 구간을 줄이세요. 길어지면 진행자가 자릅니다. 못 한 과제는 흠이 아닙니다. 못 한 이유와 막힌 곳을 가져오면 그 자체가 토론 재료가 됩니다. 반대 의견은 환영합니다. 결정과 근거는 비판하되 사람은 평가하지 않습니다. 기록 공유는 거부하거나 이름 없이 낼 수 있습니다.
 
