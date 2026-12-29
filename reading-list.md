@@ -4,7 +4,7 @@
 
 책을 읽는 이유는 지식을 쌓기 위해서가 아닙니다. 바로 써먹기 위해서입니다. 읽은 뒤에는 한 가지만 해 보세요. 내 생각을 세 줄 안팎으로 먼저 적거나(먼저 내 생각 적기, think first), 남길 것과 지울 것을 표시하거나(고쳐 쓰기, redline), 실제 결정 하나에 써 보는 것입니다.
 
-아래에서는 읽을 부분을 페이지가 아니라 주제와 장 이름으로 적었습니다. 영어 원제를 병기한 책은 원서 목차의 주제명을 기준으로 하며, 한국어판이 있으면 같은 주제를 목차에서 찾으세요. 판마다 장 제목이 다를 수 있습니다. 영어 원문만 있는 글과 논문은 그렇게 표시했습니다. 책을 구하지 못했거나 원문이 부담스러우면 [curriculum.md](curriculum.md)와 [modules.md](modules.md), [glossary.md](glossary.md)로 진행하고, 못 읽은 부분은 기록에 표시해 그 주장을 근거로 쓰지 마세요.
+아래에서는 읽을 부분을 페이지가 아니라 주제와 장 이름으로 적었습니다. 영어 원제를 병기한 책은 원서 목차의 주제명을 기준으로 하며, 한국어판이 있으면 같은 주제를 목차에서 찾으세요. 판마다 장 제목이 다를 수 있습니다. 영어 원문만 있는 글과 논문은 그렇게 표시했습니다. 원문이 부담스럽거나 열리지 않으면 정해 둔 대체 읽기로 진행하세요. 1주차 필수 글의 대체 범위는 바로 아래와 같고, 그 밖의 자료는 [curriculum.md](curriculum.md)와 [modules.md](modules.md), [glossary.md](glossary.md)로 진행합니다. 못 읽은 부분은 기록에 표시해 그 주장을 근거로 쓰지 마세요.
 
 ## 처음엔 이것만
 
@@ -12,7 +12,7 @@
 
 1주차 필수는 세 가지입니다. [커리큘럼 1주차](curriculum.md#1주차--빠른-생각-느린-판단--ai-시대에-속지-않는-법), [모듈 1. 매끄러운 답을 바로 믿지 않기](modules.md#1-매끄러운-답을-바로-믿지-않기)와 Dan Maccarone의 [“Human-led is a losing brand”](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8)(저자 원문)입니다. 보통 수준으로, AI가 만든 평범한 결과 위에서 무엇을 더 잘 골라야 하는지 생각하게 합니다.
 
-글을 찾지 못하거나 열리지 않으면 거기서 멈추지 마세요. [README의 ‘왜 지금 이런 스터디인가’](README.md#왜-지금-이런-스터디인가)와 모듈 1을 읽으면 1주차 연습을 시작할 수 있습니다.
+필수 읽기를 마쳐야 1주차 연습을 시작합니다. Maccarone 글만 예외로, 영어가 부담스럽거나 원문이 열리지 않으면 [README의 ‘왜 지금 이런 스터디인가’](README.md#왜-지금-이런-스터디인가)와 모듈 1을 대체 읽기로 삼을 수 있습니다. 이때도 커리큘럼 1주차는 마쳐야 하고, 원문을 못 읽었다고 기록한 뒤 시작하세요.
 
 ### 1주차에 더 읽고 싶을 때만
 
@@ -100,7 +100,7 @@ Gibson의 『The Ecological Approach to Visual Perception』은 어려움 수준
 
 영상은 모두 선택입니다. 주차마다 하나만 골라 필요한 부분 15분쯤 보면 됩니다. 5주는 Teresa Torres의 CG Talk, 8주는 Y Oslo 2024, 9주는 April Dunford 인터뷰, 10주는 현대카드 DIVE 강의를 봅니다. 나머지 영상은 관심 있을 때만 보세요.
 
-Dan Maccarone의 [“Human-led is a losing brand”](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8)(저자 원문, 영어 글)는 1주차 필수 읽을거리로, 보통 수준이며 약 30분 걸립니다. 찾지 못하거나 열리지 않으면 [README의 ‘왜 지금 이런 스터디인가’](README.md#왜-지금-이런-스터디인가)와 [모듈 1](modules.md#1-매끄러운-답을-바로-믿지-않기)을 읽고, 원문을 못 읽었다고 기록하세요.
+Dan Maccarone의 [“Human-led is a losing brand”](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8)(저자 원문, 영어 글)는 1주차 필수 읽을거리로, 보통 수준이며 약 30분 걸립니다. 필수는 마쳐야 1주차 연습을 시작합니다. 이 글만 영어가 부담스럽거나 원문이 열리지 않으면 [README의 ‘왜 지금 이런 스터디인가’](README.md#왜-지금-이런-스터디인가)와 [모듈 1](modules.md#1-매끄러운-답을-바로-믿지-않기)을 대체 읽기로 삼을 수 있습니다. 커리큘럼 1주차는 그대로 마치고, 원문을 못 읽었다고 기록하세요.
 
 NN/g의 “10 Usability Heuristics for User Interface Design”(영어 글, 2주)은 쉬움 수준이고 훑는 데 약 10분 걸립니다. 화면에서 빠진 안내와 반응을 빠르게 점검할 수 있습니다. https://www.nngroup.com/articles/ten-usability-heuristics/
 
