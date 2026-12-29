@@ -1,6 +1,23 @@
 # What did the store actually promise?
 
-Start with the [ten-minute warm-up](README.md#first-ten-minutes). Then take the [weekly route](#weekly-route) or try the [45-minute paper lesson](#paper-lesson) on its own. Bring paper and a pen. No AI, translation, login or live order is needed.
+Start with the [ten-minute warm-up](#first-ten-minutes) or try the [45-minute paper lesson](#paper-lesson) on its own. Bring paper and a pen. No AI, translation, login or live order is needed.
+
+## First ten minutes
+
+In [a conversation with Brian Halligan shared by a16z](https://x.com/a16z/status/2137632495080444104), Ben Horowitz describes a hiring mistake. A CEO with an engineering background might expect an immediate, correct answer in a sales interview. When a candidate first tries to understand why the CEO asked, the CEO may find that frustrating and pass over someone who would be good at the job.
+
+Grab a sheet of paper. Here’s a fictional customer question written for this exercise.
+
+> Do you have an API?
+
+Your service has an API that lets you read calendar events. You can’t use it to add or edit them. Cover steps 3 and 4.
+
+1. **Write your first reply (2 minutes)** — Write one sentence you’d send the customer now.
+2. **Consider why they asked (3 minutes)** — Jot down one possible reason. Without suggesting that reason, write a question about how they handled a recent scheduling task. Then uncover step 3.
+3. **Revise your reply (3 minutes)** — The customer says, “Yesterday, every time an event changed, I had to open both calendars and make the same edit twice.” Answer the API question directly, including what the API can and can’t do. Rewrite your follow-up question in light of what you heard.
+4. **Compare your replies (2 minutes)** — Could a simple “yes” lead the customer to expect automatic syncing? Does your question assume you know which calendar they edited first? Add any limits you left out and remove assumptions from your question.
+
+Continue to [week 1 and the reading rules](#weekly-route) or try the [45-minute paper lesson](#paper-lesson).
 
 ## Weekly route
 
@@ -17,7 +34,7 @@ A fluent answer can make a missing step hard to see. Separate what you can check
 **Substitute.** Two apps claim a person checked the order. Only one shows who will call if the order is late. A production method alone tells the buyer little about what they can count on. Look for a difference they could experience.
 
 - Prep — Save a snap answer, your confidence, the outcome and what fooled you.
-- Weekly — Correct “Received means cooking” using the warm-up. Name a user, their alternative, the difference you expect and the behavior that would reveal it.
+- Weekly — The log says “10:02 order received. 10:04 store confirmation pending.” Use it to correct “Received means cooking.” Name a user, their alternative, the difference you expect and the behavior that would reveal it.
 - Feedback — Could the store still decline? Full — Mark facts versus choices and revise a time estimate using comparable past work.
 
 ### Week 2
