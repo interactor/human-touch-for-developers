@@ -17,7 +17,7 @@ A fluent answer can make a missing step hard to see. Separate what you can check
 **Substitute.** Two apps claim a person checked the order. Only one shows who will call if the order is late. A production method alone tells the buyer little about what they can count on. Look for a difference they could experience.
 
 - Prep — Save a snap answer, your confidence, the outcome and what fooled you.
-- Weekly — Correct “Received means cooking” using the warm-up. Name a user, their alternative, the difference you expect and the behavior that would reveal it.
+- Weekly — The log says “10:02 order received. 10:04 store confirmation pending.” Use it to correct “Received means cooking.” Name a user, their alternative, the difference you expect and the behavior that would reveal it.
 - Feedback — Could the store still decline? Full — Mark facts versus choices and revise a time estimate using comparable past work.
 
 ### Week 2

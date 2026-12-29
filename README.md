@@ -18,11 +18,37 @@ UX나 제품 기획을 해본 적이 없어도 됩니다. 어려운 용어는 �
 
 ### 첫 10분
 
-종이로 시작합니다. 3분 동안 “10:02 주문 접수, 10:04 매장 확인 전”을 읽고, 2분 동안 손님의 예상을 적으세요. 3분 동안 “접수됐으니 조리 중입니다”를 고쳐 씁니다. **마지막 2분**에는 접수 사실, 매장 확인 전이라는 점, 누가 조리 여부를 확인할지가 모두 있는지 봅니다. “기다려 주세요”는 사실을 빠뜨렸고 “아직 조리 전입니다”는 모르는 일을 단정했습니다. 빠진 말은 넣고 지나친 말은 덜어 다시 쓰세요. 예를 들면 “주문은 접수됐고 매장 확인을 기다리고 있습니다. 매장 담당자가 조리 여부를 확인해 알려 드립니다.” 다음은 [1주차 읽기](reading-list.md#1주차에-꼭-읽을-것)입니다.
+[a16z가 소개한 브라이언 핼리건과의 대화](https://x.com/a16z/status/2137632495080444104)에서 벤 호로위츠는 영업 담당자를 뽑을 때 생길 수 있는 실수를 이야기합니다. 개발자 출신 CEO가 면접에서 정답을 바로 듣고 싶어 하는데, 지원자는 왜 그런 질문을 했는지부터 알아보려 합니다. CEO가 그 반응을 답답하게 여겨 유능한 지원자를 놓칠 수 있다는 겁니다.
+
+이제 종이 한 장에 답을 써 봅시다. 다음은 연습을 위해 따로 만든 가상의 고객 질문입니다.
+
+> API를 지원하나요?
+
+여러분이 맡은 서비스에는 일정 조회용 API가 있습니다. 이 API로 일정을 추가하거나 바꿀 수는 없습니다. 먼저 3번과 4번을 가려 두세요.
+
+1. **첫 답 쓰기 (2분)** — 고객에게 지금 보낼 답을 한 문장으로 적으세요.
+2. **질문의 배경 짚기 (3분)** — 고객이 왜 물었을지 한 가지 이유를 적으세요. 답을 유도하지 않도록 고객이 최근에 일정을 어떻게 처리했는지 물어보세요. 질문을 적은 뒤 3번을 읽으세요.
+3. **다시 답하기 (3분)** — 고객이 말합니다. “어제도 일정이 바뀔 때마다 두 달력을 열고 같은 내용을 두 번씩 고쳤어요.” API로 할 수 있는 일과 할 수 없는 일을 먼저 답하고, 고객이 한 말에 맞춰 후속 질문도 고쳐 쓰세요.
+4. **두 답 비교하기 (2분)** — ‘네’라고만 답했다면 고객은 두 달력이 자동으로 동기화된다고 생각할까요? 고객이 어느 달력에서 먼저 수정했는지 이미 안다고 가정했나요? 답에서 빠진 한계나 질문에 섞인 추측을 찾아 고치세요.
+
+이어서 [1주차 읽기](reading-list.md#1주차에-꼭-읽을-것)로 넘어가세요.
 
 ### First ten minutes
 
-On paper, read “10:02 order received. 10:04 store confirmation pending” (3 minutes). Write what the customer expects (2 minutes). Rewrite “Received, so we're cooking” (3 minutes). **Use the last 2 minutes to check and rewrite.** Did you include receipt, pending store confirmation and who checks cooking? “Please wait” omits facts. “Cooking hasn't started” claims more than you know. Try “We received your order. Store confirmation is pending. Store staff will check whether cooking has started.” Continue to [week 1 and the reading rules](english.md#weekly-route) or try the [45-minute paper class](english.md#paper-lesson).
+In [a conversation with Brian Halligan shared by a16z](https://x.com/a16z/status/2137632495080444104), Ben Horowitz describes a hiring mistake. A CEO with an engineering background might expect an immediate, correct answer in a sales interview. When a candidate first tries to understand why the CEO asked, the CEO may find that frustrating and pass over someone who would be good at the job.
+
+Grab a sheet of paper. Here’s a fictional customer question written for this exercise.
+
+> Do you have an API?
+
+Your service has an API that lets you read calendar events. You can’t use it to add or edit them. Cover steps 3 and 4.
+
+1. **Write your first reply (2 minutes)** — Write one sentence you’d send the customer now.
+2. **Consider why they asked (3 minutes)** — Jot down one possible reason. Without suggesting that reason, write a question about how they handled a recent scheduling task. Then uncover step 3.
+3. **Revise your reply (3 minutes)** — The customer says, “Yesterday, every time an event changed, I had to open both calendars and make the same edit twice.” Answer the API question directly, including what the API can and can’t do. Rewrite your follow-up question in light of what you heard.
+4. **Compare your replies (2 minutes)** — Could a simple “yes” lead the customer to expect automatic syncing? Does your question assume you know which calendar they edited first? Add any limits you left out and remove assumptions from your question.
+
+Continue to [week 1 and the reading rules](english.md#weekly-route) or try the [45-minute paper lesson](english.md#paper-lesson).
 
 다 읽은 뒤에는 종이 양식이나 스킬로 연습합니다. 스킬은 읽은 내용을 몸에 익히게 돕는 보조 도구일 뿐, 읽지 않은 내용을 AI와 문답으로 때우는 구조가 아닙니다.
 
