@@ -36,7 +36,7 @@
 | 적을 것 | 쉬운 말로 | 언제 적나 |
 |---|---|---|
 | 읽은 기록 | 그 주차 [curriculum.md](../curriculum.md) 부분, [modules.md](../modules.md) 주제 글, [reading-list.md](../reading-list.md)에서 골라 준 읽을거리 중 무엇을 읽었는지와 날짜입니다. | 읽은 직후, 연습 전에 |
-| 연습으로 만든 기록 | 내가 만든 글, 표, 고쳐 본 화면, 결정 기록의 링크와 날짜입니다. | 공부를 마칠 때마다 |
+| 연습으로 만든 기록 | 내가 만든 글, 표, 고쳐 본 화면, 결정 기록의 링크와 날짜입니다. 최소만 했는지 전체 완성인지도 나눠 적습니다. | 공부를 마칠 때마다 |
 | 써 본 용어 | 어려운 말을 내 예시로 직접 써 봤다는 표시와 날짜입니다. | 글에서 실제로 썼을 때 |
 | 다시 볼 날짜 | 1일, 3일, 1주, 2주, 1달 뒤 날짜와, 막힌 지점입니다. | 공부를 마칠 때 예약하고, 다시 볼 때 표시합니다. |
 | 결정 기록 목록 | 무엇을 골랐는지 한 줄로 적고, 원본 링크를 남깁니다. | 결정을 내릴 때마다 |
@@ -82,8 +82,7 @@
 ## 관련 문서
 
 - 읽을 본문: [../curriculum.md](../curriculum.md), [../modules.md](../modules.md), [../reading-list.md](../reading-list.md)
-- 읽은 뒤 연습 도우미: [../skills/](../skills/)
-- 지금 단계 예시: [../skills/positioning/SKILL.md](../skills/positioning/SKILL.md), [../skills/brand-judgment/SKILL.md](../skills/brand-judgment/SKILL.md), [../skills/capstone-evidence/SKILL.md](../skills/capstone-evidence/SKILL.md)
+- 읽은 뒤 연습 도우미: [../skills/README.md](../skills/README.md) — 스킬 아홉 개의 순서와 링크가 있습니다.
 - 주차 계획: [../curriculum.md](../curriculum.md)
 - 어려운 말 풀이: [../glossary.md](../glossary.md)
 - 기록 양식: [../templates.md](../templates.md)
