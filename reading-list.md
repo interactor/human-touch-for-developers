@@ -6,11 +6,23 @@
 
 ## 처음엔 이것만
 
-처음 시작할 때는 아래 다섯 가지만 봐도 충분합니다. 다섯 가지를 다 볼 필요도 없습니다. 지금 하는 연습과 맞는 것 하나만 고르세요.
+### 1주차에 꼭 읽을 것
 
-롭 피츠패트릭의 『엄마 테스트』(The Mom Test)는 쉬움 수준이라 처음 읽기 좋습니다. 사람에게 물어볼 때 예의상 듣는 “좋네요”에 속지 않는 법을 다룹니다. 도널드 노먼의 『디자인 오브 에브리데이 씽즈』는 보통 수준인데, 필요한 부분만 읽어도 화면을 보고 사용자가 왜 헷갈리는지 판단할 수 있게 됩니다. 김창준의 『함께 자라기』 역시 필요한 부분만 골라 읽으면 되고 난이도는 쉬움입니다. 틀려도 배우는 연습을 계속하는 법을 정하는 데 도움이 됩니다.
+1주차 필수는 두 가지입니다. [모듈 1. 매끄러운 답을 바로 믿지 않기](modules.md#1-매끄러운-답을-바로-믿지-않기)와 Dan Maccarone의 “Human-led is a losing brand”입니다. Maccarone의 글은 보통 수준으로, AI가 만든 평범한 결과 위에서 무엇을 더 잘 골라야 하는지 생각하게 합니다. 제목과 저자 이름을 함께 검색해서 찾으세요. 검색어는 “Human-led is a losing brand” Dan Maccarone입니다.
 
-글 두 편도 함께 뒀습니다. NN/g의 “10 Usability Heuristics for User Interface Design”은 쉬움 수준으로, 화면에서 빠진 안내와 반응을 빠르게 점검할 때 씁니다. Dan Maccarone의 “Human-led is a losing brand”는 보통 수준입니다. AI가 만든 평범한 결과 위에서 무엇을 더 잘 골라야 하는지 생각하게 되는 글입니다.
+글을 찾지 못하거나 열리지 않으면 거기서 멈추지 마세요. [README의 ‘왜 지금 이런 스터디인가’](README.md#왜-지금-이런-스터디인가)와 모듈 1을 읽으면 1주차 연습을 시작할 수 있습니다.
+
+### 1주차에 더 읽고 싶을 때만
+
+대니얼 카너먼의 『Thinking, Fast and Slow』와 김창준의 『함께 자라기』는 1주차 필수가 아닙니다. 더 깊이 보고 싶을 때 골라 읽는 선택 자료입니다. 두 권을 읽지 않았다고 1주차 연습을 미루지 마세요. 『함께 자라기』는 쉬움 수준으로, 틀려도 배우는 연습을 계속하는 법을 정하는 데 도움이 됩니다.
+
+### 그 밖의 처음 읽을거리
+
+아래 자료는 해당 주차의 연습과 맞을 때 하나씩 골라 읽으면 됩니다. 처음부터 다 볼 필요는 없습니다.
+
+롭 피츠패트릭의 『엄마 테스트』(The Mom Test)는 쉬움 수준이라 처음 읽기 좋습니다. 사람에게 물어볼 때 예의상 듣는 “좋네요”에 속지 않는 법을 다룹니다. 도널드 노먼의 『디자인 오브 에브리데이 씽즈』는 보통 수준인데, 필요한 부분만 읽어도 화면을 보고 사용자가 왜 헷갈리는지 판단할 수 있게 됩니다.
+
+NN/g의 “10 Usability Heuristics for User Interface Design”은 쉬움 수준으로, 화면에서 빠진 안내와 반응을 빠르게 점검할 때 씁니다.
 
 ## 난이도 보는 법
 
@@ -18,7 +30,7 @@
 
 ## 생각하는 방식 배우기
 
-대니얼 카너먼의 『Thinking, Fast and Slow』는 어려움 수준이라 1주에 필요한 부분만 골라 읽습니다. 그럴듯한 답을 왜 바로 믿는지 알게 되면 AI 답을 승인하기 전에 한 번 멈출 수 있죠. 두 시스템, 인지적 편안함, WYSIATI, 계획 오류를 다룬 부분만 읽으면 됩니다. 논란이 큰 priming 부분은 이 공부에서 다루지 않습니다.
+대니얼 카너먼의 『Thinking, Fast and Slow』는 어려움 수준이라 1주차 필수가 아닙니다. 더 깊이 보고 싶을 때 필요한 부분만 골라 읽는 선택 자료입니다. 그럴듯한 답을 왜 바로 믿는지 알게 되면 AI 답을 승인하기 전에 한 번 멈출 수 있죠. 두 시스템, 인지적 편안함, WYSIATI, 계획 오류를 다룬 부분만 읽으면 됩니다. 논란이 큰 priming 부분은 이 공부에서 다루지 않습니다.
 
 Byron Reeves와 Clifford Nass의 『미디어 방정식』(The Media Equation)은 보통 수준으로, 2주와 7주에 필요한 부분만 읽습니다. 사람이 컴퓨터를 사람처럼 대한다는 것을 알면 AI의 말투와 친근함을 어디까지 켤지 정할 수 있습니다.
 
@@ -40,7 +52,7 @@ Richard E. Nisbett의 『생각의 지도』(The Geography of Thought)도 보통
 
 Winograd와 Flores의 『Understanding Computers and Cognition』은 어려움 수준이라 language/action 부분만 읽습니다. 2주에 짧게 보고 7주에 집중해서 봅니다. 요청과 약속, 완료 보고를 나눠 보면 누가 무엇을 책임지는지 정할 수 있습니다.
 
-Lucy Suchman의 [“Do Categories Have Politics? The language/action perspective reconsidered”](https://www.lri.fr/~mbl/ENS/CSCW/2012/papers/Suchman-JCSCW94.pdf)(CSCW 1994)도 어려움 수준으로 7주에 읽습니다. 약속을 정해 두는 방식의 한계를 알아야 실제 상황에서 어긋날 때 어떻게 고칠지 생각할 수 있죠.
+Lucy Suchman의 [“Do Categories Have Politics? The language/action perspective reconsidered”](https://doi.org/10.1007/BF00749015)(Computer Supported Cooperative Work, 1994)도 어려움 수준으로 7주에 읽습니다. 약속을 정해 두는 방식의 한계를 알아야 실제 상황에서 어긋날 때 어떻게 고칠지 생각할 수 있죠. 링크에서 본문을 바로 열 수 없으면 논문 제목과 저자 이름(Lucy Suchman)을 함께 검색해 보세요.
 
 어려우면 용어집의 “말과 약속” 부분부터 읽으세요.
 
@@ -76,7 +88,7 @@ Gibson의 『The Ecological Approach to Visual Perception』은 어려움 수준
 
 도널드 노먼의 『디자인 오브 에브리데이 씽즈』는 보통 수준입니다. 사용자가 왜 헷갈리는지 보고 화면 문구와 버튼을 어떻게 바꿀지 정할 수 있죠. 개념 모델, 어포던스, 시그니파이어, 피드백, 매핑, slip/mistake, 감성 디자인을 다룬 부분만 읽으세요.
 
-김창준의 『함께 자라기』는 쉬움 수준으로, 약한 부분을 골라 연습하고 틀려도 배우는 분위기를 만드는 법을 정할 수 있습니다. 의도적 수련, 학습 프레임, 심리적 안전감, 야생 학습, 실수 관리를 다룬 부분만 읽으면 됩니다.
+김창준의 『함께 자라기』는 쉬움 수준으로, 1주차 필수가 아니라 더 읽고 싶을 때 골라 보는 선택 자료입니다. 약한 부분을 골라 연습하고 틀려도 배우는 분위기를 만드는 법을 정할 수 있습니다. 의도적 수련, 학습 프레임, 심리적 안전감, 야생 학습, 실수 관리를 다룬 부분만 읽으면 됩니다.
 
 에리카 홀의 『Just Enough Research』는 쉬움 수준입니다. 큰 조사 조직 없이 작게 조사하는 법을 알아서 이번 주에 무엇을 물어볼지 정할 수 있습니다.
 
@@ -86,7 +98,7 @@ Gibson의 『The Ecological Approach to Visual Perception』은 어려움 수준
 
 영상은 빠르게 봐도 됩니다. 중요한 부분만 다시 보세요.
 
-Dan Maccarone의 “Human-led is a losing brand”(글)는 보통 수준이며 약 30분 걸립니다. AI가 만든 평범한 결과 위에서 판단과 취향을 어떻게 키울지 생각할 수 있습니다.
+Dan Maccarone의 “Human-led is a losing brand”(글)는 1주차 필수 읽을거리로, 보통 수준이며 약 30분 걸립니다. AI가 만든 평범한 결과 위에서 판단과 취향을 어떻게 키울지 생각할 수 있습니다. 제목과 저자 이름을 함께 검색해서 찾으세요. 검색어는 “Human-led is a losing brand” Dan Maccarone입니다. 찾지 못하거나 열리지 않으면 [README의 ‘왜 지금 이런 스터디인가’](README.md#왜-지금-이런-스터디인가)와 [모듈 1](modules.md#1-매끄러운-답을-바로-믿지-않기)을 읽고 1주차 연습을 시작하세요.
 
 NN/g의 “10 Usability Heuristics for User Interface Design”(글)은 쉬움 수준이고 훑는 데 약 10분 걸립니다. 화면에서 빠진 안내와 반응을 빠르게 점검할 수 있습니다. https://www.nngroup.com/articles/ten-usability-heuristics/
 

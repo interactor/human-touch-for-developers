@@ -2,8 +2,13 @@
 
 이 저장소의 문서는 크리에이티브 커먼즈 저작자표시 4.0 국제 라이선스(CC BY 4.0)로 공개한다.
 
-출처를 밝히면 자유롭게 공유하고, 고치고, 상업적으로도 이용할 수 있다.
+출처와 라이선스 링크를 밝히고, 고친 부분이 있으면 그 사실을 표시하면 자유롭게 공유하고, 고치고, 상업적으로도 이용할 수 있다.
 
-라이선스 전문: https://creativecommons.org/licenses/by/4.0/
+수정본 표기 예: "원본: human-touch-for-developers (https://github.com/interactor/human-touch-for-developers), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), 일부 내용을 수정함"
+
+- 라이선스 요약: https://creativecommons.org/licenses/by/4.0/
+- 라이선스 전문: https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+요약은 이해를 돕기 위한 안내이고, 실제 조건은 전문을 따른다.
 
 인용된 책·아티클·영상의 권리는 각 저작권자에게 있다.
