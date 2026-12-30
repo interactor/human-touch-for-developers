@@ -8,9 +8,7 @@ license: CC-BY-4.0
 
 ## 먼저 읽을 것
 
-진행 순서는 먼저 [tutor-protocol](../tutor-protocol/SKILL.md)을
-읽고 그 절차를 따르세요. 읽지 않은 내용을 AI와 주고받는 말로
-때우지 않습니다.
+먼저 [tutor-protocol](../tutor-protocol/SKILL.md)을 읽고 그 순서에 따라 진행하세요. 먼저 이번 주 글을 읽으세요. AI와 주고받은 대화로 읽기를 대신할 수는 없습니다.
 
 먼저 [주차표](../../curriculum.md#주차별-최소-완료)의 7주차 행에서 필수·대체 범위를 확인하세요.
 

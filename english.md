@@ -6,7 +6,7 @@ Start with the [ten-minute warm-up](#first-ten-minutes) or try the [45-minute pa
 
 In the [official interview](https://sequoiacap.com/podcast/ben-horowitz-on-what-makes-a-great-founder/), Ben Horowitz describes an engineer expecting a direct answer while a sales candidate tries to understand the question. Our exercise borrows that curiosity. Try answering first, then asking what happened.
 
-Grab a sheet of paper. Here’s a fictional customer question written for this exercise.
+Imagine a customer sends you this email.
 
 > Do you have an API?
 
@@ -21,14 +21,16 @@ Continue to [week 1 and the reading rules](#weekly-route) or try the [45-minute 
 
 ## Weekly route
 
-Start alone with a private [weekly sheet](#weekly-sheet), or invite two peers to exchange first drafts. No book purchase is needed. Use the local substitutes. If using AI, write first and ask for one hint at a time. Keep private material out of prompts.
+Working alone? Keep a private [weekly sheet](#weekly-sheet). In a group, swap first drafts with a partner. Each week includes a short reading you can use if you don’t have the book. If you use AI, write your own answer first, leave out private details and ask for one hint at a time.
 
-For a 90-minute group meeting, open with predictions and outcomes (10 minutes, silent first answers in week 1). Read the Feedback question aloud, draft independently (20), swap work and find an exception (20), break (5), revise (25) and schedule a check (10). In week 12 use 10 minutes for review, 60 for up to three talks with feedback, 5 for a break and 15 for plans. Use spare talk time for objections. The 45-minute lesson below stands alone.
+For a **90-minute meeting**, spend 10 minutes comparing last week’s predictions with what happened. In week 1, use that time to write quietly. Give everyone 20 minutes to draft an answer. Once everyone has written, read the Feedback question aloud. Swap drafts and look for exceptions (20 minutes). Take a break (5), revise (25) and agree on what to check next (10).
+
+In week 12, allow 10 minutes for review, 60 for up to three talks with feedback, 5 for a break and 15 for plans. Use any spare time to challenge each other’s conclusions. You can also run the 45-minute paper lesson on its own.
 
 Use a product you know. If you cannot change it, change something you control, such as the checklist you use when handing work over. Keep simulations on paper. A change affecting other people, payments or messages needs prior approval, notice, a stop rule and a way back. Keep personal details, credentials and private figures out of shared notes.
 
 1. Read the short lesson under the week heading and the named source sections. In week 3 also read the [interview story](#first-ten-minutes) and customer brief before rehearsal. Keep the reply and commentary covered. If you are working without books or outside links, read that week's substitute for the missing source. Record the omission and reason. Finish any remaining sections before practice. If stuck after reading, connect one underlined line to something you have seen.
-2. Close the text. Write **Prep** from memory. For **Weekly**, add the task below and a decision you can apply, a prediction made before acting and a review date. Prep and Weekly are required. Pick any extension for optional practice. Complete every extension for the **Full** challenge. Keep the highest stage actually reached, even if you continue to the next week.
+2. Close the text and do the **Prep** exercise from memory. To finish the week, complete **Weekly** too. Write down one change you’ll make, what you expect to happen and when you’ll check. Try any optional exercise that interests you. For the **Full** challenge, complete them all. Record how far you got before moving on.
 3. Cover the feedback prompt until you have a draft. Ask a peer for a counterexample or try the prompt yourself the next day. Save both versions on the [weekly sheet](#weekly-sheet). Apply one small decision and start the next week by comparing the result with your prediction.
 
 ### Week 1
@@ -82,7 +84,7 @@ One story supports a hypothesis. Look for exceptions before calling it a pattern
 - Prep — Interview one consenting person about a real event. Explain purpose, access, retention and deletion first. Ask separately before recording or sharing. A colleague's recent access request counts as internal evidence only.
 - Weekly — Save an anonymous quote, context, interpretation, tentative claim and a plan to find a contrary case. Feedback — Did you put your idea in their mouth?
 - Full — List problems, a rejected choice and what you missed. Seek two more accounts in weeks 5 and 6. Require the same problem across three people and a search for counterexamples before describing a local pattern.
-- No interview partner? Use this fictional account instead. “I left when I saw four people in line.” Write a follow-up before opening the reply. This meets Prep with your question. Complete Weekly as above and label all later claims simulated. Count zero interviews.
+- No interview partner? Use this fictional account instead. “I left when I saw four people in line.” Write a follow-up before opening the reply. Save your question and the reply for Prep. Complete Weekly as above and label all later claims simulated. Count zero interviews.
 
 <details>
 <summary>Read after writing</summary>
@@ -212,7 +214,7 @@ Separate deposit, check-in and borrowing eligibility. If credit returns immediat
 
 ## Weekly sheet
 
-Copy one per week. Submit by filing it in a private folder. For peer feedback share only a redacted copy. A solo reader can cover the decision and challenge it the next day.
+Keep one copy per week in a private folder. Remove identifying details before sharing a copy with a peer. If you’re working alone, cover your decision tomorrow and make the strongest case against it.
 
 - Week, date, source sections, substitution and omission, one idea in my words
 - Prep draft, evidence or simulation, counterexample, revised answer and why I changed or kept it
@@ -222,11 +224,15 @@ Copy one per week. Submit by filing it in a private folder. For peer feedback sh
 
 ## Final review
 
-Spend ten minutes on the hypothesis (2), audience and difference (3), test and result (3), trade-off and next decision (2). Ask for one strength and one objection on two questions you choose and your weakest one below, or write them yourself after a day. Attach the dated sheets.
+Give a ten-minute talk. Spend two minutes on your hypothesis, three on who benefits and how, three on your test and its results, and two on what you gave up and what you’ll do next.
+
+Pick two questions below and add the one you feel least prepared to answer. For each, ask a peer to name one strength and raise one objection. If you’re working alone, do this yourself the next day. Attach your dated notes.
 
 Who benefits? Compared with what? What changed in behavior? What did you observe directly? What could disprove it? Who made the promise? Who accepts or reopens it? Who bears costs or is excluded? What did you reject? What happens next?
 
-To finish all twelve weeks, meet Weekly each week and show at least one dated change actually used in your work and explain the audience, alternative, intended difference, what you tried, uncertainty and next decision. A plan or talk alone falls short. Report unfinished weeks separately. Adding a named checker to a handoff and using it on Tuesday counts for your workflow. It cannot show that a borrowed app improved or count as a customer interview.
+To finish the course, complete the Weekly tasks for all twelve weeks. Show at least one change you put into practice and record when you used it. Who was it for? What did you try? Why did you think it would work better than the alternative? What are you still unsure about? Explain what you’ll do next and flag any unfinished work.
+
+For example, adding a reviewer to your handoff checklist and using it on Tuesday counts as a change to your workflow. It tells you nothing yet about whether the app improved. It also doesn’t count as a customer interview.
 
 ## Paper lesson
 
@@ -242,7 +248,7 @@ To finish all twelve weeks, meet Weekly each week and show at least one dated ch
 - 08:45 Buyer taps again. A second order is created.
 - 08:50 Buyer takes a drink and says “This isn't what I ordered.”
 
-**13–21 minutes.** Freeze at 08:44. Write the customer's message and who should check. Then read through 08:50. What can you count? Who can close the promise? Preserve your first answer.
+**13–21 minutes.** Pause at 08:44. Write what you would tell the customer and name the person who should check the payment. Now read through 08:50. How many orders and payments can you confirm? Who can say the order was fulfilled correctly? Keep your first answer.
 
 **21–31 minutes.** Add one card at a time to the original log. Reset between cards. Write your new decision and the evidence for changing or keeping it.
 
