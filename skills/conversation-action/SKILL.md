@@ -12,7 +12,7 @@ license: CC-BY-4.0
 
 먼저 [주차표](../../curriculum.md#주차별-최소-완료)의 7주차 행에서 필수·대체 범위를 확인하세요.
 
-7주차는 모듈의 Suchman 비판 요약까지 읽으세요. 원문과 『인스파이어드』는 선택입니다.
+약속 모듈의 커피 주문 장면·이름 붙이기·Suchman 비판 요약과 『Understanding Computers and Cognition』의 대화와 약속 사례를 읽으세요. 원서를 대체하면 용어집의 ‘말과 약속’과 모듈의 커피 주문 장면을 읽고 원문과 이유를 적으세요. Suchman 원논문과 『인스파이어드』는 선택입니다.
 
 모임 전 스킬 연습 15분은 준비 최소까지만 점검합니다. 혼자 전체는
 아래 단계를 합한 90분이며, 주 최소는 그 주 안에 먼저 확정하고
@@ -396,7 +396,7 @@ Lucy Suchman은 Winograd와 Flores의 도구(The Coordinator)를
 
 책은 제목으로만 참조합니다. 본문을 옮기지 않습니다.
 
-- 『Understanding Computers and Cognition』 — language/action 관점의 원전. 골라서 읽습니다.
+- 『Understanding Computers and Cognition』 — language/action 관점의 원전. 지정 사례 또는 주차표의 대체 자료를 읽습니다.
 - Lucy Suchman의 The Coordinator 비판 — 위 책과 짝지어 읽는 한계 지적.
 - 『미디어 방정식』(The Media Equation) — 사람이 말하는 기계를 사회적 존재로 대하는 방식.
 - 『함께 자라기』 — 실수 관리와 야생 학습.
