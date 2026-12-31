@@ -33,13 +33,15 @@ Use a product you know. If you cannot change it, change something you control, s
 2. Close the text and do the **Prep** exercise from memory. To finish the week, complete **Weekly** too. Write down one change you’ll make, what you expect to happen and when you’ll check. Try any optional exercise that interests you. For the **Full** challenge, complete them all. Record how far you got before moving on.
 3. Cover the feedback prompt until you have a draft. Ask a peer for a counterexample or try the prompt yourself the next day. Save both versions on the [weekly sheet](#weekly-sheet). Apply one small decision and start the next week by comparing the result with your prediction.
 
+Start [What would you keep?](#what-would-you-keep) after the week 1 reading. Return to the matching prompt each week as you write your decision.
+
 ### Week 1
 
 A fluent answer can make a missing step hard to see. Separate what you can check in a record from what you choose to tell someone. Read Dan Maccarone's [Human-led is a losing brand](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8).
 
 **Substitute.** Two apps claim a person checked the order. Only one shows who will call if the order is late. A production method alone tells the buyer little about what they can count on. Look for a difference they could experience.
 
-- Prep — Save a snap answer, your confidence, the outcome and what fooled you.
+- Prep — Save a snap answer, your confidence, the outcome and what fooled you. Save your [first three picks](#what-would-you-keep) with your first judgment.
 - Weekly — The log says “10:02 order received. 10:04 store confirmation pending.” Use it to correct “Received means cooking.” Name a user, their alternative, the difference you expect and the behavior that would reveal it.
 - Feedback — Could the store still decline? Full — Mark facts versus choices and revise a time estimate using comparable past work.
 
@@ -108,7 +110,7 @@ A problem tree connects an outcome to obstacles and then to possible fixes. Read
 
 **Substitute.** “Needs a timer” already picks a solution. “Cannot tell when to leave” leaves room for a timer, a call or a pickup slot. Prefer a costly obstacle supported by a recent account. Mark guesses as guesses.
 
-- Prep — Draft the tree as an indented list. Weekly — Revise it and justify one chosen and one rejected obstacle.
+- Prep — Draft the tree as an indented list. Weekly — Revise it and justify one chosen and one rejected obstacle. Revisit your [three picks](#what-would-you-keep) with the options you discovered.
 - Feedback — Could another solution fit? Full — Compare three on the same benefit, cost bearer and degree of delegation.
 
 ### Week 7
@@ -197,7 +199,7 @@ A claim can be observed, a judgment or still unknown. Read your notes and the [f
 A plan describes future work. A dated change in use shows what you did. Reread the [final review](#final-review) and your records.
 
 - Prep — Arrange the talk and supporting sheets. Weekly — Give or write the talk, collect decisions and set dated 30, 60 and 90-day checks.
-- Feedback — Can someone find the original prediction? Full — Include costs, abandoned options, the promise and recovery, feedback and what you will practice next.
+- Feedback — Can someone find the original prediction? How do your [reasons](#what-would-you-keep) compare with week 1? Full — Include costs, abandoned options, the promise and recovery, feedback and what you will practice next.
 
 #### Try a different field
 
@@ -212,13 +214,51 @@ Separate deposit, check-in and borrowing eligibility. If credit returns immediat
 
 </details>
 
+## What would you keep?
+
+You have one hand free on the subway and one stop to jot down a question for your next meeting. The signal drops in the tunnel. When the meeting starts, you need to find yesterday’s questions alongside today’s. You can already write, edit, save and search notes.
+
+**Week 1.** Pick three features that appeal to you. Keep your first picks and a reason for each. Folders and tags count as one.
+
+> Folders and tags · collaborative editing · voice recording · AI summaries · handwriting · Markdown · calendar integration · location reminders · version history · public links · templates · offline storage
+
+**Weeks 2–4.** Try writing and retrieving a question on a blank sheet, on a sheet divided by meeting and with a question pinned at the top. What did you miss in the original list? Look for another way in each week’s screen, question or interview notes.
+
+**Optional deeper comparison.** Instead of paper, compare five real apps, for example Apple Notes, Google Keep, OneNote, Notion and Obsidian. For the same task, record the first action and a discovery in each. Distinguish what you tried from what you saw in a guide. The paper route needs no installation or account.
+
+**Weeks 5–6.** Compare ways to achieve the same outcome. Add the options you discovered and pick three again. Give a reason for each. What useful feature did you leave out, and at what cost? When might your favorite get in this rider’s way? What evidence tips the balance?
+
+**Weeks 7–8.** Return to the order exercise. Cover one instruction on your single promise map. Can you tell who acts next? Restore it during the paper test and record the difference as a simulation.
+
+**Weeks 9–10.** In the introduction and [taste note](#keep-a-taste-note), explain what makes the layout pleasing and what makes the next action easy to find. Where do they conflict?
+
+**Week 11.** Give the strongest objection from someone your preference might inconvenience. Cite the evidence for your call in the draft talk.
+
+**Week 12.** Read your first reasons alongside your latest ones. Explain what you can now defend more precisely, even if your picks stayed the same.
+
+<details>
+<summary>Fictional example to open after choosing again</summary>
+
+**First draft.** “Folders and tags keep things tidy. Recording is quick. Offline storage works in tunnels.”
+
+**Final draft.** “I kept offline storage and folders with tags. Grouping by meeting brings yesterday’s questions back into view. I like the speed of recording, but saying a private question aloud in a crowded car could give it away. I picked pinning instead. On paper I could read the top question without scanning the list. I haven’t tested that in a meeting.”
+
+**A teammate keeps a pick.** “I picked templates out of habit. My partner asked who had time to fill in every field. On paper, a meeting title alone let me start writing immediately. I’ll keep templates and drop the required fields.”
+
+</details>
+
+Inspired by [지오 (@geopolythink)](https://x.com/geopolythink/status/2021225114252231152). Look for options you never knew existed, familiar ones you hadn’t tried, preferences you couldn’t put into words and criteria you can now explain. These prompts can overlap. They aren’t validated stages of development.
+
+Use one line in your existing weekly decision. No extra session or recruiting is needed. Write privately first, then compare reasons with a partner or challenge your own choice tomorrow. After drafting, you can ask AI for one counterexample.
+
+
 ## Weekly sheet
 
 Keep one copy per week in a private folder. Remove identifying details before sharing a copy with a peer. If you’re working alone, cover your decision tomorrow and make the strongest case against it.
 
 - Week, date, source sections, substitution and omission, one idea in my words
 - Prep draft, evidence or simulation, counterexample, revised answer and why I changed or kept it
-- Choice and discarded alternative, prediction before use, review date
+- Choice, prediction before use and review date. [One line](#what-would-you-keep) — What new option did I discover? What did I like but leave out? How did my criteria change or hold up?
 - Actual change, date used and trace, outcome or pending, next decision
 - Highest stage, missing work and return date
 
