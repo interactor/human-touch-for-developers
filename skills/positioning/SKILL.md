@@ -8,9 +8,7 @@ license: CC-BY-4.0
 
 ## 먼저 읽을 것
 
-진행 순서는 먼저 [tutor-protocol](../tutor-protocol/SKILL.md)을
-읽고 그 절차를 따르세요. 이 연습에서는 소개 문장을 제일 마지막에
-만듭니다.
+먼저 [tutor-protocol](../tutor-protocol/SKILL.md)을 읽고 그 순서에 따라 진행하세요. 사용자가 지금 어떤 방법을 쓰는지부터 살펴보세요. 소개 문장은 맨 마지막에 씁니다.
 
 먼저 [주차표](../../curriculum.md#주차별-최소-완료)의 9주차 행에서 필수·대체 범위를 확인하세요.
 

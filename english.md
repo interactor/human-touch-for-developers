@@ -4,9 +4,9 @@ Start with the [ten-minute warm-up](#first-ten-minutes) or try the [45-minute pa
 
 ## First ten minutes
 
-In [a conversation with Brian Halligan shared by a16z](https://x.com/a16z/status/2137632495080444104), Ben Horowitz describes a hiring mistake. A CEO with an engineering background might expect an immediate, correct answer in a sales interview. When a candidate first tries to understand why the CEO asked, the CEO may find that frustrating and pass over someone who would be good at the job.
+In the [official interview](https://sequoiacap.com/podcast/ben-horowitz-on-what-makes-a-great-founder/), Ben Horowitz describes an engineer expecting a direct answer while a sales candidate tries to understand the question. Our exercise borrows that curiosity. Try answering first, then asking what happened.
 
-Grab a sheet of paper. Here’s a fictional customer question written for this exercise.
+Imagine a customer sends you this email.
 
 > Do you have an API?
 
@@ -21,11 +21,19 @@ Continue to [week 1 and the reading rules](#weekly-route) or try the [45-minute 
 
 ## Weekly route
 
+Working alone? Keep a private [weekly sheet](#weekly-sheet). In a group, swap first drafts with a partner. Each week includes a short reading you can use if you don’t have the book. If you use AI, write your own answer first, leave out private details and ask for one hint at a time.
+
+For a **90-minute meeting**, spend 10 minutes comparing last week’s predictions with what happened. In week 1, use that time to write quietly. Give everyone 20 minutes to draft an answer. Once everyone has written, read the Feedback question aloud. Swap drafts and look for exceptions (20 minutes). Take a break (5), revise (25) and agree on what to check next (10).
+
+In week 12, allow 10 minutes for review, 60 for up to three talks with feedback, 5 for a break and 15 for plans. Use any spare time to challenge each other’s conclusions. You can also run the 45-minute paper lesson on its own.
+
 Use a product you know. If you cannot change it, change something you control, such as the checklist you use when handing work over. Keep simulations on paper. A change affecting other people, payments or messages needs prior approval, notice, a stop rule and a way back. Keep personal details, credentials and private figures out of shared notes.
 
-1. Read the short lesson under the week heading and the named source sections. In week 3 also read the interview story and customer brief before rehearsal. Keep the reply and commentary covered. If a book is unavailable, a page is blocked or the language gets in the way, read that week's substitute for the missing source. Record the omission and reason. Finish any remaining sections before practice. If stuck after reading, connect one underlined line to something you have seen.
-2. Close the text. Write **Prep** from memory. For **Weekly**, add the task below and a decision you can apply, a prediction made before acting and a review date. **Full** adds the extension. Keep the highest stage actually reached, even if you continue to the next week.
+1. Read the short lesson under the week heading and the named source sections. In week 3 also read the [interview story](#first-ten-minutes) and customer brief before rehearsal. Keep the reply and commentary covered. If you are working without books or outside links, read that week's substitute for the missing source. Record the omission and reason. Finish any remaining sections before practice. If stuck after reading, connect one underlined line to something you have seen.
+2. Close the text and do the **Prep** exercise from memory. To finish the week, complete **Weekly** too. Write down one change you’ll make, what you expect to happen and when you’ll check. Try any optional exercise that interests you. For the **Full** challenge, complete them all. Record how far you got before moving on.
 3. Cover the feedback prompt until you have a draft. Ask a peer for a counterexample or try the prompt yourself the next day. Save both versions on the [weekly sheet](#weekly-sheet). Apply one small decision and start the next week by comparing the result with your prediction.
+
+Start [What would you keep?](#what-would-you-keep) after the week 1 reading. Return to the matching prompt each week as you write your decision.
 
 ### Week 1
 
@@ -33,7 +41,7 @@ A fluent answer can make a missing step hard to see. Separate what you can check
 
 **Substitute.** Two apps claim a person checked the order. Only one shows who will call if the order is late. A production method alone tells the buyer little about what they can count on. Look for a difference they could experience.
 
-- Prep — Save a snap answer, your confidence, the outcome and what fooled you.
+- Prep — Save a snap answer, your confidence, the outcome and what fooled you. Save your [first three picks](#what-would-you-keep) with your first judgment.
 - Weekly — The log says “10:02 order received. 10:04 store confirmation pending.” Use it to correct “Received means cooking.” Name a user, their alternative, the difference you expect and the behavior that would reveal it.
 - Feedback — Could the store still decline? Full — Mark facts versus choices and revise a time estimate using comparable past work.
 
@@ -59,7 +67,7 @@ Praise costs little. A recent workaround leaves details you can check. Read Fitz
 
 #### The Question Behind the Question
 
-In an [a16z conversation excerpt with Ben Horowitz and Brian Halligan](https://x.com/a16z/status/2137632495080444104), an interviewer looking for a quick correct answer may underrate a sales candidate exploring why the question was asked. Treat this as one interview story. You can do the exercise without the clip.
+[The interview excerpt](https://x.com/a16z/status/2137632495080444104) is optional. The following customer case and reply are fictional.
 
 **Write first.** A customer asks a fictional ordering service, “Do you integrate with delivery platforms?” Your notes confirm automatic order imports from Platform A. They say nothing about cancellations or other platforms. Cover the reply and commentary. Within the ten-minute rehearsal, answer directly, flag unknowns, list at least three distinct possible motives and ask one neutral question about a recent event.
 
@@ -78,7 +86,14 @@ One story supports a hypothesis. Look for exceptions before calling it a pattern
 - Prep — Interview one consenting person about a real event. Explain purpose, access, retention and deletion first. Ask separately before recording or sharing. A colleague's recent access request counts as internal evidence only.
 - Weekly — Save an anonymous quote, context, interpretation, tentative claim and a plan to find a contrary case. Feedback — Did you put your idea in their mouth?
 - Full — List problems, a rejected choice and what you missed. Seek two more accounts in weeks 5 and 6. Require the same problem across three people and a search for counterexamples before describing a local pattern.
-- If nobody is available, rehearse on a public example and try again before week 6. Keep week 4 incomplete if that fails. Use a provisional tree and paper tests only. A real change in your own work can still count separately.
+- No interview partner? Use this fictional account instead. “I left when I saw four people in line.” Write a follow-up before opening the reply. Save your question and the reply for Prep. Complete Weekly as above and label all later claims simulated. Count zero interviews.
+
+<details>
+<summary>Read after writing</summary>
+
+“Yesterday the line was longer, but they promised five minutes. Today I had a meeting and no estimate.” If you assumed queue length alone drove the choice, consider uncertainty before a deadline. Did yesterday also involve a meeting? Seek a case where a known wait still led someone to leave.
+
+</details>
 
 ### Week 5
 
@@ -95,7 +110,7 @@ A problem tree connects an outcome to obstacles and then to possible fixes. Read
 
 **Substitute.** “Needs a timer” already picks a solution. “Cannot tell when to leave” leaves room for a timer, a call or a pickup slot. Prefer a costly obstacle supported by a recent account. Mark guesses as guesses.
 
-- Prep — Draft the tree as an indented list. Weekly — Revise it and justify one chosen and one rejected obstacle.
+- Prep — Draft the tree as an indented list. Weekly — Revise it and justify one chosen and one rejected obstacle. Revisit your [three picks](#what-would-you-keep) with the options you discovered.
 - Feedback — Could another solution fit? Full — Compare three on the same benefit, cost bearer and degree of delegation.
 
 ### Week 7
@@ -104,7 +119,7 @@ A request, an offer, a promise, a change of status, a completion report and acce
 
 **Substitute.** A clerk promises coffee within five minutes. A buzzer reports readiness. The buyer can still say the drink is wrong. At minute five the clerk should explain a delay and offer a new time or cancellation. A map is useful only if someone notices where events depart from it.
 
-- Prep — Map one promise, deadline, failure signal and recovery message. Weekly — Work through the [paper lesson](#paper-lesson), then finalize your own map with the responsible party and who can accept the result.
+- Prep — Map one promise, deadline, failure signal and recovery message. Weekly — Use the 08:44 log in the [paper lesson](#paper-lesson) to mark when automation stops. Finalize just one map with the responsible party and who can accept the result.
 - Feedback — Who can reopen a wrong delivery? Full — Revise the draft, compare three alternatives, classify eight events, trace refusal and cancellation, show delegation and front/back work, then note a limitation and assess your choice.
 
 ### Week 8
@@ -114,7 +129,7 @@ Test the assumption that would overturn the choice. Read Torres on testing assum
 **Substitute.** Following a paper checkout shows whether someone can use it. It cannot establish willingness to buy. Separate desire, usability, feasibility and business viability. Decide in advance what would stop the trial.
 
 - Prep — Name the riskiest assumption, sample, task and success threshold.
-- Weekly — Add a stop rule and guardrail. Score the [paper cases](#paper-lesson), record recovery and schedule a separate test. Mark it pending until results arrive. No live trial is required.
+- Weekly — Add a stop rule and guardrail. Replay the fictional log with cards A–C in the [paper lesson](#paper-lesson), record recovery and schedule a separate test. Mark it pending until results arrive. No live trial is required.
 - Feedback — Would one duplicate force a stop? Full — Run the separate safe test, record the decision at the week 9 review, add failures to the case set and state what you misjudged.
 
 ### Week 9
@@ -150,6 +165,28 @@ Taste becomes discussable when you can name the element, setting, reader and lik
 - Weekly — On a fake screen use “Payment declined. No order exists. Check your card before retrying.” Move only the last sentence to the front for B. Keep buttons identical. Predict each first action in writing. Give each consenting reader just one version at random. Observe the first tap for 30 seconds before asking why. Record no tap if watched throughout, unobserved if missed. A stated intention or your next-day guess is practice only.
 - Feedback — Would repeated declines reverse your choice? Submit a critique, a conflicting touchpoint and a decision with a counterexample. Full — Observe both versions with different readers, explain misses, rewrite, give three judgments with a before/after example, repair a promise and revisit pauses and exclusion.
 
+#### Keep a taste note
+
+**A**
+
+> Payment declined. No order exists.<br>
+> Check your card before retrying.
+>
+> <kbd>Card</kbd>　<kbd>Retry</kbd>　<kbd>Help</kbd>
+
+**B**
+
+> Check your card before retrying.<br>
+> Payment declined. No order exists.
+>
+> <kbd>Card</kbd>　<kbd>Retry</kbd>　<kbd>Help</kbd>
+
+Record the date, reader, first choice, cue, prediction, observation or “unobserved”, conflicting message and revision. Cover the examples until tomorrow.
+
+- Preference. “B feels clearer.” Which detail should stay?
+- Prediction. “A hurried reader sees Check first and opens Card.” What if they notice Retry instead?
+- Revision. “Keep just one action on the first line. After repeated declines, put Help first as the support page advises.” This is a proposed change. A tap on Help alone would not prove the issue was resolved.
+
 ### Week 11
 
 A claim can be observed, a judgment or still unknown. Read your notes and the [final review](#final-review). No outside source is required this week or next. Leave missing evidence visible.
@@ -162,25 +199,80 @@ A claim can be observed, a judgment or still unknown. Read your notes and the [f
 A plan describes future work. A dated change in use shows what you did. Reread the [final review](#final-review) and your records.
 
 - Prep — Arrange the talk and supporting sheets. Weekly — Give or write the talk, collect decisions and set dated 30, 60 and 90-day checks.
-- Feedback — Can someone find the original prediction? Full — Include costs, abandoned options, the promise and recovery, feedback and what you will practice next.
+- Feedback — Can someone find the original prediction? How do your [reasons](#what-would-you-keep) compare with week 1? Full — Include costs, abandoned options, the promise and recovery, feedback and what you will practice next.
+
+#### Try a different field
+
+A fictional week 1 answer was “Received means cooking.” In week 12 the same writer says “We received the order. The store has yet to confirm. I will check with the store by noon.” Which part is a new promise? Who could keep it?
+
+Now a library kiosk reads “Book deposited.” Can you borrow again? Write a reply, a next action and a reason to change it.
+
+<details>
+<summary>Check tomorrow</summary>
+
+Separate deposit, check-in and borrowing eligibility. If credit returns immediately, waiting for staff may waste a trip. If inspection is required, the receipt alone cannot establish eligibility. Did you name the missing record, its owner and a time to follow up? Save both answers.
+
+</details>
+
+## What would you keep?
+
+You have one hand free on the subway and one stop to jot down a question for your next meeting. The signal drops in the tunnel. When the meeting starts, you need to find yesterday’s questions alongside today’s. You can already write, edit, save and search notes.
+
+**Week 1.** Pick three features that appeal to you. Keep your first picks and a reason for each. Folders and tags count as one.
+
+> Folders and tags · collaborative editing · voice recording · AI summaries · handwriting · Markdown · calendar integration · location reminders · version history · public links · templates · offline storage
+
+**Weeks 2–4.** Try writing and retrieving a question on a blank sheet, on a sheet divided by meeting and with a question pinned at the top. What did you miss in the original list? Look for another way in each week’s screen, question or interview notes.
+
+**Optional deeper comparison.** Instead of paper, compare five real apps, for example Apple Notes, Google Keep, OneNote, Notion and Obsidian. For the same task, record the first action and a discovery in each. Distinguish what you tried from what you saw in a guide. The paper route needs no installation or account.
+
+**Weeks 5–6.** Compare ways to achieve the same outcome. Add the options you discovered and pick three again. Give a reason for each. What useful feature did you leave out, and at what cost? When might your favorite get in this rider’s way? What evidence tips the balance?
+
+**Weeks 7–8.** Return to the order exercise. Cover one instruction on your single promise map. Can you tell who acts next? Restore it during the paper test and record the difference as a simulation.
+
+**Weeks 9–10.** In the introduction and [taste note](#keep-a-taste-note), explain what makes the layout pleasing and what makes the next action easy to find. Where do they conflict?
+
+**Week 11.** Give the strongest objection from someone your preference might inconvenience. Cite the evidence for your call in the draft talk.
+
+**Week 12.** Read your first reasons alongside your latest ones. Explain what you can now defend more precisely, even if your picks stayed the same.
+
+<details>
+<summary>Fictional example to open after choosing again</summary>
+
+**First draft.** “Folders and tags keep things tidy. Recording is quick. Offline storage works in tunnels.”
+
+**Final draft.** “I kept offline storage and folders with tags. Grouping by meeting brings yesterday’s questions back into view. I like the speed of recording, but saying a private question aloud in a crowded car could give it away. I picked pinning instead. On paper I could read the top question without scanning the list. I haven’t tested that in a meeting.”
+
+**A teammate keeps a pick.** “I picked templates out of habit. My partner asked who had time to fill in every field. On paper, a meeting title alone let me start writing immediately. I’ll keep templates and drop the required fields.”
+
+</details>
+
+Inspired by [지오 (@geopolythink)](https://x.com/geopolythink/status/2021225114252231152). Look for options you never knew existed, familiar ones you hadn’t tried, preferences you couldn’t put into words and criteria you can now explain. These prompts can overlap. They aren’t validated stages of development.
+
+Use one line in your existing weekly decision. No extra session or recruiting is needed. Write privately first, then compare reasons with a partner or challenge your own choice tomorrow. After drafting, you can ask AI for one counterexample.
+
 
 ## Weekly sheet
 
-Copy one per week. Submit by filing it in a private folder. For peer feedback share only a redacted copy. A solo reader can cover the decision and challenge it the next day.
+Keep one copy per week in a private folder. Remove identifying details before sharing a copy with a peer. If you’re working alone, cover your decision tomorrow and make the strongest case against it.
 
 - Week, date, source sections, substitution and omission, one idea in my words
 - Prep draft, evidence or simulation, counterexample, revised answer and why I changed or kept it
-- Choice and discarded alternative, prediction before use, review date
+- Choice, prediction before use and review date. [One line](#what-would-you-keep) — What new option did I discover? What did I like but leave out? How did my criteria change or hold up?
 - Actual change, date used and trace, outcome or pending, next decision
 - Highest stage, missing work and return date
 
 ## Final review
 
-Spend ten minutes on the hypothesis (2), audience and difference (3), test and result (3), trade-off and next decision (2). Ask for one strength and one objection on two questions you choose and your weakest one below, or write them yourself after a day. Attach the dated sheets.
+Give a ten-minute talk. Spend two minutes on your hypothesis, three on who benefits and how, three on your test and its results, and two on what you gave up and what you’ll do next.
+
+Pick two questions below and add the one you feel least prepared to answer. For each, ask a peer to name one strength and raise one objection. If you’re working alone, do this yourself the next day. Attach your dated notes.
 
 Who benefits? Compared with what? What changed in behavior? What did you observe directly? What could disprove it? Who made the promise? Who accepts or reopens it? Who bears costs or is excluded? What did you reject? What happens next?
 
-For minimum completion, show at least one dated change actually used in your work and explain the audience, alternative, intended difference, what you tried, uncertainty and next decision. A plan or talk alone falls short. Report unfinished weeks separately. Adding a named checker to a handoff and using it on Tuesday counts for your workflow. It cannot show that a borrowed app improved or fill a missing interview.
+To finish the course, complete the Weekly tasks for all twelve weeks. Show at least one change you put into practice and record when you used it. Who was it for? What did you try? Why did you think it would work better than the alternative? What are you still unsure about? Explain what you’ll do next and flag any unfinished work.
+
+For example, adding a reviewer to your handoff checklist and using it on Tuesday counts as a change to your workflow. It tells you nothing yet about whether the app improved. It also doesn’t count as a customer interview.
 
 ## Paper lesson
 
@@ -196,7 +288,7 @@ For minimum completion, show at least one dated change actually used in your wor
 - 08:45 Buyer taps again. A second order is created.
 - 08:50 Buyer takes a drink and says “This isn't what I ordered.”
 
-**13–21 minutes.** Freeze at 08:44. Write the customer's message and who should check. Then read through 08:50. What can you count? Who can close the promise? Preserve your first answer.
+**13–21 minutes.** Pause at 08:44. Write what you would tell the customer and name the person who should check the payment. Now read through 08:50. How many orders and payments can you confirm? Who can say the order was fulfilled correctly? Keep your first answer.
 
 **21–31 minutes.** Add one card at a time to the original log. Reset between cards. Write your new decision and the evidence for changing or keeping it.
 
