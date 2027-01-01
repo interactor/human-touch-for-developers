@@ -1,6 +1,6 @@
 ---
 name: discovery-habits
-description: "Human Touch for Developers 9주의 가정 검증과 가격 연습에 사용한다. 읽고 직접 쓴 뒤에만 시작한다."
+description: "Human Touch for Developers 9장의 가정 검증과 가격 연습에 사용한다. 읽고 직접 쓴 뒤에만 시작한다."
 license: CC-BY-4.0
 ---
 
@@ -8,7 +8,9 @@ license: CC-BY-4.0
 
 [공통 절차](../tutor-protocol/SKILL.md)를 먼저 읽는다. 기록을 요청하지 않는다. 해당 언어의 본문을 읽고 자기 답을 썼는지만 확인한다. 아래에서 지금 막힌 지점 하나만 고르고 답을 기다린다.
 
-## [9주](../../curriculum.md#9주차) · [English](../../english.md#week-9)
+## [9장](../../curriculum.md#9장) · [English](../../english.md#chapter-9)
+
+<a name="9주--english"></a>
 
 “틀리면 계획을 접을 가정을 가장 싸게 어떻게 확인할까요?”
 
@@ -16,7 +18,7 @@ license: CC-BY-4.0
 
 취소 신호가 늦은 경우와 사용법을 모르는 경우를 나눈다. 가격표 선택이 늘어도 삭제일을 틀렸다면 중단 기준을 적용한다.
 
-이번 주에 확인할 것 — 세 가지 대안과 검증 카드의 판정 · 브랜드 한 곳. 다음에 살필 것 — 10주차에 남길 수 있는 약속.
+확인할 것 — 세 가지 대안과 검증 카드의 판정 · 브랜드 한 곳. 다음에 살필 것 — 10장에서 남길 수 있는 약속.
 
 ## 필요할 때만 쓰는 다른 연습
 

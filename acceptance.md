@@ -2,9 +2,9 @@
 
 [개발 지시](week-8.md#찾아-달라고-했는데) · [Original exercise](english.md#i-asked-you-to-find-it)
 
-먼저 내 합격 기준을 정하세요. 아래는 한 사용자가 한 질문을 한 회의실에 보내는 가상 모형입니다. 종이에서는 전송 횟수와 표시 횟수에 따로 금을 그으세요. 같은 번호의 답장이 늦어도 금이 더 생기나요?
+먼저 내 합격 기준을 정하세요. 한 사람이 질문 하나를 회의실 한 곳에 보냅니다. 종이에서는 전송 횟수와 표시 횟수에 따로 금을 그으세요. 같은 번호의 답장이 늦어도 금이 더 생기나요?
 
-Set your own criteria first. This fictional model follows one person, question and room. On paper, tally sends and displays separately. Does a late reply add a mark?
+Set your own criteria first. One person sends a single question to one room. On paper, tally sends and displays separately. Does a late reply add a mark?
 
 <details>
 <summary>선택 · Python 3로 실행하기 / Optional Python 3 check</summary>
