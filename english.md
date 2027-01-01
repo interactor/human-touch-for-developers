@@ -127,6 +127,8 @@ Which would you want as you pass the toothpaste aisle? What if you want to check
 
 **Pick the first screen.** Predict your first move and name one thing you still won’t know.
 
+</details>
+
 <details>
 <summary>After choosing a screen, look in the basket</summary>
 
@@ -156,8 +158,6 @@ At checkout I send my sister a photo. A carton of milk, a loaf of bread, a tube 
 
 </details>
 
-</details>
-
 #### Try your screen on paper
 
 Keep the screen you chose in the story. Point to where you’d look as you pass the toothpaste. Now find your sister’s entry to ask her a question. What made you pause? What did you need to remember? Compare with a partner or flip the paper and try the other screen alone.
@@ -178,6 +178,8 @@ I could see her name at once on the left and the toothpaste on the right. But wh
 
 **“Play what I watched yesterday.”** You speak to your TV with a guest in the room. You stopped two videos yesterday. Draw the next moment before comparing paths.
 
+</details>
+
 <details>
 <summary>Compare after drawing the next moment</summary>
 
@@ -186,8 +188,6 @@ On the left, draw the microphone, spoken feedback, list and stop key. These are 
 Try immediate playback, a wrong opening tune, “Stop” and a return to the list without losing your place. Or offer titles first and let the viewer choose. What could a guest see? What does asking every time cost when only one video qualifies? Apply the same trace to tapping a note. These paths are fictional. [Choi et al. (2013), HCI Korea, pp. 47–50, abstract](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02100298) report task models tested with a Wizard of Oz prototype and identify when dialogue arises and three response approaches. We do not infer the specific approaches or outcomes.
 
 What if you have the remote but can only stop playback by speaking? In [week 5](#a-silent-remote) we take voice away.
-
-</details>
 
 </details>
 
@@ -454,7 +454,7 @@ Winograd’s human Conversation for Action separates request, promise, report an
 
 > “not a model of the mental state of a speaker or hearer” — [Terry Winograd (1987)](reading-list.md#주-8-요청과-약속), [A Language/Action Perspective on the Design of Cooperative Work](https://doi.org/10.1207/s15327051hci0301_2), §3.2, p. 8, second paragraph below Fig. 1
 
-A coordinator promising to ask is no promise from Minsu. Refusal may close a request unfulfilled. A 3:30 counteroffer requires renewed agreement if the requester is only free until 3:30. Match both replies to the current time and duration before booking. If the time changes, reopen the agreement and have the coordinator check both responses against the new version. The coordinator reports the event ID. A 15-minute booking fails the test and reopens the work. Withdrawal can end the conversation while cleanup remains. Assign an owner for cancellation and notice. Let the attendee decline without disclosing why. Direct evidence can spare an extra confirmation click. Silence is no consent to attend. [Winograd, pp. 8–9](reading-list.md#주-8-요청과-약속) and [RFC 5546, ``3.2.2, 3.2.3 and 3.2.7](https://www.rfc-editor.org/rfc/rfc5546.html#section-3.2.2) ([Korean notes](reading-list.md#일정-데이터)).
+A coordinator promising to ask is no promise from Minsu. Refusal may close a request unfulfilled. A 3:30 counteroffer requires renewed agreement if the requester is only free until 3:30. Match both replies to the current time and duration before booking. If the time changes, reopen the agreement and have the coordinator check both responses against the new version. The coordinator reports the event ID. A 15-minute booking fails the test and reopens the work. Withdrawal can end the conversation while cleanup remains. Assign an owner for cancellation and notice. Let the attendee decline without disclosing why. Direct evidence can spare an extra confirmation click. Silence is no consent to attend. [Winograd, pp. 8–9](reading-list.md#주-8-요청과-약속) and [RFC 5546, sections 3.2.2, 3.2.3 and 3.2.7](https://www.rfc-editor.org/rfc/rfc5546.html#section-3.2.2) ([Korean notes](reading-list.md#일정-데이터)).
 
 Compare the walking group with a team meeting. A manager hears “I’ll try” as agreement. Could Minsu safely decline? Before recording anything, ask privately how to mark it and offer “undecided,” refusal or a counteroffer without a reason. If a coordinator already shared an incorrect acceptance, have them correct it to unconfirmed and notify recipients without revealing private circumstances. Apply any new answer only to its matching invitation.
 
