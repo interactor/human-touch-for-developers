@@ -19,7 +19,7 @@
 
 </details>
 
-**옮길 때** 저장소 전체를 같은 구조로 두세요. 루트 교재와 읽을거리·양식, `learner-state/`, 공통 튜터와 주제별 안내가 든 `skills/`가 함께 필요합니다. 스킬 하나로 옮기려면 저장소 루트에서 `python3 -I skills/human-touch-coach/scripts/bundle.py 대상폴더`를 실행하세요. 그 아래 새 `human-touch-coach`에 교재와 연습 안내가 함께 들어갑니다. 개인 기록은 복사하지 않습니다.
+**옮길 때** 저장소 전체를 같은 구조로 두세요. 루트 교재와 읽을거리·양식, `learner-state/`, 공통 튜터와 주제별 안내가 든 `skills/`가 함께 필요합니다. 스킬 하나로 옮기려면 설치본이 아닌 원본 저장소 루트에서 `python3 -I -X utf8 skills/human-touch-coach/scripts/bundle.py 대상폴더`를 실행하세요. 그 아래 새 `human-touch-coach`에 교재와 연습 안내가 함께 들어갑니다. 개인 기록은 복사하지 않습니다.
 
 ## 읽은 뒤 연습하기
 
@@ -33,4 +33,4 @@
 
 > 이번에는 저장하지 마세요. 이번 주 본문을 읽고 첫 답을 썼어요. 그 답을 보여 주지 않고도 스스로 빈 근거를 찾을 수 있게 질문 하나만 해 주세요.
 
-예전 주차를 이어 가려면 번호와 마지막으로 해 본 일을 말하세요. [대응표](../curriculum.md#이전-진도에서-이어가기)에서 새 글을 골라도 이전 진도가 바뀌지 않습니다. [English](../english.md#weekly-sheet)
+예전 주차를 이어 가려면 번호와 마지막으로 해 본 일을 말하세요. [대응표](../curriculum.md#이전-진도에서-이어가기)에서 새 글을 골라도 이전 진도가 바뀌지 않습니다. [Resume in English](../english.md#weekly-route)

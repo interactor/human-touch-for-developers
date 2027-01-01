@@ -61,7 +61,7 @@
 
 내 첫 답을 하나의 제안으로 놓고 보니 확인할 게 생겼습니다. ‘지난 토요일과 오늘이 같다고 볼 근거가 있나?’ 빨리 골랐다는 이유로 내 판단이 틀렸다고 할 수 없고, 매대 앞에서 오래 고민한다고 동생의 일정이 떠오르는 것도 아닙니다.
 
-이번엔 동생에게 문자를 보내려고 목록을 닫아 봅시다. ‘아까 몇 시에 누가 적었더라?’ 방금 본 정보를 잠깐 붙들고 쓰는 데 **작업기억**을 씁니다. 이때 작업기억에 걸리는 부담을 **인지부하**라고 합니다. 학습을 다룬 스웰러와 동료들의 논문은 작업기억의 용량과 시간에 관한 제약을 설명하면서 익숙한 정보와 낯선 정보를 구분합니다.<sup>[6](#주-6)</sup>
+이번엔 전화 대신 문자를 보낸다고 해 봅시다. 문자를 쓰려고 목록을 닫았습니다. ‘아까 몇 시에 누가 적었더라?’ 방금 본 정보를 잠깐 붙들고 쓰는 데 **작업기억**을 씁니다. 이때 작업기억에 걸리는 부담을 **인지부하**라고 합니다. 학습을 다룬 스웰러와 동료들의 논문은 작업기억의 용량과 시간에 관한 제약을 설명하면서 익숙한 정보와 낯선 정보를 구분합니다.<sup>[6](#주-6)</sup>
 
 > “these limits effectively applied only to novel, not familiar information” — [Sweller et al. (2019), Cognitive Architecture and Instructional Design: 20 Years Later, Human Cognitive Architecture Used in 1998 둘째 문단](#주-6)<br>
 > “이런 한계는 사실상 익숙한 정보에는 적용되지 않고 낯선 정보에만 적용됐다” (교안 번역)
@@ -107,8 +107,7 @@
 
 </details>
 
-<details>
-<summary>주와 참고문헌</summary>
+## 주와 참고문헌
 
 본문에서는 주 6과 주 8을 씁니다. 나머지는 서문과 10주차, [선택 모듈](modules.md)의 참고용입니다. 이전 판에서 찾아올 수 있도록 번호를 유지했습니다.
 
@@ -147,5 +146,3 @@ Aïmen Khacharem, Khaled Trabelsi, Florian A. Engel, Billy Sperlich & Slava Kaly
 ### 주 8
 
 Daniel Kahneman (2011). [Thinking, Fast and Slow](https://us.macmillan.com/books/9780374275631/thinkingfastandslow/). 영어 초판, Farrar, Straus and Giroux. 1장 ‘The Characters of the Story’의 ‘Two Systems’와 ‘Plot Synopsis’에서 자동으로 떠오르는 인상과 주의를 들여 검토하는 일을, ‘Useful Fictions’에서 이 비유의 한계를 설명합니다. 확인한 전자 문서에는 인쇄 쪽 번호가 없습니다. 메모를 고르는 일은 이 수업의 응용입니다.
-
-</details>

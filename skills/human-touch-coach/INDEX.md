@@ -4,7 +4,7 @@
 
 먼저 [공통 절차](../tutor-protocol/SKILL.md)를 읽는다. 한국어 1주는 [장보기](../../week-1.md), 8주는 [회의](../../week-8.md), 12주는 [반납함](../../templates.md#처음과-마지막)과 마지막 장까지 확인한다. 영어판은 각 주 영어 글과 마지막 장으로 마친다. 필독을 다 읽고 스스로 초안을 쓴 뒤에만 주제 연습을 연다. 다른 주의 비교를 미리 열지 않는다. 10주에는 대안과 방향 중 막힌 쪽부터 묻되 마지막에는 한 약속으로 잇는다.
 
-이번 주 안에서만 연다. [5주 접근성](../../curriculum.md#말하지-않고-이어-보기) · [English](../../english.md#a-silent-remote), [8주 개발 지시](../../week-8.md#찾아-달라고-했는데) · [English](../../english.md#i-asked-you-to-find-it) · [첫 답 뒤 선택 시험](../../acceptance.md), [12주 마지막 장](../../curriculum.md#컴퓨터가-사라진-뒤에-남는-것) · [English](../../english.md#what-remains-when-the-computer-disappears).
+이번 주 안에서만 연다. 표의 질문은 길잡이다. 주제 연습에서 이미 같은 판단을 들었다면 다시 묻지 않는다. [5주 접근성](../../curriculum.md#말하지-않고-이어-보기) · [English](../../english.md#a-silent-remote), [8주 개발 지시](../../week-8.md#찾아-달라고-했는데) · [English](../../english.md#i-asked-you-to-find-it) · [첫 답 뒤 선택 시험](../../acceptance.md), [12주 마지막 장](../../curriculum.md#컴퓨터가-사라진-뒤에-남는-것) · [English](../../english.md#what-remains-when-the-computer-disappears).
 
 매주 [취향 노트](../../templates.md#취향-노트) · [English](../../english.md#weekly-sheet)에서 한 곳을 이번 결과에 합친다. [브랜드와 취향](../brand-judgment/SKILL.md)을 참고해 해당 주의 질문만 쓴다. 개인 기록 대신 본인이 채웠다는 말로 확인한다. 10주의 첫 사용 → 11주의 같은 약속과 과업 → 12주의 세 곳별 두 선택을 이어서 확인한다.
 
@@ -20,8 +20,8 @@
 | [8](../../curriculum.md#8주차) · [EN](../../english.md#week-8) | 지금 보고 있는 사건은 어느 부탁의 증거인가요? | [회의 조율과 수락](../conversation-action/SKILL.md) | 담당자와 증거가 붙은 두 요청의 흐름에 고친 개발 지시와 실패 조건 표시 · 브랜드 한 곳 |
 | [9](../../curriculum.md#9주차) · [EN](../../english.md#week-9) | 틀리면 계획을 접을 가정을 가장 싸게 어떻게 확인할까요? | [가정 검증과 가격](../discovery-habits/SKILL.md) | 세 가지 대안과 검증 카드의 판정 · 브랜드 한 곳 |
 | [10](../../curriculum.md#10주차) · [EN](../../english.md#week-10) | 매출이 나도 하지 않을 일은 무엇인가요? | [대안과 포지셔닝](../positioning/SKILL.md) · [브랜드와 취향](../brand-judgment/SKILL.md) | 대안과 비교한 소개·첫 화면, 지킬 약속과 거절할 선택, 첫 사용 · 브랜드 한 곳 |
-| [11](../../curriculum.md#11주차) · [EN](../../english.md#week-11) | 그 약속을 같은 과업에서 다시 썼을 때 어떤 일이 일어났나요? | [근거 비평과 전이](../capstone-evidence/SKILL.md) | 같은 과업으로 약속을 다시 시험한 근거와 반론, 유지·수정·포기 판정 · 브랜드 한 곳 |
-| [12](../../curriculum.md#12주차) · [EN](../../english.md#week-12) | 세 곳에서 하나씩 배운 선택과 거절한 선택이 어디에 보이나요? | [근거 비평과 전이](../capstone-evidence/SKILL.md) | 첫 답과 재선택, 세 곳에서 배울 점과 뺄 점, 전이와 멈춤·복구를 담은 다음 결정 · 브랜드 한 곳 |
+| [11](../../curriculum.md#11주차) · [EN](../../english.md#week-11) | 그 약속을 같은 과업에서 다시 썼을 때 어떤 일이 일어났나요? | [근거 비평과 전이](../capstone-evidence/SKILL.md) · [브랜드와 취향](../brand-judgment/SKILL.md) | 같은 과업으로 약속을 다시 시험한 근거와 반론, 유지·수정·포기 판정 · 브랜드 한 곳 |
+| [12](../../curriculum.md#12주차) · [EN](../../english.md#week-12) | 세 곳에서 하나씩 배운 선택과 거절한 선택이 어디에 보이나요? | [근거 비평과 전이](../capstone-evidence/SKILL.md) · [브랜드와 취향](../brand-judgment/SKILL.md) | 첫 답과 재선택, 세 곳에서 배울 점과 뺄 점, 전이와 멈춤·복구를 담은 다음 결정 · 브랜드 한 곳 |
 
 [원문 인용과 교안 번역](../../reading-list.md#실습에-쓴-자료)은 각각 표시한다. [메모 선택](../../templates.md#무엇을-남길-것인가)은 매주 자신의 일과 비교한다.
 
