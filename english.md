@@ -10,8 +10,6 @@ You can finish in English. In quotations, follow the title for the original sour
 
 In the [official interview](https://sequoiacap.com/podcast/ben-horowitz-on-what-makes-a-great-founder/), Ben Horowitz describes an engineer expecting a direct answer while a sales candidate tries to understand the question. Our exercise borrows that curiosity. Try answering first, then asking what happened.
 
-> “They’re gonna try and figure out why they’re being asked that question.” — [Ben Horowitz (2026)](reading-list.md#서문-대담), [Ben Horowitz On What Makes a Great Founder](https://sequoiacap.com/podcast/ben-horowitz-on-what-makes-a-great-founder/), Main conversation, hiring a head of sales
-
 ## First ten minutes
 
 Just before you leave work, your sister texts you.
@@ -29,9 +27,13 @@ You were planning to stop by the store near home. You live together and share a 
 
 > I’m heading out too. If you’re going, I’ll pick up the dry cleaning.
 
-**3 minutes.** She’s putting on her shoes. Would you send your reply as it stands? Add anything she still needs to know.
+**3 minutes.** She’s about to leave. Would you send your reply as it stands? Add anything she still needs to know.
 
 **2 minutes.** Compare “I was thinking about it” and “Yes, I’ll do the shopping.” Which reply would let her head straight to the cleaners? What did she actually say and what did you infer?
+
+Horowitz was describing candidates for a sales job. How would you find out why your sister was asking?
+
+> “They’re gonna try and figure out why they’re being asked that question.” — [Ben Horowitz (2026)](reading-list.md#서문-대담), [Ben Horowitz On What Makes a Great Founder](https://sequoiacap.com/podcast/ben-horowitz-on-what-makes-a-great-founder/), Main conversation, hiring a head of sales
 
 </details>
 
@@ -50,6 +52,8 @@ Read this week's English section, pause for your own answer, then open the compa
 Prepare for 50–80 minutes (60–90 in week 11, 30–60 in week 12). Spend 10–30 minutes applying your decision. Weeks 1–11 use 90 minutes each. Review for 10, choose independently for 15, test on paper for 20, rest for 5, challenge and revise for 25, then plan the next check for 15. Compare your texts in the first review. Reuse your reply if you’ve already written it. Circle the controls and draw arrows for the turns in week 1. In week 5 a partner can play the TV. Ask whose goal was met in week 8. Week 12 uses 10 for review, 60 for talks and feedback, 5 for a break and 15 for plans.
 
 All uncredited scenes are fictional. Ask the facilitator to speak last. Read the person’s words and the designer’s interpretation in different voices. No contact, recording or sensitive data is required. The coach must never invent testimony, motives or observations. Use fictional examples only when labelled. After a request to skip records or in a group, never inspect personal files or consent. To resume, ask about the last exercise and let the reader choose where to restart without rewriting history. When testing a design, include a way to decline, correct it or stop.
+
+Compare your text with a library reply in week 12. You’ll also choose a screen and features again. The places you remember will help you decide what your product can promise in week 10.
 
 **One brand each week.** After your own answer, use the same [weekly line](#weekly-sheet) for one brand you have personally encountered. Choose a different one each week, **12 in all**. You may start with ten favorites and count each of those encounters once toward the twelve. There is no extra list to research. A restaurant, clothing label, furniture maker, hotel, car, publisher or app can count. Recall a borrowed book or try a free service. You need no purchase, interview or AI. Give places nicknames. Mark memory, personal reaction and guesses about intent separately.
 
@@ -82,7 +86,7 @@ On your way home from work, you stop at the store. You open the shopping list yo
 
 **One carton or two?**
 
-You live together. Whenever either of you notices you’re out of something, you add it to the list on your phone. Whoever gets home first does the shopping. Today it’s your turn.
+You live together. Whenever either of you needs something, you add it to the list on your phone. Whoever gets home first does the shopping. Today it’s your turn.
 
 Before you open the fridge at the store, write down what you’d do and why. If you’d rather ask, write the text you’d send. This story and its dialogue are fictional.
 
@@ -97,13 +101,13 @@ At the store that evening, I see my sister’s name on the later entry. I call h
 
 “Oh, I just saw we were out. One’s fine.”
 
-I reach for a carton and remember last Saturday. I’d written it down first that day, too. My sister took the carton from me at the door and slipped it into her bag.
+I reach for a carton and remember last Saturday. I’d written it down first that day, too. My sister took the carton from me at the door and turned to leave.
 
-“This one’s for the get-together tomorrow. Where’s ours?”
+“This one’s for the get-together tonight. Where’s ours?”
 
 That evening I put my shoes back on.
 
-Same names, same order. Today we both noticed an empty fridge. On Saturday the milk was going to two places. **When did I know one would do today? When I saw her name or when I heard her answer?**
+Same names, same order. Today we both noticed we were out. On Saturday the milk was going to two places. **When did I know one would do today? When I saw her name or when I heard her answer?**
 
 Now you get to decide what the notes app shows first. You have a basket in one hand and room for three rows on your phone.
 
@@ -183,20 +187,24 @@ What if you have the remote but can only stop playback by speaking? In [week 5](
 
 ### Week 2
 
-**How much would you pay for the same 23 days?**
+**Would you pay ₩4,000 a month for the 30 days you had for free?**
 
-You currently keep notes for 30 days. Tomorrow, keep 7 days free or 30 days for ₩4,000 per month. Older free notes are deleted. Both plans allow export. Write your choice and ceiling.
+Saturday morning. Your sister holds up the empty milk carton. “How many did we buy last time?” You find a photo of the receipt in the shopping list. Last Friday. Eight days ago.
+
+A notice appears. Notes currently last 30 days for free. From tomorrow, new notes last seven days for free or thirty for ₩4,000 a month. Older notes are unaffected. Both options let you export before expiry. Pick a plan and your monthly ceiling on paper.
 
 <details>
 <summary>Compare after writing</summary>
 
-Compare a single change. Show different readers the same facts with “Keep 23 extra days” or “Lose 23 days on the free plan.” Test recall of deletion dates separately from preference. Another trial could vary only a random comparison number before an estimate. A third could change the starting plan alone. Familiarity could also affect a choice.
+I’d pay. With a seven-day limit I couldn’t have found that photo. My sister would put the receipt on the kitchen calendar. “When did we ever look one up before today?” Who will have to remember to copy the next one?
+
+Make two cards. Change just the headline, “Keep 23 extra days” or “Lose 23 days on the free plan.” Or change just a random comparison number before estimating (₩2,000 or ₩8,000, clearly not a previous price), or only the starting plan with no existing notes or switching costs. Give each willing reader one random version. Alone, use the second to challenge your first choice. Cover the card. Can you state the next bill and deletion date?
 
 [Anchoring](https://doi.org/10.1126/science.185.4157.1124) concerns estimates shifting toward a starting point (p. 1128). [Framing](https://doi.org/10.1126/science.7455683) concerns descriptions of equivalent outcomes (p. 453, problems 1–2). [Loss aversion](https://doi.org/10.2307/2937956) gives losses more weight than equivalent gains relative to a reference point (1991 model, p. 1039). [Sources](reading-list.md#판단).
 
 </details>
 
-“Keep it or lose it.” May an assistant turn my choice under that framing into automatic renewal? Point to the actual expiry and charge on both cards. If changing the framing alone changes your decision, reconsider what you authorize by default.
+If someone chooses free expecting the photo on day eight, what would you make clearer? Would you let an assistant infer consent to renew? Revisit your ceiling after trying an export. Keep the cards now for week 9. Leave effects unknown until you have evidence. Next, what else escaped your notice?
 
 **Weekly** — Keep one pair of cards with a reason you might change your mind. Use fictional prices only. Who pays in time to export their notes? Keep refusal and cancellation accessible. Save the cards for week 9. **Brand 2 of 12.** With similar quality and features, what would make you choose this one?
 
@@ -204,7 +212,23 @@ Compare a single change. Show different readers the same facts with “Keep 23 e
 
 **What else was beside the box?**
 
-Find where you would type “Seoul Station” on Google, Naver, Baidu and Yahoo! JAPAN. Predict the cue before sketching a field and nearby links. What do you remember once you cover the page?
+You step off the train. A friend calls. “I’m outside. Where were we meeting?” Two notes say “Meeting point.” You wrote one yesterday. Your friend sent the other last week. **Which do you open first, and why?**
+
+<details>
+<summary>Open the notes after choosing</summary>
+
+Mine says “Same place.” Hers says “By the clock at Seoul Station.” I opened the newest note and needed another tap. She recognized her name. Before promoting names over dates, ask how she found the place last time.
+
+</details>
+
+Switch tasks. Help your friend find where to type “Seoul Station” on four home pages. Predict the first touch. No visit is required.
+
+| Home | Prediction | First touch | Later recollection |
+|---|---|---|---|
+| Google | | | |
+| Naver | | | |
+| Baidu | | | |
+| Yahoo! JAPAN | | | |
 
 <details>
 <summary>Compare after writing</summary>
@@ -219,7 +243,9 @@ Changing surrounding links alone could test one hypothesis. The study counted de
 
 </details>
 
-A search assistant leads with local news based on language alone. If two readers with the same setting start in different places, let them reorder the page and repeat the task. What did you attribute to culture?
+Alone, fill only predictions. With consent, record a first touch separately from what someone later describes. Someone closing search history might be thinking of the person waiting behind them. Ask before guessing. Should an assistant put news first based on language alone or keep a direct route to maps?
+
+Go back to the notes. Change one cue, say, show a preview of the text. Would you still open the newest? Next time we’ll hide the sender’s name.
 
 **Weekly** — Separate prediction, first action and later recollection for each home. Mark missing data. On a shared device, could clearing history mean something other than failing to find search? Ask how a session usually ends. **Brand 3 of 12.** Would you notice that detail elsewhere or with different company?
 
@@ -227,10 +253,12 @@ A search assistant leads with local news based on language alone. If two readers
 
 **Would you open the same invitation from a friend?**
 
-Predict requests, first notes and next-day returns separately. Compare a tester’s invitation with one sent directly. Would a popular badge change your prediction?
+After a Sunday walk you want to suggest a route for next month. A friend sends an invitation to try a shared notes app. “Let’s each add a walk.” Would you open it tonight? What if the operator offered the same invitation? Pick a way to invite people. Predict requests separately from first notes and next-day returns.
 
 <details>
 <summary>Compare after writing</summary>
+
+I opened the link but posted nothing. Would I have to lead the walk? A friend added a trail right away. “I needed someone to go with.” Both reactions are fictional. Adding a popularity ranking now would make the sender’s effect harder to isolate.
 
 [Naver ended its trending query service on February 25, 2021](reading-list.md#검색-순위와-초대). The operator discussed changing information choices. Reporting described manipulation controversies. Neither establishes a single motive or cause. A contemporary Whale review describes extra friend codes. A planner remembers strong interest in a community. That impression cannot measure adoption.
 
@@ -238,9 +266,7 @@ Keep supply, recipients’ eligibility, message and deadline fixed. Randomly spl
 
 </details>
 
-Would the same rating question get a different answer from the TV itself and from a separate survey? Count wrong starts independently.
-
-The helper wants to skip review based on ratings it collected itself. What if someone fixes a wrong date and still gives five stars? Look for a rating change with the speaker alone. Check corrections and ask about delegation separately.
+Leave rates blank without usage data. A private way in might change my choice if I had to ask in public. How would you revise yours? A friend might hear “I loved it” while I still jot routes on paper. Could an assistant skip review on the strength of a rating it collected? Next week, check whether the person you meant to tell got your route.
 
 **Weekly** — Test a paper invitation, note harm and choose one first action to watch. Try the rating exercise below if useful. **Brand 4 of 12.** What did you see when you wanted to recommend it or keep it to yourself?
 
@@ -263,7 +289,7 @@ Did your prediction concern a response or a test score?
 
 **Did a second tap mean the first one failed?**
 
-Watch a fictional writer tap Save, look at a teammate’s picture and tap again. Sketch the next cue. What might the writer expect? Choose a log, observation or interview to investigate one question. What would it miss?
+Home from a walk, your friend types “Let’s meet by the river next time,” taps Save, glances at your little photo and taps Save again. “Did you get it?” Your phone is quiet. **Would you block the second tap?** What might your friend expect? For the paper test pick this scene or [the silent TV](#a-silent-remote). One is enough.
 
 <details>
 <summary>Compare after writing</summary>
@@ -272,13 +298,13 @@ The writer thought Save would share. A slip might instead mean reaching for the 
 
 > “I call any physically perceivable cue a signifier” — [Don Norman (2008)](reading-list.md#주-1-사용성-점검), [Signifiers, not affordances](https://jnd.org/signifiers-not-affordances/), definition before the Signifiers, Not Affordances subheading
 
-Choose a method. A tap log can count recorded presses, observation can reveal an obstructed screen, and a private interview may help explain what it meant to share in front of a manager. Do not infer pressure from mere presence. [GOV.UK guidance](reading-list.md#조사-방법). Try “Saved on this device only.” If the writer still taps twice, check delay. Ask what they expected only after recording the action.
+Choose a method. A tap log can count recorded presses, observation can reveal an obstructed screen, and a private interview may help explain what it meant to share in front of a friend. Do not infer pressure from mere presence. [GOV.UK guidance](reading-list.md#조사-방법). Try “Saved on this device only.” If the writer still taps twice, check delay. Ask what they expected only after recording the action.
 
 </details>
 
 #### A silent remote
 
-You have a guest. You would rather keep the title to yourself. You switch off the microphone. “Say Help for more options.” Where can you start? Consider losing sight of the screen or being unable to hear, separately. What must you know? What must you decide for yourself? Draw one route first.
+The child beside you has finally fallen asleep. You put on headphones, mute the TV microphone and try to resume last night’s show. “Say Help for other ways to watch.” You don’t remember which episode. How can you choose, stop a wrong episode and check your correction without speaking? Try again without sight or without sound. What must you know and control?
 
 <details>
 <summary>Look for a dead end</summary>
@@ -303,11 +329,13 @@ When should the agent pause? In [Peng et al., Morae, UIST 2025, §§6.1–6.2](h
 
 </details>
 
-For Save, use the keyboard to check “Saved”, choose Share separately and remove a wrong recipient before sending. Paper can reveal a missing step. If available, try the implementation with keyboard and screen reader. Separately, with consent, observe people using their usual controls. Label untested steps. No single trial establishes accessibility.
+Blocking the second tap still leaves your friend waiting. For Save, check “Saved on this device only” with the keyboard. Choose Share separately, remove a mistaken recipient before sending, verify who got access and offer withdrawal and notice afterward. Paper reveals missing steps. Try a keyboard and screen reader on the real implementation if available. With consent, check separately with people using their usual controls. Mark untested steps. A single trial cannot establish accessibility.
 
-For the paper test you may substitute the TV scene. Disclose the simulation. With the same list and an option to mute the microphone, a partner plays the TV by handing over prewritten cards according to a rule. Trace the steps to stop a wrong video and extra replies to repeated prompts. Ask what the viewer expected at that point. Alone, alternate roles with the script and label the trace hypothetical. This cannot measure speech recognition accuracy or real latency.
+For the paper test you may substitute the TV scene. Disclose the simulation. With the same list and an option to mute the microphone, a partner plays the TV by handing over prewritten cards according to a rule. Trace the steps to stop a wrong video and extra presses caused by repeated prompts. Ask what the viewer expected at that point. Alone, alternate roles with the script and label the trace hypothetical. This cannot measure speech recognition accuracy or real latency.
 
-**Weekly** — Keep a trace separate from interpretation, including how to check and correct the result on an alternative route. If you chose Save, ask a consenting reader to make a note available to a teammate or use the fictional trace. Bring the uncertain moment to week 6. **Brand 5 of 12.** What cue was there when your hand moved or hesitated?
+Would you still block the action? Mark the step you can’t explain until you ask. Next week, try asking without suggesting your answer.
+
+**Weekly** — Keep a trace separate from interpretation, including how to check and correct the result on an alternative route. If you chose Save, ask a consenting reader to make a note available to a friend or use the fictional trace. Bring the uncertain moment to week 6. **Brand 5 of 12.** What cue was there when your hand moved or hesitated?
 
 **Try this screen in place of your own.** Go back to the milk entries. Now the names only appear when you open a note. You see “18:05 Milk” and “08:10 Milk.” You want to reply to your sister’s entry. Sketch one change. In your decision, name the visible cue, a possible error and the first note you expect them to open. What would change your mind?
 
@@ -324,13 +352,15 @@ A tap alone does not measure mental load.
 
 ### Week 6
 
-**What did “yes” leave out?**
+**Why ask about incoming orders?**
+
+Lunch is over. One bag of food sits by the till. The owner knows you work on an ordering app. “Can I get delivery orders here too?” You know orders from A arrive automatically. You haven’t checked cancellations or other services. **What do you say now?** Nobody’s connected the bag to the question.
 
 #### The Question Behind the Question
 
-The [Horowitz interview](https://sequoiacap.com/podcast/ben-horowitz-on-what-makes-a-great-founder/) about hiring a head of sales is optional. The following customer case and reply are fictional.
+“Did the save message confuse you?” and “Were you worried about waking the child?” both suggest an answer. Whichever scene you tried, leave room for another account. Try that with the owner. The [interview about hiring](reading-list.md#서문-대담) is optional.
 
-**Write first.** A customer asks a fictional ordering service, “Do you integrate with delivery platforms?” Your notes confirm automatic order imports from Platform A. They say nothing about cancellations or other platforms. Cover the reply and commentary. Within the ten-minute rehearsal, answer directly, flag unknowns, list at least three distinct possible motives and write your own question. What would “Yes” to “Would you use the integration?” leave unknown? Keep the interviewer fixed. Rewrite your question to invite a recent sequence of actions without suggesting a problem. Work alone on paper or draft separately before one reader reveals the reply.
+Keep the part of your reply you know. Flag unknowns and write three possible reasons for asking. What does a “yes” to “Would you use it?” leave open? Ask about the last order without naming a problem. Alone, cover the reply. In a group, draft separately first.
 
 <details>
 <summary>Read the customer’s reply after drafting</summary>
@@ -352,16 +382,12 @@ Which words in your question take the customer back to that day?
 
 </details>
 
-If you recruit only public invitation seekers, who is missing? Sketch a private volunteer route open even to nonparticipants. Rewrite “Was asking embarrassing?” before reading on.
-
-A customer left a long queue. Write a past-event question before opening their second account.
-
 <details>
-<summary>After writing, look for a counterexample</summary>
+<summary>Check the next day after revising your question</summary>
 
-Try “What happened the last time you came across a new browser?” Volunteers still select themselves. A few accounts and observations cannot establish prevalence or causality.
+The next day the owner reads a paper slip with her back to the screen. Was she doing that yesterday? Separate today’s fictional observation from yesterday’s account. What might rule out your explanation?
 
-“Yesterday the line was longer, but they promised five minutes. Today I had a meeting and no estimate.” If you assumed queue length alone drove the choice, consider uncertainty before a deadline. Did yesterday also involve a meeting? Seek a case where a known wait still led someone to leave.
+If she saw the cancellation before cooking and the paper ticket was issued later, investigate the handoff. What would a change of color on the screen fix?
 
 Fitzpatrick looks for a cost when assessing commitment.
 
@@ -371,35 +397,45 @@ Fitzpatrick looks for a cost when assessing commitment.
 
 </details>
 
-A simulated customer wants cancellation alerts. Use that line to rehearse “What happened after the last order came in?” Leave the cause open until you hear or see real evidence. If the mix-up happened on a paper ticket, which change would you withdraw?
+**Optional.** Instead of the kitchen follow-up, draft a question for someone who never posted an invitation request. How did they first encounter a new browser? Sketch a private way to volunteer. Self-selection remains. Or ask why a customer left the queue. “Yesterday’s line was longer but they promised five minutes. Today I had a meeting and no estimate.” How could you test whether length alone mattered?
+
+Revisit your first reply. Keep only the owner’s words in the assistant’s summary and flag the next action to check. We still don’t know why the bag was there. In week 9 we’ll check when the message arrived. First, what does the customer do when the reply never arrives?
 
 **Weekly** — Separate what you heard from what you saw. Revise the question and one hypothesis. Check a second occasion and name a counterexample. One speaker cannot establish a pattern. What action would you interrupt next? **Brand 6 of 12.** What did you do last time? Which intention did you supply yourself?
-
 
 ### Week 7
 
 **Did payment fail, or only the reply?**
 
-After a timeout the only button says Retry. Write what you want to do and what you need to know. Draw the screen for the buyer, cook and support desk.
+One stop before your bus reaches the café, you tap Pay for an iced coffee. The screen freezes. You refresh. All that’s left is Retry. The driver calls your stop. **Tap again?** Sketch what you want to see before you get off. What can you do now?
 
 <details>
 <summary>Compare after writing</summary>
 
-In one trace the charge went through. In another the request never arrived. The same blank screen fits both. Add lookup by order ID before retrying. If lookup fails, show the last known state and who checks next, by when.
+“Nothing on our list yet,” says the barista. That fits two fictional records.
+
+| Check | A | B |
+|---|---|---|
+| Payment service | One approval, lost reply | Request confirmed absent, no approval |
+| Café | Acceptance unknown | No order confirmed |
+
+In A, check the same order with the café. If missing, a named person arranges reversal or recovery with the buyer. In B offer a new payment as a choice. The empty counter alone proves neither case. No lookup button blocks action. “Processed” leaves interpretation open.
 
 Dix et al. distinguish the gulf of execution (turning an intention into action) from evaluation (reading the result). Check visibility, recovery, task transfer and the work your shortcut creates for others. [Slides, chapters 3, 4, 7 and 13](reading-list.md#상호작용).
 
 </details>
 
-If you tried week 4’s rating comparison, change only the real sender label on paper. Allow skipping. Would a high rating excuse an incorrect note date? Keep error correction separate from ratings.
+Sketch what the buyer, barista and support worker each see and can change. Replace the payment agent’s retry with a status check under the same ID. If it fails, show the last check, who investigates and when to expect news. Add a late approval. One receipt on the phone and through the API? One drink on the barista’s list? Back on the bus, what verb should follow “Retry”? Next, is “Sent” enough to reserve a meeting room?
 
-Replace the payment agent’s retry with a lookup by order ID. Overlay a late reply. Do the UI and API lead to the same receipt? While the result is unknown, who can check without charging again?
+**Optional after recovery.** If you tried week 4’s rating comparison, change only the real sender label on paper. Allow skipping. Would a high rating excuse an incorrect note date? Keep error correction separate from ratings.
 
-**Weekly** — Draw a recovery path and assign the handoff. Whose work increases if the buyer sees less detail? Would a five-star rating excuse swapped dates in the note helper? Track corrected errors separately. **Brand 7 of 12.** When something went wrong, where did you find the next step? What remains unknown if it never happened?
+**Weekly** — Draw a recovery path and assign the handoff. Whose work increases if the buyer sees less detail? **Brand 7 of 12.** When something went wrong, where did you find the next step? What remains unknown if it never happened?
 
 ### Week 8
 
 **Done. But are we finished?**
+
+Saturday, 2:10 pm at the library. A friend and Minsu need 30 minutes today to plan a group walk. Only one room is left. Other groups can’t use it if you reserve it. Your friend’s scheduling assistant shows a green check and “Done.” **Would you reserve the room?**
 
 A says “Send Minsu an invitation for 3 pm.” B says “Agree on a time with Minsu and schedule a meeting.” Both meetings last 30 minutes today in Seoul. A permits one send. B permits booking only after agreement. Write two completion tests and name the person accountable.
 
@@ -414,17 +450,17 @@ Winograd’s human Conversation for Action separates request, promise, report an
 
 A coordinator promising to ask is no promise from Minsu. Refusal may close a request unfulfilled. A 3:30 counteroffer requires renewed agreement if the requester is only free until 3:30. Match both replies to the current time and duration before booking. If the time changes, reopen the agreement and have the coordinator check both responses against the new version. The coordinator reports the event ID. A 15-minute booking fails the test and reopens the work. Withdrawal can end the conversation while cleanup remains. Assign an owner for cancellation and notice. Let the attendee decline without disclosing why. Direct evidence can spare an extra confirmation click. Silence is no consent to attend. [Winograd, pp. 8–9](reading-list.md#주-8-요청과-약속) and [iTIP REQUEST, REPLY and COUNTER](reading-list.md#일정-데이터).
 
-A manager hears “I’ll try” as agreement. Could Minsu safely decline? Ask privately how to record it, permit refusal or correction without a reason and have the coordinator correct shared status without disclosing private circumstances.
+Compare the walking group with a team meeting. A manager hears “I’ll try” as agreement. Could Minsu safely decline? Before recording anything, ask privately how to mark it and offer “undecided,” refusal or a counteroffer without a reason. If a coordinator already shared an incorrect acceptance, have them correct it to unconfirmed and notify recipients without revealing private circumstances. Apply any new answer only to its matching invitation.
 
 Roles and recovery rules in this case are our design choices. Our extension lets AI propose times and hands exceptions back to the human coordinator. A delayed acceptance for an earlier slot must not close the new request.
 
 </details>
 
-Back at the TV, showing a list and starting playback are observable. If the wrong video starts, whose request was fulfilled? Give the viewer a way to stop and correct it. Applying a model of human commitments here is our design exercise.
+Now they’ve agreed on a time. Did they ask you to book a room? Did they agree to put the host’s private question on the wall?
 
 #### I asked you to find it
 
-Your laptop is mirrored on the meeting room wall. The last question in your notes is “Should we replace the lead?”
+Your laptop is mirrored on the library meeting room wall. The last question reads “Should we change who leads the walk?”
 
 **First instruction.** “Find my last question when the meeting starts.”
 
@@ -452,18 +488,22 @@ Let people or external agents using an app with no AI look up current state and 
 
 </details>
 
+Return to your friend’s phone. I’d show dispatch and Minsu’s reply separately, then ask who should book. Which part of your first decision still holds?
+
 **Weekly** — Test both requests with an outdated reply or withdrawal. Keep actor, version, evidence, recovery and one risk under each. Rewrite one instruction and show a failing case. **Brand 8 of 12.** What did you take as a promise? What actually got done?
 
 ### Week 9
 
 **Which assumption could sink the plan?**
 
-A cancelled meal is made again. Compare a screen change, a revised paper ticket and a different order of work. Pick a desired outcome, an assumption to check first and a stop rule.
+“Stop! That was cancelled!” The cook has already sliced the roll. The person taking orders knew. The cook just heard. What could save the next roll? Compare changing the display, revising a paper ticket and checking before cooking.
+
+Choose one case to test. For storage instead, try a new headline, a deletion date or a preview before saving. Both options allow export. Seven days free or thirty for ₩4,000 a month. Pick an outcome, the assumption most likely to undo your choice, a cheap check and a stop rule.
 
 <details>
 <summary>Compare after writing</summary>
 
-A receipt at 12:01, cooking at 12:02 and a screen alert at 12:03 suggest checking latency before color. This is fiction. Test value, usability, feasibility and viability separately. Torres gives the work a direction and distinguishes two activities.
+Cancellation logged at 12:01. Cooking starts at 12:02. The alert arrives at 12:03. I’d check delay before color. If the alert arrives on time but the cook reads only paper, keep the goal and test checking ticket numbers before cooking. Who has time at lunch? These are fictional trials. Test value, usability, feasibility and viability separately. Torres gives the work a direction and distinguishes two activities.
 
 > “in pursuit of a desired product outcome” — [Teresa Torres (2023)](reading-list.md#주-5-가정-찾기), [Everyone Can Do Continuous Discovery—Even You! Here’s How](https://www.producttalk.org/getting-started-with-discovery/), What Is Discovery? A Quick Overview, definition
 
@@ -473,11 +513,11 @@ What would a timestamp tell you about Cagan’s usability question?
 
 > “whether users can figure out how to use it” — [Marty Cagan (2017)](reading-list.md#주-6-제품-위험), [The Four Big Risks](https://www.svpg.com/four-big-risks/), first list, usability risk
 
-Compare your week 2 headline with a neutral one. If you varied a number or the starting plan, try “Keep 23 extra days” as the headline. Keep facts constant and give each reader only one card. Stop on a false belief in permanent free storage even if more people choose paid. Offer free export and a clear cancellation path. Stop if either is blocked. These decisions cannot establish willingness to pay.
+For the price case only, compare a headline with a neutral one. If you varied a number or the starting plan, try “Keep 23 extra days” as the headline. Keep facts constant and give each reader only one card. Stop on a false belief in permanent free storage even if more people choose paid. Offer free export and a clear cancellation path. Stop if either is blocked. These decisions cannot establish willingness to pay.
 
 </details>
 
-An assistant offers more storage. Put free export beside the week 2 offer. If someone extends without understanding the charge, stop the automatic renewal proposal. What other evidence would support willingness to pay?
+“Cancellation announced,” says the assistant. Who saw it, and when? For storage, stop automatic renewal if someone extends without understanding the price. Revisit your first choice. Next, which promise could even a favorite place struggle to keep?
 
 **Weekly** — Keep three options, a risk card, the cheapest check and a result or pending date. Carry only defensible promises into your introduction. **Brand 9 of 12.** What would surprise you here, even if it brought in revenue?
 
@@ -485,7 +525,31 @@ An assistant offers more storage. Put free export beside the week 2 offer. If so
 
 **What would you give up to keep your promise?**
 
-**Brand 10 of 12.** Across this encounter and the previous nine, what choice keeps winning you over?
+#### The usual?
+
+The lunch queue is growing behind me. The cook leans over. “The usual?” Only I can hear. All I have to do is nod. I like being remembered without holding everyone up.
+
+I bring that kindness to my meeting app. I connect the projector, open the app and see the last deferred question in giant type. Today there are guests.
+
+What would you borrow and what would you leave behind? If you chose on the home page, keep that answer. Draw the opening screen and the message during an outage before comparing.
+
+<details>
+<summary>After deciding who should see what</summary>
+
+I want hosts to pick up where they stopped, confident they control disclosure. I will mark where the host stopped and let them reveal the text. Even if sponsors pay for automatic previews, I will refuse them.
+
+- **Name and opening.** “Next Page.” Show “One pending question · View privately” without the text. Let the host end screen sharing first.
+- **Voice and features.** “Share now?” Separate preview from projection. Declining keeps the question.
+- **Price and support.** Show expiry before saving. Never charge for privacy. Use a reference number for support without sending the question.
+- **Outage.** “Offline. Last save unconfirmed.” Check privately without automatically reopening on the projector.
+
+My promise is “At the next meeting I can open the question privately first.” It fails if the text appears to others first or I cannot retrieve the question. Confidence is my hope. A screen trace cannot confirm it.
+
+</details>
+
+Would I have liked the cook calling my order out to the whole queue? Maybe what I valued was a low voice. Should the assistant speak or leave a quiet mark on my device?
+
+**Brand 10 of 12.** Start with one place you know. If you have nine earlier encounters, compare them now. Complete this comparison with your own experiences before finishing the course.
 
 Give two encounters the same verb. If you like being recognized, when might a customer prefer a fresh start? Choose a person and occasion, what they should be able to do, how you hope they will feel, a value to protect and something you would refuse even if it sold well.
 
@@ -502,27 +566,16 @@ Asking again could give a new member a way into the discussion. What did it mean
 
 </details>
 
-#### The usual?
-
-A fictional lunch counter. There is a queue. The cook leans over and quietly offers my usual. I like being remembered without holding everyone up. I bring that kindness to my meeting app. I connect the projector, open the app and see the last deferred question in giant type. Today there are guests.
-
-What would you borrow and what would you leave behind? Draw the opening screen and the message during an outage before comparing.
-
 <details>
-<summary>After deciding who should see what</summary>
+<summary>After writing your introduction, consider a client story</summary>
 
-I want hosts to pick up where they stopped, confident they control disclosure. I will mark where the host stopped and let them reveal the text. Even if sponsors pay for automatic previews, I will refuse them.
+Maccarone describes why he thought a particular client paid him.
 
-- **Name and opening.** “Next Page.” Show “One pending question · View privately” without the text. Let the host end screen sharing first.
-- **Voice and features.** “Share now?” Separate preview from projection. Declining keeps the question.
-- **Price and support.** Show expiry before saving. Never charge for privacy. Use a reference number for support without sending the question.
-- **Outage.** “Offline. Last save unconfirmed.” Check privately without automatically reopening on the projector.
+> “He was paying for my judgment.” — [Dan Maccarone (2026)](week-1.md#주-1), [Human-led is a losing brand](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8), opening client story
 
-My promise is “At the next meeting I can open the question privately first.” It fails if the text appears to others first or I cannot retrieve the question. Confidence is my hope. A screen trace cannot confirm it.
+That anecdote can’t establish willingness to pay for this app. Can you see the promise in the assistant’s greeting? Replace “I’ll handle it” with where to look privately and who decides to share. If a neighbor can read the note first, what can a friendlier tone repair?
 
 </details>
-
-Can you see the promise in the assistant’s greeting? Replace “I’ll handle it” with where to look privately and who decides to share. If a neighbor can read the note first, what can a friendlier tone repair?
 
 **Weekly** — Keep the comparison with the current alternative, first screen, intended feeling, value and refusal. Check how the name, tone, features, pricing, support and outage message reflect the same choice. Copy one testable promise verbatim. Fix the person, task, return occasion, success and what would break the promise. Make a small change you can use now. Record the date, version and first attempt. Record observations separately from any imagined outcome. Take the same item into week 11. A solo reader can fold a working note around a real outstanding question, date the outside and plan to retrieve that question privately at the next work session.
 
@@ -559,9 +612,9 @@ Record the date, reader, first choice, cue, prediction, observation or “unobse
 
 **Will it still work at the next meeting?**
 
-Read the week 10 promise without editing it. Have the same person repeat the same task with the same record and original version. What was visible, what did you open and where did you stop? Record the result before changing the design or the test.
+“Can we move the meeting back a day?” That sounded harmless yesterday. A fictional app, Next Page, promised “At the next meeting I can open the question privately first.” You opened it alone on day one. The meeting moved from day seven to day eight. Free notes expire at the end of day seven.
 
-Return to the fictional Next Page. You opened the saved question privately on day 1. Free notes are deleted at the end of day 7. The next meeting is on day 8. “At the next meeting I can open the question privately first.” Keep, revise or drop this promise? Write your reason before reading on.
+“Can we still see that question?” **What would you tell your colleague?** Keep, revise or drop the promise and give a reason. You can try this case without earlier work.
 
 <details>
 <summary>Compare after your decision</summary>
@@ -570,11 +623,15 @@ I drop the promise under these conditions. Opening on day 1 establishes nothing 
 
 </details>
 
+On day eight, an external assistant reads “Saved” from yesterday’s link while you see “Expired.” Check the latest deletion record and current access for that same ID. Don’t reveal expired text or substitute a new question.
+
+Read the week 10 promise without editing it. Have the same person repeat the same task with the same record and original version. What was visible, what did you open and where did you stop? Record the result before changing the design or the test.
+
 Moving a paper clock tests a rule. Using your real folded note again counts as one personal use. A consenting person’s observed actions are limited to that occasion. Keep their reported feelings separate. Never invent a reaction. If the deadline has yet to pass, try the available part again, mark the rest unverified, narrow the claim and set a date.
 
 **Brand 11 of 12.** What would you want to find unchanged on your next visit?
 
-After the verdict, let an external assistant try yesterday’s link on the same date. Compare the reported state with what the person could open. Which evidence changes the promise? Keep expired content out of the reply.
+What was missing from “I saved it”? Revisit your answer before taking the same question to a library book drop next week.
 
 **Weekly** — Retest the exact week 10 promise on the same task. Show both dated attempts, source and limits. Cover one piece of evidence. Does the strongest objection change your verdict? Keep, revise or drop the promise and apply the verdict to the actual screen or message. Save before and after, including a reason for any unchanged part. Test the revision separately. Bring your first choice to week 12.
 
@@ -582,11 +639,11 @@ After the verdict, let an external assistant try yesterday’s link on the same 
 
 **If you choose the same thing, what changed?**
 
-Cover the original. Revisit the [shopping list](#week-1). Decide what to buy or ask. Then compare the two screens again before revealing the commentary and pick [three features](#what-would-you-keep) again. Compare reasons against actual use. Which observation supported a choice you kept? Which condition would reverse it?
+You’re at your borrowing limit. You drop a book into the library return slot. At 14:00 the receipt says “Book deposited.” Your bus leaves at 14:10. Your sister holds up another book. “Can we borrow this now?”
 
 #### Try a different field
 
-You had reached your borrowing limit. At 14:00 a library receipt says “Book deposited.” Your bus leaves at 14:10. Can you borrow again? Write one sentence and identify a record and someone who could check it.
+**What do you tell her?** Name a record and someone who could check it. Use the answer you just gave if you’ve already tried this case.
 
 <details>
 <summary>After answering, open the 14:03 update</summary>
@@ -603,6 +660,10 @@ On the first text to your sister and both library answers, independently underli
 “Maybe” became “I’ll do the shopping. Can you get to the cleaners before closing?” At 14:00, “I can’t tell from the receipt. I’ll check the account with the librarian before your bus.” At 14:03, “You have room for one loan. Shall we check this title at the desk?” The account changes the answer about capacity. It cannot prove inspection or eligibility for that title. Without the update, leave the question open.
 
 </details>
+
+What can a library assistant safely report? Revisit the [first text](#first-ten-minutes) to compare what you could promise with what you still had to check. For the screen and features, make a separate comparison.
+
+Cover the original. Revisit the [shopping list](#week-1). Decide what to buy or ask. Then compare the two screens again before revealing the commentary and pick [three features](#what-would-you-keep) from the original list. Only then allow new options like pinning. If you missed week 1, start now without inventing a past answer. Compare reasons against actual use. Which observation supported a choice you kept? Which condition would reverse it?
 
 **Brand 12 of 12.** With the last scene in view, which example challenges your description of your taste?
 
@@ -623,6 +684,8 @@ I liked voice capture for speed on day one. I kept a folded, dated cover and dro
 
 </details>
 
+Before the bus comes, how much can an assistant say from the receipt alone? Choose the last sentence you’d say to your sister.
+
 **Weekly** — Show three pairs of choices, the tested promise and the actual before and after. Present both decisions and your transfer test. Put your first assumption beside the words or scene that challenged it, the feature you changed or dropped and what remains unknown. Choose a check for 30 days from now. Use the [final review](#final-review). After presenting, [close the course](#what-remains-when-the-computer-disappears) by choosing when the assistant should step back in that same task. Include it in your next check.
 
 ## What would you keep?
@@ -633,11 +696,11 @@ You use the same app for shopping and private notes. Reception is poor at the st
 
 > Folders and tags · collaborative editing · voice recording · AI summaries · handwriting · Markdown · calendar integration · location reminders · version history · public links · templates · offline storage
 
-**Weeks 2–4.** Predict where your hand will go first and compare with what you touch. Try writing and retrieving a question on a blank sheet, on a sheet divided by meeting and with a question pinned at the top. What did you miss in the original list? Look for another way in each week’s screen, question or interview notes.
+**Optional variation, weeks 2–4.** Predict where your hand will go first and compare with what you touch. Try writing and retrieving a question on a blank sheet, on a sheet divided by meeting and with a question pinned at the top. What did you miss in the original list? Look for another way in each week’s screen, question or interview notes.
 
 **Optional deeper comparison.** Instead of paper, compare five real apps, for example Apple Notes, Google Keep, OneNote, Notion and Obsidian. For the same task, record the first action and a discovery in each. Distinguish what you tried from what you saw in a guide. The paper route needs no installation or account.
 
-**Weeks 5–6.** Compare ways to achieve the same outcome. Add the options you discovered and pick three again. Give a reason for each. What useful feature did you leave out, and at what cost? When might your favorite get in this rider’s way? What evidence tips the balance?
+**Optional variation, weeks 5–6.** Compare ways to achieve the same outcome. Add the options you discovered and pick three again. Give a reason for each. What useful feature did you leave out, and at what cost? When might your favorite get in this shopper’s way? What evidence tips the balance?
 
 **Weeks 7–8.** Return to the recovery and scheduling exercises. Cover one instruction on your single promise map. Can you tell who acts next? Restore it during the paper test and record the difference as a simulation.
 
@@ -665,7 +728,6 @@ You use the same app for shopping and private notes. Reception is poor at the st
 Inspired by [지오 (@geopolythink)](https://x.com/geopolythink/status/2021225114252231152). Look for options you never knew existed, familiar ones you hadn’t tried, preferences you couldn’t put into words and criteria you can now explain. These prompts can overlap. They aren’t validated stages of development.
 
 Use one line in your existing weekly decision. No extra session or recruiting is needed. Write privately first, then compare reasons with a partner or challenge your own choice tomorrow. After drafting, you can ask AI for one counterexample.
-
 
 ## Weekly sheet
 
@@ -702,6 +764,8 @@ To finish, complete all twelve Weekly tasks, including 12 distinct brand encount
 Using a real working note again can cover both the return test and real use. If you simulated the return, identify a separate real change you used. For a condition that is not due yet, simulate a failure such as expiry on that same task and mark real performance pending. You still need one real use. An unrelated success cannot replace the promise test.
 
 ## Paper lesson
+
+The Korean language link here opens a different optional exercise on device sessions. This coffee lesson stands on its own.
 
 **45 minutes, weeks 7 and 8.** Read only the opening question and comparison for [week 7](#week-7) and [week 8](#week-8) as the introduction for this standalone class. For weekly credit follow the reading rules above. On paper, cover Friday’s result and the answer key separately. Use separate sheets for each branch.
 
@@ -786,7 +850,7 @@ Imagine a networked room display with a light sensor, an example of an Internet 
 3. **Call for help.** On expiry, hide the content and explain why. If delivery is uncertain, check the same ID. Warn promptly if exposure is imminent. Offer removal and a way to reach the host.
 4. **Step back.** When the host verifies removal, report the outcome once. Stop reminders. Keep a reachable history and a way to correct the status.
 
-Have a partner remove one card or cover “Ready” yourself. Can you still find the state and stop the action? If the error goes unnoticed until the meeting ends, the system was too quiet. If it interrupts three times to confirm the same thing, when should it step back? Include the change and the way back in your next decision.
+Cover one of the four instructions above or let your partner choose one to hide. Can you still find the state and stop the action? If the error goes unnoticed until the meeting ends, the system was too quiet. If it interrupts three times to confirm the same thing, when should it step back? Include the change and the way back in your next decision.
 
 </details>
 
