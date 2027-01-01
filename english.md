@@ -6,7 +6,9 @@ We have spent years learning how computers work. How much time have we spent und
 
 More people may build with agents and delegate tasks to them. Whether an embedded assistant orders or an external one uses the UI or API of a shop with no AI, can the customer tell what happened? Our design returns a request ID, status and permitted actions. A missing reply means check the status. Cancellation requested and cancellation confirmed need different evidence.
 
-Start with the [ten-minute warm-up](#first-ten-minutes) and follow the [twelve-week course](#weekly-route), or try the [45-minute paper lesson](#paper-lesson) on its own. Bring paper and a pen. No AI, translation, login or live order is needed.
+Start with the [ten-minute warm-up](#first-ten-minutes) and follow the [twelve-week course](#weekly-route), or try the [45-minute paper lesson](#paper-lesson) on its own. Bring paper and a pen. No AI, translation, login or live order is needed. Allow 90 minutes per session plus [preparation and practice](#weekly-route). Most weeks take 150–200 minutes in all.
+
+You can finish in English. In quotations, follow the title for the original source. Author links and some background links lead to optional Korean notes. Note numbers are local to each file.
 
 ## First ten minutes
 
@@ -61,7 +63,7 @@ All uncredited scenes are fictional. Ask the facilitator to speak last. Read the
 
 **One brand each week.** After your own answer, use the same [weekly line](#weekly-sheet) for one brand you have personally encountered. Choose a different one each week, **12 in all**. You may start with ten favorites and count each of those encounters once toward the twelve. There is no extra list to research. A restaurant, clothing label, furniture maker, hotel, car, publisher or app can count. Recall a borrowed book or try a free service. You need no purchase, interview or AI. Give places nicknames. Mark memory, personal reaction and guesses about intent separately.
 
-In weeks 1–9 and 11 use three of the last 15 minutes for that line. In week 10 use the first three minutes of the individual choice period. In week 10 set a direction and use the paper test for the first attempt. In week 11 use the same slot for the return. In week 12 use the opening ten minutes for the last brand and your three picks. Show the three rows in the part of your talk about tradeoffs. Everyone makes their own choices. Share only what you wish.
+In weeks 1–9 and 11 use three of the last 15 minutes for that line. In week 10 use the first three minutes of the individual choice period. In week 10 set a direction and use the paper test for the first attempt. In week 11 use the same slot for the return. In week 12 choose again during preparation. The opening ten-minute review consists of the last brand and your three picks. Show the three rows in the part of your talk about tradeoffs. Everyone makes their own choices. Share only what you wish.
 
 **Resuming an earlier edition?** Keep old entries. Match the work, read the missing sections and complete only missing evidence. Check the new price, search, invitation and scheduling cases even if the old number looks familiar.
 
@@ -93,7 +95,20 @@ On a train, your theater group’s notes show only three rows. Wednesday’s “
 
 A stage manager opens Tuesday and Wednesday in sequence and marks opposite exits on a plan. “Could Tuesday’s rabbit stand on the left?” Two actors had asked the same question after different incidents. You predicted a tap. Did you also assume resistance to change? Nobody saw the manager try the grouped screen. Dates might help identify speakers or make room for two voices. Ask how the notes were used between rehearsals. Try a manual comparison instead of automatic grouping. Preserve your initial assumption.
 
-The new assistant needs Tuesday’s left exit note. You knew to open Wednesday. Would they? First impressions can prompt a check. A single choice or its speed cannot diagnose bias.
+A new stage assistant needs the note about a collision at the left door. Which note would they open first?
+
+- Wednesday — Where do we exit?
+- Tuesday — Where do we exit?
+
+<details>
+<summary>Choose a day, then compare the longer previews</summary>
+
+- Wednesday — Where do we exit? / Right door blocked by piano
+- Tuesday — Where do we exit? / Actors bumped into each other at the left door
+
+</details>
+
+Would that extra line change the first tap? First impressions can prompt a check. A single choice or its speed cannot diagnose bias.
 
 Maccarone sums up the conclusion his client reached about paying for help with AI output.
 
@@ -246,7 +261,7 @@ Try these applications of [Connell et al., Principles of Universal Design, versi
 
 Try a multimodal design that combines voice, text and buttons. Captions alone cannot select an episode. Reading titles aloud may disclose them. Offer private audio or silent text and let people revisit missed prompts.
 
-With the assistant off, Tab to Resume on a web remote and press Enter. Check visible focus and screen reader access to button names, episodes and selection. Cancel should return without playing. Start playback and check that “Playing episode 2” appears and is announced without moving focus. Stop, return to the list and choose episode 3. A chime alone or a voice-only stop fails this test. See [WCAG 2.2 (2024), 1.3.3, 2.1.1, 2.4.7, 4.1.2 and 4.1.3](https://www.w3.org/TR/2024/REC-WCAG22-20241212/).
+With the assistant off, Tab to Resume on a web remote and press Enter. Check visible focus and screen reader access to button names, episodes and selection. Cancel should return without playing. Start playback and check that “Playing episode 2” appears and is announced without moving focus. Stop, return to the list and choose episode 3. A chime alone or a voice-only stop fails this test. If the remote detects an invalid episode number, identify the field and describe the error in text. See [WCAG 2.2 (2024), 1.3.3, 2.1.1, 2.4.7, 3.3.1, 4.1.2 and 4.1.3](https://www.w3.org/TR/2024/REC-WCAG22-20241212/).
 
 When should the agent pause? In [Peng et al., Morae, UIST 2025, §§6.1–6.2](https://www.cs.cmu.edu/~jbigham/pubs/pdfs/2025/morae-pausing-ui-agents.pdf#page=9), ten blind or low-vision participants experienced with screen readers did web tasks. With Morae, choices matched preferences more often on average and tasks took longer than with the two comparison agents. Would asking only when several episodes qualify miss a costly mistake on TV?
 
@@ -277,7 +292,7 @@ A tap alone does not measure mental load.
 
 #### The Question Behind the Question
 
-[The interview excerpt](https://x.com/a16z/status/2137632495080444104) is optional. The following customer case and reply are fictional.
+The [Horowitz interview](https://sequoiacap.com/podcast/ben-horowitz-on-what-makes-a-great-founder/) about hiring a head of sales is optional. The following customer case and reply are fictional.
 
 **Write first.** A customer asks a fictional ordering service, “Do you integrate with delivery platforms?” Your notes confirm automatic order imports from Platform A. They say nothing about cancellations or other platforms. Cover the reply and commentary. Within the ten-minute rehearsal, answer directly, flag unknowns, list at least three distinct possible motives and write your own question. What would “Yes” to “Would you use the integration?” leave unknown? Keep the interviewer fixed. Rewrite your question to invite a recent sequence of actions without suggesting a problem. Work alone on paper or draft separately before one reader reveals the reply.
 
@@ -622,7 +637,7 @@ Use one line on paper per week. To resume, you can keep just the place you stopp
 
 **One line per encounter** — Week and brand / what I saw and did / what I liked and what I merely guessed about intent / what I kept and cut in my notes app or project / prediction, observed result or unobserved / next check.
 
-Use the same line. In week 5 trace an alternative control and correction. In week 8 try “With permission for ___, doing ___ twice should ___. Stop if ___ and have ___ check.” In week 12 mark when alerts stop and where to inspect the outcome.
+Use the same line. In week 5 trace an alternative control and correction. In week 8 try “With permission for ___, doing ___ twice should ___. Stop if ___ and have ___ check and restore ___.” In week 12 mark when alerts stop and where to inspect the outcome.
 
 Use the following prompts only where needed.
 
@@ -642,13 +657,13 @@ Use the following prompts only where needed.
 
 Give a ten-minute talk. Spend two minutes on your hypothesis, three on who benefits and how, three on your test and its results, and two on what you gave up and what you’ll do next.
 
-Pick two questions below and add the one you feel least prepared to answer. For each, ask a peer to name one strength and raise one objection. If you’re working alone, do this yourself the next day. Refer to dated evidence privately or share only a chosen detail.
+Allow eight minutes for feedback and two to switch speakers. Pick two questions below and add the one you feel least prepared to answer. For each, ask a peer to name one strength and raise one objection. If you’re working alone, do this yourself the next day. Refer to dated evidence privately or share only a chosen detail.
 
 Who benefits? Compared with what? What changed in behavior? What did you observe directly? What could disprove it? Whose perspective is missing? Could they refuse or correct the record? Who made the promise? Who accepts or reopens it? Who bears costs or is excluded? What did you reject? What happens next?
 
 To finish, complete all twelve Weekly tasks, including 12 distinct brand encounters, the week 10 promise retested on the same task in week 11 and three pairs of choices applied in week 12. Show at least one change you put into practice and record when you used it. Who was it for? What did you try? Why did you think it would work better than the alternative? What are you still unsure about? Explain what you’ll do next and flag any unfinished work.
 
-Using a real working note again can cover both the return test and real use. If you simulated the return, identify a separate real change you used. An unrelated success cannot replace the promise test.
+Using a real working note again can cover both the return test and real use. If you simulated the return, identify a separate real change you used. For a condition that is not due yet, simulate a failure such as expiry on that same task and mark real performance pending. You still need one real use. An unrelated success cannot replace the promise test.
 
 ## Paper lesson
 

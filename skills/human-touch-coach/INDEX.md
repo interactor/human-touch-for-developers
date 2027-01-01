@@ -14,7 +14,7 @@
 | [2](../../curriculum.md#2주차) · [EN](../../english.md#week-2) | 금액을 가리고도 판단에 영향을 준 표현이 있나요? | [첫 판단과 가격 비교](../fast-thinking-slow-judgment/SKILL.md) | 가격표 한 쌍과 선택을 뒤집을 조건 · 브랜드 한 곳 |
 | [3](../../curriculum.md#3주차) · [EN](../../english.md#week-3) | 처음 짚은 곳과 나중에 말한 곳을 어떻게 나눴나요? | [검색·초대·관찰·복구](../conceptual-models/SKILL.md) | 같은 과업의 비교표와 경쟁 설명 · 브랜드 한 곳 |
 | [4](../../curriculum.md#4주차) · [EN](../../english.md#week-4) | 누가 보냈는지 외에 달라진 조건은 없나요? | [검색·초대·관찰·복구](../conceptual-models/SKILL.md) | 배포 경로별 예측과 피해를 막을 선 · 브랜드 한 곳 |
-| [5](../../curriculum.md#5주차) · [EN](../../english.md#week-5) | 두 번째 탭 전에 직접 본 것은 무엇인가요? | [검색·초대·관찰·복구](../conceptual-models/SKILL.md) | 관찰과 추측을 나눈 순서도에 대체 수단과 정정 표시 · 브랜드 한 곳 |
+| [5](../../curriculum.md#5주차) · [EN](../../english.md#week-5) | 저장이나 재생 뒤 직접 확인하고 바로잡을 길이 있나요? | [검색·초대·관찰·복구](../conceptual-models/SKILL.md) | 관찰과 추측을 나눈 순서도에 대체 수단과 정정 표시 · 브랜드 한 곳 |
 | [6](../../curriculum.md#6주차) · [EN](../../english.md#week-6) | 그 질문에서 상대의 답을 미리 정한 단어는 어디인가요? | [과거 행동 인터뷰](../user-interviews/SKILL.md) | 고친 질문과 반례를 포함한 가설 · 브랜드 한 곳 |
 | [7](../../curriculum.md#7주차) · [EN](../../english.md#week-7) | 결과가 사라졌을 때 사람은 어디서 확인할 수 있나요? | [검색·초대·관찰·복구](../conceptual-models/SKILL.md) | 실패해도 다시 이어지는 화면 · 브랜드 한 곳 |
 | [8](../../curriculum.md#8주차) · [EN](../../english.md#week-8) | 지금 보고 있는 사건은 어느 부탁의 증거인가요? | [회의 조율과 수락](../conversation-action/SKILL.md) | 담당자와 증거가 붙은 두 요청의 흐름에 고친 개발 지시와 실패 조건 표시 · 브랜드 한 곳 |

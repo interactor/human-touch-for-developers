@@ -9,9 +9,9 @@ Set your own criteria first. This fictional model follows one person, question a
 <details>
 <summary>선택 · Python 3로 실행하기 / Optional Python 3 check</summary>
 
-코드만 복사해 Python 3에서 실행하세요. 허용 여부와 만료 여부는 시험 입력입니다. 실제 인증, 동시 실행, 기기의 삭제나 접근성을 시험하지 않습니다.
+코드만 복사해 Python 3에서 실행하세요. 같은 본인이 상태만 조회할 수 있다고 가정합니다. 허용 여부와 만료 여부는 시험 입력입니다. 실패가 확정되면 그 번호는 닫고 새 선택을 기다립니다. 실제 인증, 동시 실행, 기기의 삭제나 접근성을 시험하지 않습니다.
 
-Run the code alone with Python 3. Permission and expiry are test inputs. This does not test authentication, concurrent calls, actual removal from a device or accessibility.
+Run the code alone with Python 3. Assume the same person can still check status without seeing content. Permission and expiry are test inputs. A confirmed failure closes that ID. A new attempt requires a fresh decision and ID. This does not test authentication, concurrent calls, actual removal from a device or accessibility.
 
 ```python
 note = ("reader", "question", 2, "room A")
@@ -19,22 +19,24 @@ requests = {}
 shows = []
 
 def lookup(request_id):
-    return requests[request_id][1]
+    return requests[request_id][1] if request_id in requests else "unknown"
 
 def send(request_id, target, permit=None, expired=False, failed=False):
-    if expired or target != permit:
-        return "blocked"
     if request_id in requests:
         original, state = requests[request_id]
         return state if original == target else "conflict"
-    if failed:
-        return "not sent"
-    requests[request_id] = (target, "sent")
-    return "sent"
+    if expired or target != permit:
+        return "blocked"
+    state = "not sent" if failed else "sent"
+    requests[request_id] = (target, state)
+    return state
 
-def device(request_id, action):
+def device(request_id, action, permit=None, expired=False):
     target, state = requests[request_id]
     if action == "display" and state == "sent":
+        if expired or target != permit:
+            requests[request_id] = (target, "blocked")
+            return
         shows.append(target)
         requests[request_id] = (target, "displayed")
     if action == "remove":
@@ -45,21 +47,25 @@ assert send(1, note, note, expired=True) == "blocked"
 edit = ("reader", "question", 3, "room A")
 assert send(1, edit, note) == "blocked"
 assert send(1, note, note, failed=True) == "not sent"
-assert not requests and not shows
+assert lookup(1) == send(1, note, note) == "not sent"
+assert lookup(99) == "unknown"
+assert send(4, note, note) == "sent"
+device(4, "display", note, expired=True)
+assert lookup(4) == "blocked" and not shows
 assert send(2, note, note) == "sent"
 device(2, "remove")                              # cancel before display
-device(2, "display")
+device(2, "display", note)
 assert not shows
 assert send(3, note, note) == "sent"             # reply lost
 assert lookup(3) == "sent"
 assert send(3, note, note) == "sent"
 assert send(3, edit, edit) == "conflict"
-device(3, "display")
-device(3, "display")
+device(3, "display", note)
+device(3, "display", note)
 assert lookup(3) == "displayed" and shows == [note]
 device(3, "remove")
-assert send(3, note, note) == "removed"
-device(3, "display")
+assert send(3, note, note, expired=True) == "removed"
+device(3, "display", note)
 assert lookup(3) == "removed" and shows == [note]
 print("displays", len(shows), "current", lookup(3))
 ```
