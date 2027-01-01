@@ -53,8 +53,14 @@ export function chapters(doc,file,source,index,clean) {
   index[file]={}
   return Object.entries(split(file,source)).map(([key,md])=>{
     const box=doc.createElement('div')
+    // Retain legacy GitHub bookmarks in static and live pages without allowing arbitrary attributes.
+    const aliases=[]
+    const body=md.replace(/<a name="([가-힣0-9-]+)"><\/a>/g,(_,id)=>{
+      aliases.push(id)
+      return ''
+    })
     // Korean particles after a closing parenthesis defeat CommonMark's delimiter rule.
-    box.innerHTML=clean(marked.parse(md).replace(/\*\*([^*<>\n]+\))\*\*(?=[가-힣])/g,'<strong>$1</strong>'))
+    box.innerHTML=clean(marked.parse(body).replace(/\*\*([^*<>\n]+\))\*\*(?=[가-힣])/g,'<strong>$1</strong>'))
     if (key==='en/worksheets'){
       const coach=[...box.querySelectorAll('p')].find(p=>p.textContent.startsWith('Optional coach.'))
       if(coach) coach.id='coach'
@@ -80,6 +86,12 @@ export function chapters(doc,file,source,index,clean) {
       question.outerHTML='<h1 id="'+(question.id||'question')+'">'+plain(title)+'</h1>'
     }else{
       top.outerHTML='<h1 id="'+top.id+'">'+top.innerHTML+'</h1>'
+    }
+    for(const id of aliases){
+      const anchor=doc.createElement('span')
+      anchor.id=id
+      box.querySelector('h1').prepend(anchor)
+      index[file][id]=key
     }
     return {key,file,week,title,box,md}
   })

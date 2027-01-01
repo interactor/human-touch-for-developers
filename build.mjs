@@ -6,7 +6,7 @@ import {pages,sources,index} from './data.mjs'
 import {home} from './home.mjs'
 
 const hash=file=>createHash('sha256').update(sources[file]).digest('hex')
-const names={start:'첫 10분',theatre:'1주차 극단 이야기',meeting:'8주차 회의 초대',review:'발표와 평가',closing:'마지막 장',guide:'진행자 시간표',preface:'서문'}
+const names={start:'첫 10분',theatre:'1주차 장보기 이야기',meeting:'8주차 회의 초대',review:'발표와 평가',closing:'마지막 장',guide:'진행자 시간표',preface:'서문'}
 const pathKo=['preface','start','theatre',...weeks,'review','closing']
 const pathEn=['preface','start',...weeks,'review','closing'].map(k=>'en/'+k)
 const pairs={
@@ -32,9 +32,9 @@ function make(key,page){
   const menu=weeks.map((k,i)=>`<a href="${url(prefix+k)}" ${n===i+1?'aria-current="page"':''}><span>${String(i+1).padStart(2,'0')}</span> <span data-week="${prefix+k}">${plain(pages[prefix+k].title)}</span></a>`).join('')
   const path=e?pathEn:pathKo
   const pos=path.indexOf(key)
-  const prev=key==='meeting'?'week-8':path[pos-1]
-  const next=key==='meeting'?'week-9':pos<0?prefix+'guide':path[pos+1]
-  const label=k=>weeks.includes(local(k))?t(local(k).slice(5)+'주차','Week '+local(k).slice(5)):names[k]||pages[k]?.title
+  const prev=key==='meeting'?'week-7':path[pos-1]
+  const next=key==='meeting'?'week-8':pos<0?prefix+'guide':path[pos+1]
+  const label=k=>key==='meeting' && k==='week-8'?'8주차 실습 마무리':weeks.includes(local(k))?t(local(k).slice(5)+'주차','Week '+local(k).slice(5)):names[k]||pages[k]?.title
   const time=n?`<div class="time">${t('준비','Prepare')} ${n===11?'60–90':n===12?'30–60':'50–80'}${t('분',' min')} · ${t('모임 90분','Meet 90 min')} · ${t('적용 10–30분','Apply 10–30 min')}</div>`:''
   const tools=[go('guide',t('주차별 안내','Study guide')),go('worksheets',t('워크시트','Weekly sheet')),
     e?go('picks','Feature choices'):link('worksheets','취향 노트','#취향-노트'),

@@ -19,7 +19,7 @@ export function home(e,pages){
    <img width="1254" height="1254" fetchpriority="high" src="${root}assets/touch.webp" alt="${t('판화로 그린 손끝과 붉은 픽셀 커서가 맞닿기 직전, 그 사이에서 작은 빛이 튄다.','A spark between an engraved fingertip and a red pixel cursor, just before they touch.')}">
    <div class="intro">
    <p>${t('우리는 오랫동안 컴퓨터를 이해하는 법을 배웠습니다.','We have spent years learning how computers work.')} <br>${t('그 컴퓨터를 쓰는 사람은 얼마나 이해하고 있을까요?','How well do we know the people using them?')}</p>
-   <p>${t('AI와 함께 제품을 만드는 개발자가 무엇을 만들고 무엇을 덜어낼지, 12주 동안 판단력과 취향을 기릅니다.','A 12-week study for developers building products with AI. Practice the judgment and taste it takes to decide what to build and what to leave out.')}</p>
+   <p>${t('“오늘 마트 들러?” 동생에게 보낼 답장부터 시작합니다. 12주 동안 일상의 선택을 따라가며 제품에 무엇을 남길지 정합니다.','“Going to the store today?” Start with a reply to your sister. Spend twelve weeks tracing everyday choices into decisions about what to build.')}</p>
    <div class="actions"><a class="primary" href="${url(prefix+'start')}">${t('첫 수업 시작하기','Start the first lesson')}　→</a><a href="#course">${t('전체 커리큘럼 보기','See all 12 weeks')}</a></div>
    </div>
   </section>
@@ -50,9 +50,9 @@ export function home(e,pages){
   <h3>${t('동료와 읽기','With a group')}</h3><p>${t('2–3명이 먼저 각자 답합니다. 진행자는 마지막에 말합니다. 내 답을 공개하기 어렵다면 가상의 답 한 줄을 함께 고쳐도 좋습니다.','Work in twos or threes. Write independently and let the host speak last. Edit a fictional reply together if you’d rather keep your own private.')}</p>
   ${go(t('together','guide'),t('모임 열기','Start a group'),t('#모임-열기',''))}　${go('guide',t('진행자 시간표','Session plan'),t('#진행자-시간표',''))}
   <h3>${t('답을 쓴 뒤에만, 선택형 AI 코치','Optional AI coach, after you write')}</h3>
-  <p>${t('모의 회고에서 한 사람은 빠르게 남기려고 녹음을 골랐다가 전철에서 말하기가 꺼려져 질문 고정으로 바꿉니다. 코치는 묻습니다. “다음 회의 직전에 무엇부터 보게 될까요?”','In a practice conversation, a commuter picks voice notes for speed, then switches to pinning a question when speaking on the train feels awkward. The coach asks, “What will you look at first just before your next meeting?”')}</p>
+  <p>${t('모의 회고에서 한 사람은 빠르게 남기려고 녹음을 골랐다가 계산대 앞에서 말하기가 꺼려져 질문 고정으로 바꿉니다. 코치는 묻습니다. “다음 회의 직전에 무엇부터 보게 될까요?”','In a practice conversation, a shopper picks voice notes for speed, then switches to pinning a question when speaking in line feels awkward. The coach asks, “What will you look at first just before your next meeting?”')}</p>
   ${go(t('coach','worksheets'),t('기록 없이 코치 써 보기','Try the no-notes prompt'),t('','#coach'))}</div></section>
-  <section class="spread end"><h2>${t('서문에서','From the preface')}</h2><div><blockquote>${t('오후에 떠올린 아이디어를 저녁에 직접 써 볼 수 있다면, 한참 뒤에나 할 줄 알았던 고민도 그날 저녁에 시작됩니다. 이대로 내보낼까. 한 번 더 고칠까. 애초에 이걸 만드는 게 맞았을까.','“Build an order button” becomes “Send the same order twice after the first reply goes missing. Expect one order and one receipt.”')}</blockquote>
+  <section class="spread end"><h2>${t('서문에서','From the preface')}</h2><div><blockquote>${t('오후에 떠올린 아이디어를 저녁에 직접 써 볼 수 있다면, 한참 뒤에나 할 줄 알았던 고민도 그날 저녁에 시작됩니다. 이대로 내보낼까. 한 번 더 고칠까. 애초에 이걸 만드는 게 맞았을까.','Your sister texts, “Going to the store today?” What you say might change her route home.')}</blockquote>
   ${go('preface',t('서문 읽기','Read the preface'))}　${link('contribute',t('함께 고치기','Contribute (Korean)'))}　<a href="${'https://github.com/interactor/human-touch-for-developers'}">GitHub ↗</a></div></section>
   </main>`
 }

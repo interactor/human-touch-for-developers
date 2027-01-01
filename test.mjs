@@ -65,3 +65,9 @@ for(const [path,d] of docs){
 }
 for(const [,asset] of read('assets/site.css').matchAll(/url\(([^)]+)\)/g)) assert(statSync('docs/assets/'+asset).size>1000)
 console.log({pages:docs.size,weeks:24,links,anchors,notes,folds,external:ext.size})
+for(const [key,{md}] of Object.entries(pages)){
+  const d=docs.get(url(key))
+  for(const [,id] of md.matchAll(/<a name="([^"]+)"><\/a>/g)){
+    assert(d.getElementById(id),key+'#'+id)
+  }
+}
