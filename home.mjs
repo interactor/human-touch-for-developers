@@ -6,7 +6,7 @@ export function home(e,pages){
   const go=(k,label,hash)=>link(prefix+k,label,hash)
   const questions = e ? [
     ['Show the question','Who else is in the room?','The host saved a minute. A guest has just seen a question someone meant to ask in private. How could the author change the audience?'],
-    ['Ask before showing it','Who gets to answer?','The host sees a prompt on the projector. Even the title gives away the subject. What could you ask without giving it away?'],
+    ['Ask before showing it','Who sees that prompt?','The host sees a prompt on the projector. Even the title gives away the subject. What could you ask without giving it away?'],
     ['Wait until I ask','How will I know it’s there?','The screen stays blank. A colleague has to raise a difficult subject all over again. Where might the host find a private reminder?']
   ]:[
     ['지난 질문을 바로 띄운다','오늘 회의에는 누가 와 있나요?','진행자는 질문을 찾는 시간을 아꼈습니다. 그런데 질문을 쓴 사람은 오늘 처음 온 손님에게도 그 말을 들려주고 싶었을까요? 공개할 사람을 다시 고를 수 있게 해 볼까요?'],
@@ -48,11 +48,11 @@ export function home(e,pages){
   <p>${t('“B가 친절하다.” 결제가 거절된 화면을 보고 이렇게 썼습니다. 어느 대목이 그랬나요? 첫 줄에 할 일이 나와서라면, 급한 사람은 카드 정보를 볼까요, 곧장 다시 시도할까요?','“B feels clearer.” You’re comparing two payment errors. If the first line suggests a next step, will a hurried reader check their card or tap Retry?')}</p>
   ${go('worksheets',t('취향 노트 양식','Weekly sheet'),t('#취향-노트',''))}　${go(t('worksheets','week-10'),t('비교할 장면','Compare the screens'),t('#첫-행동-실습','#keep-a-taste-note'))}
   <h3>${t('동료와 읽기','With a group')}</h3><p>${t('2–3명이 먼저 각자 답합니다. 진행자는 마지막에 말합니다. 내 답을 공개하기 어렵다면 가상의 답 한 줄을 함께 고쳐도 좋습니다.','Work in twos or threes. Write independently and let the host speak last. Edit a fictional reply together if you’d rather keep your own private.')}</p>
-  ${go(t('together','guide'),t('모임 열기','Start a group'),t('#모임-열기',''))}　${go('guide',t('진행자 시간표','Session plan'),t('#진행자-시간표',''))}
+  ${go(t('together','guide'),t('모임 열기','Start a group'),t('#모임-열기','#start-a-group'))}　${go('guide',t('진행자 시간표','Session plan'),t('#진행자-시간표','#session-plan'))}
   <h3>${t('답을 쓴 뒤에만, 선택형 AI 코치','Optional AI coach, after you write')}</h3>
   <p>${t('모의 회고에서 한 사람은 빠르게 남기려고 녹음을 골랐다가 계산대 앞에서 말하기가 꺼려져 질문 고정으로 바꿉니다. 코치는 묻습니다. “다음 회의 직전에 무엇부터 보게 될까요?”','In a practice conversation, a shopper picks voice notes for speed, then switches to pinning a question when speaking in line feels awkward. The coach asks, “What will you look at first just before your next meeting?”')}</p>
   ${go(t('coach','worksheets'),t('기록 없이 코치 써 보기','Try the no-notes prompt'),t('','#coach'))}</div></section>
-  <section class="spread end"><h2>${t('서문에서','From the preface')}</h2><div><blockquote>${t('오후에 떠올린 아이디어를 저녁에 직접 써 볼 수 있다면, 한참 뒤에나 할 줄 알았던 고민도 그날 저녁에 시작됩니다. 이대로 내보낼까. 한 번 더 고칠까. 애초에 이걸 만드는 게 맞았을까.','Your sister texts, “Going to the store today?” What you say might change her route home.')}</blockquote>
+  <section class="spread end"><h2>${t('서문에서','From the preface')}</h2><div><blockquote>${t('같이 사는 동생이 문자를 보냈습니다. “오늘 마트 들러?” 무심코 답장을 쓰다 보니, 내가 무슨 말을 하느냐에 따라 이 사람이 퇴근길에 들를 곳이 달라집니다.','Your sister texts, “Going to the store today?” What you say might change her route home.')}</blockquote>
   ${go('preface',t('서문 읽기','Read the preface'))}　${link('contribute',t('함께 고치기','Contribute (Korean)'))}　<a href="${'https://github.com/interactor/human-touch-for-developers'}">GitHub ↗</a></div></section>
   </main>`
 }

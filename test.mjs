@@ -32,13 +32,21 @@ for(const file of Object.keys(files)){
   const contents=Object.values(pages).filter(p=>p.file===file).map(p=>text(docs.get(url(p.key)).querySelector('article'))).join('')
   assert.equal(contents,text(book(marked.parse(source))),file)
 }
+function koreanStoryOrWeek(prefix,week){
+  if(prefix && week==='week-1') return 'theatre'
+  return (prefix?'':'en/')+week
+}
 for(const prefix of ['','en/'])for(const week of weeks){
   const d=docs.get(url(prefix+week))
   assert(d.querySelector('.time'))
-  assert.equal(d.querySelector('.language').getAttribute('href'),url((prefix?'':'en/')+week))
+  assert.equal(d.querySelector('.language').getAttribute('href'),url(koreanStoryOrWeek(prefix,week)))
   assert.equal(d.querySelector('[aria-current]').getAttribute('href'),url(prefix+week))
 }
 for(const [path,d] of docs){
+  const next=d.querySelector('.pager a:last-child')
+  if(next) assert.notEqual(next.getAttribute('href'),path)
+  const menu=d.querySelector('.book')
+  if(menu) assert(menu.querySelector('a[href="'+url((path.startsWith(root+'en/')?'en/':'')+'review')+'"]'),path)
   for(const el of d.querySelectorAll('[href],[src]')){
     const href=el.getAttribute('href')||el.getAttribute('src')
     if(/^https?:/.test(href)){ext.add(href);continue}

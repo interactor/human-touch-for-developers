@@ -10,7 +10,7 @@ const names={start:'첫 10분',theatre:'1주차 장보기 이야기',meeting:'8�
 const pathKo=['preface','start','theatre',...weeks,'review','closing']
 const pathEn=['preface','start',...weeks,'review','closing'].map(k=>'en/'+k)
 const pairs={
-  'theatre':'en/week-1','meeting':'en/week-8','together':'en/guide',
+  'theatre':'en/week-1','en/week-1':'theatre','meeting':'en/week-8','together':'en/guide',
   'en/picks':'worksheets/#무엇을-남길-것인가','en/paper':'worksheets/#판단-연습과-채점',
   'coach':'en/worksheets','journal':'en/worksheets','notes':'en/worksheets',
   'modules':'en/guide','check':'en/week-8/#i-asked-you-to-find-it'
@@ -27,13 +27,14 @@ function make(key,page){
   const file=page?.file||t('curriculum.md','english.md')
   const book=t('12주 교안','Course'),toc=t('이 글의 목차','On this page')
   const brand='Human Touch for Developers'
-  const title=page?plain(page.title)+' · '+brand:brand
+  const title=page?plain(key==='preface'?names.preface:page.title)+' · '+brand:brand
   const n=page?.week || ({theatre:1,meeting:8}[key])
   const menu=weeks.map((k,i)=>`<a href="${url(prefix+k)}" ${n===i+1?'aria-current="page"':''}><span>${String(i+1).padStart(2,'0')}</span> <span data-week="${prefix+k}">${plain(pages[prefix+k].title)}</span></a>`).join('')
   const path=e?pathEn:pathKo
   const pos=path.indexOf(key)
   const prev=key==='meeting'?'week-7':path[pos-1]
-  const next=key==='meeting'?'week-8':pos<0?prefix+'guide':path[pos+1]
+  const next=key==='meeting'?'week-8':local(key)==='guide'?prefix+'start':
+    key.startsWith('coach/')?'coach':pos<0?prefix+'guide':path[pos+1]
   const label=k=>key==='meeting' && k==='week-8'?'8주차 실습 마무리':weeks.includes(local(k))?t(local(k).slice(5)+'주차','Week '+local(k).slice(5)):names[k]||pages[k]?.title
   const time=n?`<div class="time">${t('준비','Prepare')} ${n===11?'60–90':n===12?'30–60':'50–80'}${t('분',' min')} · ${t('모임 90분','Meet 90 min')} · ${t('적용 10–30분','Apply 10–30 min')}</div>`:''
   const tools=[go('guide',t('주차별 안내','Study guide')),go('worksheets',t('워크시트','Weekly sheet')),
@@ -43,7 +44,7 @@ function make(key,page){
   const reader=page && `<main class="reader" id="main">
     <aside>
       <details class="book" open><summary>${t("주차와 학습 자료","Weeks and resources")}</summary>
-      <nav aria-label="${book}">${go('start',t('첫 10분','First ten minutes'))}${menu}${go('closing',t('마지막 장','Closing chapter'))}</nav>
+      <nav aria-label="${book}">${go('start',t('첫 10분','First ten minutes'))}${menu}${go('review',t('발표와 평가','Final review'))}${go('closing',t('마지막 장','Closing chapter'))}</nav>
       <nav class="tools" aria-label="${t('공부 자료','Resources')}">${tools.join('')}</nav></details>
     </aside>
     <div class="paper">

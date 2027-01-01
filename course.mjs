@@ -109,6 +109,10 @@ export function render({key,file,box},index){
     const page=id? index[dest]?.[id]:files[dest]
     if(!page) throw Error(key+' → '+href)
     const note=a.parentNode.tagName==='SUP'
+    if(english && !en(page) && dest!=='acceptance.md'){
+      a.setAttribute('hreflang','ko')
+      a.setAttribute('title','In Korean')
+    }
     if(note){
       a.id='cite-'+(++ref)
       a.setAttribute('aria-label',(english?'Note ':'각주 ')+a.textContent)
