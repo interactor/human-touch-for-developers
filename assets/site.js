@@ -56,7 +56,7 @@ async function latest(){
   const source=(await res.text()).replaceAll('\r\n','\n')
   const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(source))
   if(Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('')===digest) return
-  const {refresh}=await import('./live.js')
+  const {refresh}=await import('./live.js'+new URL(import.meta.url).search)
   await refresh(source,key,file)
   jump()
 }

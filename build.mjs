@@ -63,8 +63,8 @@ function make(key,page){
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://raw.githubusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>${title}</title><meta name="description" content="${t('AI와 제품을 만드는 개발자를 위한 12주 오픈소스 스터디. 사용자 관찰부터 제품 설계, 브랜딩까지 직접 해 보며 판단력과 취향을 기릅니다.','An open 12-week course in judgment and taste for developers building products with AI.')}">
   <link rel="alternate" hreflang="${t('en','ko')}" href="${other(key)}">
-  <link rel="icon" href="${root}assets/mark.svg"><link rel="stylesheet" href="${root}assets/site.css">
-  <script type="module" src="${root}assets/site.js"></script></head>
+  <link rel="icon" href="${root}assets/mark.svg"><link rel="stylesheet" href="${root}assets/site.css?v=${revision}">
+  <script type="module" src="${root}assets/site.js?v=${revision}"></script></head>
   <body data-key="${key}" data-file="${file}" data-digest="${hash(file)}">
   <a class="skip" href="#main">${t('본문으로 건너뛰기','Skip to content')}</a>
   <header><a class="brand" href="${url(prefix)}"><img width="26" height="26" alt="" src="${root}assets/mark.svg">Human Touch${page?'<span> for Developers</span>':''}</a>
@@ -91,6 +91,9 @@ writeFileSync('docs/assets/notices.txt',notices.join('\n\n'))
 writeFileSync('docs/assets/index.json',JSON.stringify(index))
 writeFileSync('docs/.nojekyll','')
 await build({entryPoints:['live.mjs'],bundle:true,format:'esm',minify:true,outfile:'docs/assets/live.js'})
+// A new document must never pick up an older stylesheet or chapter index.
+const revision=createHash('sha256').update(['site.css','site.js','live.js','index.json']
+  .map(name=>readFileSync('docs/assets/'+name,'utf8')).join('')).digest('hex').slice(0,12)
 make('')
 make('en/')
 for (const [key,page] of Object.entries(pages)) make(key,page)

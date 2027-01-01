@@ -9,7 +9,7 @@ const clean=html=>DOMPurify.sanitize(html,{
 })
 
 export async function refresh(source,key,file){
-  const index=await (await fetch(new URL('index.json',import.meta.url))).json()
+  const index=await (await fetch(new URL('index.json'+new URL(import.meta.url).search,import.meta.url))).json()
   const parts=chapters(document,file,source,index,clean)
   const page=parts.find(p=>p.key===key)
   if(page){
