@@ -41,7 +41,7 @@ Continue to [week 1 and the reading rules](#weekly-route) or try the [45-minute 
 
 ## Weekly route
 
-**Start a group.** “Join us for twelve weeks on [day, time zone, place]. Bring two API replies and your first choice of screen. Paper is enough. Contact [host] about access or absences.” Work alone or in groups of up to three. Share only fictional or chosen excerpts. Ask for consent before observing, agree when to discard notes and stop on request. Keep private details out of AI. Use paper for payments and messages. Real changes affecting others need authorization, notice, a stop rule and a way back.
+**Start a group.** “Join us for twelve weeks on [day, time zone, place]. Bring two API replies and your first choice of screen. Recall one brand encounter each week. Paper is enough. Contact [host] about access or absences.” Work alone or in groups of up to three. Share only fictional or chosen excerpts. Ask for consent before observing, agree when to discard notes and stop on request. Keep private details out of AI. Use paper for payments and messages. Real changes affecting others need authorization, notice, a stop rule and a way back.
 
 Read this week's English section, pause for your own answer, then open the comparison. External sources, the coach and the paper lesson are optional. Each week, apply the question to your notes app and your own work. On the [sheet](#weekly-sheet) keep one choice, something you like but forgo, a prediction and a review date. Distinguish simulation, personal use, others’ actions, reported experience and unknowns. **Challenge** — test the strongest objection within the same time. Solo readers can try the other side tomorrow. No saved coach history is needed.
 
@@ -49,7 +49,13 @@ Prepare for 50–80 minutes (60–90 in week 11, 30–60 in week 12). Spend 10�
 
 All uncredited scenes are fictional. Ask the facilitator to speak last. Read the person’s words and the designer’s interpretation in different voices. No contact, recording or sensitive data is required. The coach must never invent testimony, motives or observations. Use fictional examples only when labelled. After a request to skip records or in a group, never inspect personal files or consent. To resume, ask about the last exercise and let the reader choose where to restart without rewriting history. When testing a design, include a way to decline, correct it or stop.
 
+**One brand each week.** After your own answer, use the same [weekly line](#weekly-sheet) for one brand you have personally encountered. Choose a different one each week, **12 in all**. You may start with ten favorites and count each of those encounters once toward the twelve. There is no extra list to research. A restaurant, clothing label, furniture maker, hotel, car, publisher or app can count. Recall a borrowed book or try a free service. You need no purchase, interview or AI. Give places nicknames. Mark memory, personal reaction and guesses about intent separately.
+
+In weeks 1–9 and 11 use three of the last 15 minutes for that line. In week 10 use the first three minutes of the individual choice period. In week 10 set a direction and use the paper test for the first attempt. In week 11 use the same slot for the return. In week 12 use the opening ten minutes for the last brand and your three picks. Show the three rows in the part of your talk about tradeoffs. Everyone makes their own choices. Share only what you wish.
+
 **Resuming an earlier edition?** Keep old entries. Match the work, read the missing sections and complete only missing evidence. Check the new price, search, invitation and scheduling cases even if the old number looks familiar.
+
+If your week numbers already match, retain your earlier work. Count each first-hand brand encounter once and fill only the gaps. If the week 11 test was unrelated, resume at the week 10 promise. Leave earlier records intact.
 
 | Previous week | Continue here |
 |---|---|
@@ -108,7 +114,7 @@ Try immediate playback, a wrong opening tune, “Stop” and a return to the lis
 
 </details>
 
-**Weekly** — Save your first choice and feature reasons. Who pays in effort when something falls out of view? Try finding a duplicate tomorrow. Which cost might you pay to avoid?
+**Weekly** — Save your first choice and feature reasons. Who pays in effort when something falls out of view? Try finding a duplicate tomorrow. Which cost might you pay to avoid? **Brand 1 of 12.** When did you start liking this place? Catch the first scene that comes to mind.
 
 ### Week 2
 
@@ -125,7 +131,7 @@ Compare a single change. Show different readers the same facts with “Keep 23 e
 
 </details>
 
-**Weekly** — Keep one pair of cards with a reason you might change your mind. Use fictional prices only. Who pays in time to export their notes? Keep refusal and cancellation accessible. Save the cards for week 9.
+**Weekly** — Keep one pair of cards with a reason you might change your mind. Use fictional prices only. Who pays in time to export their notes? Keep refusal and cancellation accessible. Save the cards for week 9. **Brand 2 of 12.** With similar quality and features, what would make you choose this one?
 
 ### Week 3
 
@@ -146,7 +152,7 @@ Changing surrounding links alone could test one hypothesis. The study counted de
 
 </details>
 
-**Weekly** — Separate prediction, first action and later recollection for each home. Mark missing data. On a shared device, could clearing history mean something other than failing to find search? Ask how a session usually ends.
+**Weekly** — Separate prediction, first action and later recollection for each home. Mark missing data. On a shared device, could clearing history mean something other than failing to find search? Ask how a session usually ends. **Brand 3 of 12.** Would you notice that detail elsewhere or with different company?
 
 ### Week 4
 
@@ -165,7 +171,7 @@ Keep supply, recipients’ eligibility, message and deadline fixed. Randomly spl
 
 Would the same rating question get a different answer from the TV itself and from a separate survey? Count wrong starts independently.
 
-**Weekly** — Test a paper invitation, note harm and choose one first action to watch. Try the rating exercise below if useful.
+**Weekly** — Test a paper invitation, note harm and choose one first action to watch. Try the rating exercise below if useful. **Brand 4 of 12.** What did you see when you wanted to recommend it or keep it to yourself?
 
 **Optional during comparison.** An AI helper just organized two notes. The same box appears immediately. A says “Note helper” and B says “Separate feedback tool.” Both ask “How satisfied are you with this result?” Choose 1 (very dissatisfied) through 5 (very satisfied), or skip. Predict higher ratings for A, B or neither. Write which cue you used before comparing with a partner.
 
@@ -201,7 +207,7 @@ Choose a method. A tap log can count recorded presses, observation can reveal an
 
 For the paper test you may substitute the TV scene. Disclose the simulation. With the same microphone and list, a partner plays the TV by handing over prewritten cards according to a rule. Trace the steps to stop a wrong video and extra replies to repeated prompts. Ask what the viewer expected at that point. Alone, alternate roles with the script and label the trace hypothetical. This cannot measure speech recognition accuracy or real latency.
 
-**Weekly** — Keep a trace separate from interpretation. If you chose Save, ask a consenting reader to make a note available to a teammate or use the fictional trace. Bring the uncertain moment to week 6.
+**Weekly** — Keep a trace separate from interpretation. If you chose Save, ask a consenting reader to make a note available to a teammate or use the fictional trace. Bring the uncertain moment to week 6. **Brand 5 of 12.** What cue was there when your hand moved or hesitated?
 
 **Try this screen in place of your own.** Two notes say “Where do we exit?” One is dated Wednesday, one Tuesday. A stage assistant needs the note about the left door. Sketch one change. In your decision, name the visible cue, a possible error and the first note you expect them to open. What would change your mind?
 
@@ -265,7 +271,7 @@ Fitzpatrick looks for a cost when assessing commitment.
 
 </details>
 
-**Weekly** — Separate what you heard from what you saw. Revise the question and one hypothesis. Check a second occasion and name a counterexample. One speaker cannot establish a pattern. What action would you interrupt next?
+**Weekly** — Separate what you heard from what you saw. Revise the question and one hypothesis. Check a second occasion and name a counterexample. One speaker cannot establish a pattern. What action would you interrupt next? **Brand 6 of 12.** What did you do last time? Which intention did you supply yourself?
 
 
 ### Week 7
@@ -285,7 +291,7 @@ Dix et al. distinguish the gulf of execution (turning an intention into action) 
 
 If you tried week 4’s rating comparison, change only the real sender label on paper. Allow skipping. Would a high rating excuse an incorrect note date? Keep error correction separate from ratings.
 
-**Weekly** — Draw a recovery path and assign the handoff. Whose work increases if the buyer sees less detail? Would a five-star rating excuse swapped dates in the note helper? Track corrected errors separately.
+**Weekly** — Draw a recovery path and assign the handoff. Whose work increases if the buyer sees less detail? Would a five-star rating excuse swapped dates in the note helper? Track corrected errors separately. **Brand 7 of 12.** When something went wrong, where did you find the next step? What remains unknown if it never happened?
 
 ### Week 8
 
@@ -312,7 +318,7 @@ Roles and recovery rules in this case are our design choices. Our extension lets
 
 Back at the TV, showing a list and starting playback are observable. If the wrong video starts, whose request was fulfilled? Give the viewer a way to stop and correct it. Applying a model of human commitments here is our design exercise.
 
-**Weekly** — Test both requests with an outdated reply or withdrawal. Keep actor, version, evidence, recovery and one risk under each. Try sending a note versus agreeing to review it.
+**Weekly** — Test both requests with an outdated reply or withdrawal. Keep actor, version, evidence, recovery and one risk under each. Try sending a note versus agreeing to review it. **Brand 8 of 12.** What did you take as a promise? What actually got done?
 
 ### Week 9
 
@@ -337,13 +343,17 @@ Compare your week 2 headline with a neutral one. If you varied a number or the s
 
 </details>
 
-**Weekly** — Keep three options, a risk card, the cheapest check and a result or pending date. Carry only defensible promises into your introduction.
+**Weekly** — Keep three options, a risk card, the cheapest check and a result or pending date. Carry only defensible promises into your introduction. **Brand 9 of 12.** What would surprise you here, even if it brought in revenue?
 
 ### Week 10
 
 **What would you give up to keep your promise?**
 
-For your one sentence, consider what someone might use instead, alone or with a teammate. Ask a customer “How did you find your earlier questions in the last meeting?” Allow for no such occasion. Fictional reply — “I got too many chat matches and asked again.” Write who benefits from what difference over that alternative.<sup>[7](reading-list.md#주-7-대안과-가치)</sup>
+**Brand 10 of 12.** Across this encounter and the previous nine, what choice keeps winning you over?
+
+Give two encounters the same verb. If you like being recognized, when might a customer prefer a fresh start? Choose a person and occasion, what they should be able to do, how you hope they will feel, a value to protect and something you would refuse even if it sold well.
+
+For your one sentence, consider what someone might use instead, alone or with a teammate. Draft the question “How did you find your earlier questions in the last meeting?” Allow for no such occasion. Fictional reply — “I got too many chat matches and asked again.” Write who benefits from what difference over that alternative.<sup>[7](reading-list.md#주-7-대안과-가치)</sup>
 
 <details>
 <summary>Compare after drafting</summary>
@@ -352,13 +362,35 @@ A weekly meeting host could find deferred questions by meeting date without inte
 
 > “What would a customer do if your offering didn’t exist?” — [April Dunford (2020)](reading-list.md#주-7-대안과-가치), [Positioning and Competition](https://www.aprildunford.com/post/positioning-and-competition), Status Quo Wins One Deal in Four, ¶1
 
-Asking again could give a new member a way into the discussion. What did it mean to them? Drop a promise to eliminate questions if a conversation mattered. Dunford asks the team to imagine an alternative. Ask the host about an actual meeting instead. “How did you find the questions you put off last time?”
+Asking again could give a new member a way into the discussion. What did it mean to them? Drop a promise to eliminate questions if a conversation mattered. Dunford asks the team to imagine an alternative. If interviewing a host, ask about an actual meeting. “How did you find the questions you put off last time?”
 
 </details>
 
-**Weekly** — Write a line for one reader comparing the current alternative with a difference they value. Sketch the welcome and what happens offline. Keep a taste note on a preference you might reverse.
+#### The usual?
+
+A fictional lunch counter. There is a queue. The cook leans over and quietly offers my usual. I like being remembered without holding everyone up. I bring that kindness to my meeting app. I connect the projector, open the app and see the last deferred question in giant type. Today there are guests.
+
+What would you borrow and what would you leave behind? Draw the opening screen and the message during an outage before comparing.
+
+<details>
+<summary>After deciding who should see what</summary>
+
+I want hosts to pick up where they stopped, confident they control disclosure. I will mark where the host stopped and let them reveal the text. Even if sponsors pay for automatic previews, I will refuse them.
+
+- **Name and opening.** “Next Page.” Show “One pending question · View privately” without the text. Let the host end screen sharing first.
+- **Voice and features.** “Share now?” Separate preview from projection. Declining keeps the question.
+- **Price and support.** Show expiry before saving. Never charge for privacy. Use a reference number for support without sending the question.
+- **Outage.** “Offline. Last save unconfirmed.” Check privately without automatically reopening on the projector.
+
+My promise is “At the next meeting I can open the question privately first.” It fails if the text appears to others first or I cannot retrieve the question. Confidence is my hope. A screen trace cannot confirm it.
+
+</details>
+
+**Weekly** — Keep the comparison with the current alternative, first screen, intended feeling, value and refusal. Check how the name, tone, features, pricing, support and outage message reflect the same choice. Copy one testable promise verbatim. Fix the person, task, return occasion, success and what would break the promise. Make a small change you can use now. Record the date, version and first attempt. Record observations separately from any imagined outcome. Take the same item into week 11. A solo reader can fold a working note around a real outstanding question, date the outside and plan to retrieve that question privately at the next work session.
 
 #### Keep a taste note
+
+The [weekly line](#weekly-sheet) is required. This payment comparison is optional.
 
 **A**
 
@@ -387,18 +419,24 @@ Record the date, reader, first choice, cue, prediction, observation or “unobse
 
 ### Week 11
 
-**What remains if you hide one source?**
+**Will it still work at the next meeting?**
 
-“Sharing is easier.” A developer edited the label Monday and shared their own draft Wednesday. A customer said “Looks clean.” Revise the claim.
+Read the week 10 promise without editing it. Have the same person repeat the same task with the same record and original version. What was visible, what did you open and where did you stop? Record the result before changing the design or the test.
+
+Return to the fictional Next Page. You opened the saved question privately on day 1. Free notes are deleted at the end of day 7. The next meeting is on day 8. “At the next meeting I can open the question privately first.” Keep, revise or drop this promise? Write your reason before reading on.
 
 <details>
-<summary>Compare after writing</summary>
+<summary>Compare after your decision</summary>
 
-The creator completed one share. Cover Wednesday and only an edit remains as evidence of work. Could a new reader share without help? Separate quoted words, observations, simulation and your inference.
+I drop the promise under these conditions. Opening on day 1 establishes nothing about day 8. Moving the cost of a postponed meeting to the host seems unfair to me. I would show expiry before saving and offer a private copy by consent. I cannot promise to restore a deleted note. The proposed change still needs testing.
 
 </details>
 
-**Weekly** — Challenge the weakest sentence using a real attempt. Where did you assign a motive to someone who could not object? Keep before, after, source and objection. Bring your first reply to the final review.
+Moving a paper clock tests a rule. Using your real folded note again counts as one personal use. A consenting person’s observed actions are limited to that occasion. Keep their reported feelings separate. Never invent a reaction. If the deadline has yet to pass, try the available part again, mark the rest unverified, narrow the claim and set a date.
+
+**Brand 11 of 12.** What would you want to find unchanged on your next visit?
+
+**Weekly** — Retest the exact week 10 promise on the same task. Show both dated attempts, source and limits. Cover one piece of evidence. Does the strongest objection change your verdict? Keep, revise or drop the promise and apply the verdict to the actual screen or message. Save before and after, including a reason for any unchanged part. Test the revision separately. Bring your first choice to week 12.
 
 ### Week 12
 
@@ -426,7 +464,26 @@ On the first API reply and both library answers, independently underline the kno
 
 </details>
 
-**Weekly** — Present both decisions and your transfer test. Put your first assumption beside the words or scene that challenged it, the feature you changed or dropped and what remains unknown. Choose a check for 30 days from now. Use the [final review](#final-review).
+**Brand 12 of 12.** With the last scene in view, which example challenges your description of your taste?
+
+Pick **three favorites from your 12**. For each, name one choice to learn from and one you like but will not copy. Whose situation made you draw the line? Put the first choice next to your week 10 design and week 11 result. Point to what stayed and what went, with the evidence. If you have a separate project, show how the decision translates.
+
+<details>
+<summary>After all three pairs and your own revision, compare a fictional notebook</summary>
+
+In week order, the writer remembers a publisher’s ribbon marker, a tailor’s advance quote, a furniture maker’s drawer pull, a hotel’s folded room card, raised controls in a car, a bakery’s reusable order slip, a bike shop’s repair ticket, a cleaner’s separate pickup alert, a theater’s editable seat choice, a lunch counter’s quiet offer, a stationer’s refills and time to choose undisturbed at a tea shop. That last visit makes me question my taste for recognition. Perhaps I want to decide when to resume.
+
+| Favorite | Borrow | Leave behind |
+|---|---|---|
+| Publisher | Mark my place | Opening straight onto a page could expose text on a projector |
+| Hotel | Conceal the contents | A single number is elegant but hard to match to a meeting, so I also keep the date |
+| Lunch counter | Recall my last choice | Never read the question aloud to a room |
+
+I liked voice capture for speed on day one. I kept a folded, dated cover and dropped automatic readout. My week 10 promise “At the next meeting I can open the question privately first.” became “Deleted after day 7 · Save a private copy” after a paper test on day 8. Separately I wrote a real question inside my folded sheet on Tuesday and retrieved it on Wednesday. That one day of personal use cannot demonstrate eight days of retention or anyone else’s relief.
+
+</details>
+
+**Weekly** — Show three pairs of choices, the tested promise and the actual before and after. Present both decisions and your transfer test. Put your first assumption beside the words or scene that challenged it, the feature you changed or dropped and what remains unknown. Choose a check for 30 days from now. Use the [final review](#final-review).
 
 ## What would you keep?
 
@@ -444,11 +501,11 @@ You have one hand free on the subway and one stop to jot down a question for you
 
 **Weeks 7–8.** Return to the recovery and scheduling exercises. Cover one instruction on your single promise map. Can you tell who acts next? Restore it during the paper test and record the difference as a simulation.
 
-**Weeks 9–10.** In the introduction and [taste note](#keep-a-taste-note), explain what makes the layout pleasing and what makes the next action easy to find. Where do they conflict?
+**Weeks 9–10.** Connect the alternative, value and refusal to one screen. Keep the original promise and evidence of first use. The [payment comparison](#keep-a-taste-note) is optional.
 
-**Week 11.** Give the strongest objection from someone your preference might inconvenience. Cite the evidence for your call in the draft talk.
+**Week 11.** Repeat that task with the same record, challenge the evidence and apply the verdict.
 
-**Week 12.** Read your first reasons alongside your latest ones. Explain what you can now defend more precisely, even if your picks stayed the same.
+**Week 12.** Choose again before looking back. Compare your reasons, three pairs and actual changes.
 
 <details>
 <summary>Fictional example to open after choosing again</summary>
@@ -472,7 +529,11 @@ Use one line in your existing weekly decision. No extra session or recruiting is
 
 ## Weekly sheet
 
-Keep one private copy per week. To resume, you can copy one line for yourself — `Week __ / read __ / open question __ / next section __`. If you’re working alone, cover your decision tomorrow and make the strongest case against it.
+Use one line on paper per week. To resume, you can keep just the place you stopped and the open question. Work privately. If alone, challenge your decision the next day.
+
+**One line per encounter** — Week and brand / what I saw and did / what I liked and what I merely guessed about intent / what I kept and cut in my notes app or project / prediction, observed result or unobserved / next check.
+
+Use the following prompts only where needed.
 
 - Week, date, passage read, unanswered questions, one idea in my words
 - Prep draft, evidence or simulation, counterexample, revised answer and why I changed or kept it
@@ -480,7 +541,7 @@ Keep one private copy per week. To resume, you can copy one line for yourself �
 - Actual change, date used and trace, outcome or pending, next decision
 - Highest stage, missing work and return date
 
-**Optional coach.** Open the whole repository and ask your assistant to follow [human-touch-coach](skills/human-touch-coach/SKILL.md) in English. Try “Start Human Touch with me”, “Resume Human Touch” or “How has my judgment changed?” Keep the course files together or use the [portable bundle](skills/README.md#통합-학습-코치). Local notes require consent on your own device. Say “No notes today” to use the course without checking consent or accessing personal notes. This also applies in groups and on shared devices. The paper route needs no coach.
+**Optional coach.** Open the whole repository and ask your assistant to follow [human-touch-coach](skills/human-touch-coach/SKILL.md) in English. Try “Start Human Touch with me”, “Resume Human Touch” or “How has my judgment changed?” Keep the course files together or use the [portable bundle](skills/README.md#통합-학습-코치). Local notes require consent on your own device. Say “No notes today” to use the course without checking consent or accessing personal notes. This also applies in groups and on shared devices. The coach accepts self-checks without brand names or notes. It asks for the same promise and task in week 11 and all three pairs after you choose again in week 12. The paper route needs no coach.
 
 **Optional practice with AI.** Use this week’s English lesson and sources above. Ask for one hint at a time after drafting. You can use this prompt.
 
@@ -490,13 +551,13 @@ Keep one private copy per week. To resume, you can copy one line for yourself �
 
 Give a ten-minute talk. Spend two minutes on your hypothesis, three on who benefits and how, three on your test and its results, and two on what you gave up and what you’ll do next.
 
-Pick two questions below and add the one you feel least prepared to answer. For each, ask a peer to name one strength and raise one objection. If you’re working alone, do this yourself the next day. Attach your dated notes.
+Pick two questions below and add the one you feel least prepared to answer. For each, ask a peer to name one strength and raise one objection. If you’re working alone, do this yourself the next day. Refer to dated evidence privately or share only a chosen detail.
 
 Who benefits? Compared with what? What changed in behavior? What did you observe directly? What could disprove it? Whose perspective is missing? Could they refuse or correct the record? Who made the promise? Who accepts or reopens it? Who bears costs or is excluded? What did you reject? What happens next?
 
-To finish the course, complete the Weekly tasks for all twelve weeks. Show at least one change you put into practice and record when you used it. Who was it for? What did you try? Why did you think it would work better than the alternative? What are you still unsure about? Explain what you’ll do next and flag any unfinished work.
+To finish, complete all twelve Weekly tasks, including 12 distinct brand encounters, the week 10 promise retested on the same task in week 11 and three pairs of choices applied in week 12. Show at least one change you put into practice and record when you used it. Who was it for? What did you try? Why did you think it would work better than the alternative? What are you still unsure about? Explain what you’ll do next and flag any unfinished work.
 
-For example, adding a reviewer to your handoff checklist and using it on Tuesday counts as a change to your workflow. It tells you nothing yet about whether the app improved. It also doesn’t count as a customer interview.
+Using a real working note again can cover both the return test and real use. If you simulated the return, identify a separate real change you used. An unrelated success cannot replace the promise test.
 
 ## Paper lesson
 
