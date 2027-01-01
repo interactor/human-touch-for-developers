@@ -2,50 +2,40 @@
 
 We have spent years learning how computers work. How much time have we spent understanding the people using them?
 
-“Build an order button” becomes “Send the same order twice after the first reply goes missing. Expect one order and one receipt.” Learn to find the person and situation a coding agent missed and turn that observation into a test before accepting its work.
-
-More people may build with agents and delegate tasks to them. Whether an embedded assistant orders or an external one uses the UI or API of a shop with no AI, can the customer tell what happened? Our design returns a request ID, status and permitted actions. A missing reply means check the status. Cancellation requested and cancellation confirmed need different evidence.
+Your sister texts, “Going to the store today?” What you say might change her route home. Later you’ll decide what an assistant can do with your list and when it should wait for you.
 
 Start with the [ten-minute warm-up](#first-ten-minutes) and follow the [twelve-week course](#weekly-route), or try the [45-minute paper lesson](#paper-lesson) on its own. Bring paper and a pen. No AI, translation, login or live order is needed. Allow 90 minutes per session plus [preparation and practice](#weekly-route). Most weeks take 150–200 minutes in all.
 
 You can finish in English. In quotations, follow the title for the original source. Author links and some background links lead to optional Korean notes. Note numbers are local to each file.
 
-## First ten minutes
-
 In the [official interview](https://sequoiacap.com/podcast/ben-horowitz-on-what-makes-a-great-founder/), Ben Horowitz describes an engineer expecting a direct answer while a sales candidate tries to understand the question. Our exercise borrows that curiosity. Try answering first, then asking what happened.
-
-Choose a decision you can make this week and jot down your current leaning. Or decide what to promise in this fictional email.
-
-> Do you have an API?
-
-Your service has an API that lets you read calendar events. You can’t use it to add or edit them. On paper, cover steps 3 and 4 and uncover one at a time.
-
-1. **Write your first reply (2 minutes)** — Write one sentence you’d send the customer now.
-2. **Consider why they asked (3 minutes)** — Jot down one possible reason. Without suggesting that reason, write a question about how they handled a recent scheduling task. Then open step 3.
-
-<details>
-<summary>3. Revise your reply (3 minutes)</summary>
-
-The customer says, “Yesterday, every time an event changed, I had to open both calendars and make the same edit twice.” Answer the API question directly, including what the API can and can’t do. Rewrite your follow-up question in light of what you heard.
-
-
-</details>
-<details>
-<summary>4. Compare your replies (2 minutes)</summary>
-
-Could a simple “yes” lead the customer to expect automatic syncing? Does your question assume you know which calendar they edited first? Add any limits you left out and remove assumptions from your question.
-
-Horowitz is describing sales candidates in an interview.
 
 > “They’re gonna try and figure out why they’re being asked that question.” — [Ben Horowitz (2026)](reading-list.md#서문-대담), [Ben Horowitz On What Makes a Great Founder](https://sequoiacap.com/podcast/ben-horowitz-on-what-makes-a-great-founder/), Main conversation, hiring a head of sales
 
-The customer mentioned editing two calendars. Who supplied the idea of automatic syncing?
+## First ten minutes
 
-The reply field and notification sound are parts of the **interface**. A customer asks, reads a reply and closes a calendar expecting it to sync. This possible sequence illustrates **interaction**. The last action is a prediction. [Definitions and sources](reading-list.md#tv가-듣고-답할-때)
+Just before you leave work, your sister texts you.
+
+> Going to the store today?
+
+You were planning to stop by the store near home. You live together and share a shopping list on your phones. Whoever gets home first usually shops. Today that’s you.
+
+**2 minutes.** Write the reply you’d send now.
+
+**3 minutes.** Why might she be asking? Write one guess and a question that would still make sense if you were wrong.
+
+<details>
+<summary>Read the next text after writing your reply and question</summary>
+
+> I’m heading out too. If you’re going, I’ll pick up the dry cleaning.
+
+**3 minutes.** She’s putting on her shoes. Would you send your reply as it stands? Add anything she still needs to know.
+
+**2 minutes.** Compare “I was thinking about it” and “Yes, I’ll do the shopping.” Which reply would let her head straight to the cleaners? What did she actually say and what did you infer?
 
 </details>
 
-Continue to [week 1 and the reading rules](#weekly-route) or try the [45-minute paper lesson](#paper-lesson).
+This is a fictional day. [You’re at the store now.](#week-1) This time you might be the one with a question.
 
 ## Weekly route
 
@@ -53,11 +43,11 @@ Continue to [week 1 and the reading rules](#weekly-route) or try the [45-minute 
 
 All agent drafts are fictional. Read and choose first. Replace one step in the existing exercise. In week 5 use the 20-minute paper test for an alternative route. In week 8 use the last ten minutes of revision to rewrite one instruction. In week 12 use the last 15 minutes for the closing chapter and your next decision. Alone, cover later steps. In a group, swap roles or respond in writing or with assistive technology. Returning readers can add just those missing steps to earlier work without migrating notes.
 
-**Start a group.** “Join us for twelve weeks on [day, time zone, place]. Bring two API replies and your first choice of screen. Recall one brand encounter each week. Paper is enough. Contact [host] about access or absences.” Work alone or in groups of up to three. Share only fictional or chosen excerpts. Ask for consent before observing, agree when to discard notes and stop on request. Keep private details out of AI. Use paper for payments and messages. Real changes affecting others need authorization, notice, a stop rule and a way back.
+**Start a group.** “Join us for twelve weeks on [day, time zone, place]. Bring your text to your sister and your first choice of screen. Recall one brand encounter each week. Paper is enough. Contact [host] about access or absences.” Work alone or in groups of up to three. Share only fictional or chosen excerpts. Ask for consent before observing, agree when to discard notes and stop on request. Keep private details out of AI. Use paper for payments and messages. Real changes affecting others need authorization, notice, a stop rule and a way back.
 
 Read this week's English section, pause for your own answer, then open the comparison. External sources, the coach and the paper lesson are optional. Each week, apply the question to your notes app and your own work. On the [sheet](#weekly-sheet) keep one choice, something you like but forgo, a prediction and a review date. Distinguish simulation, personal use, others’ actions, reported experience and unknowns. **Challenge** — test the strongest objection within the same time. Solo readers can try the other side tomorrow. No saved coach history is needed.
 
-Prepare for 50–80 minutes (60–90 in week 11, 30–60 in week 12). Spend 10–30 minutes applying your decision. Weeks 1–11 use 90 minutes each. Review for 10, choose independently for 15, test on paper for 20, rest for 5, challenge and revise for 25, then plan the next check for 15. Compare API replies in the first review. Circle the controls and draw arrows for the turns in week 1. In week 5 a partner can play the TV. Ask whose goal was met in week 8. Week 12 uses 10 for review, 60 for talks and feedback, 5 for a break and 15 for plans.
+Prepare for 50–80 minutes (60–90 in week 11, 30–60 in week 12). Spend 10–30 minutes applying your decision. Weeks 1–11 use 90 minutes each. Review for 10, choose independently for 15, test on paper for 20, rest for 5, challenge and revise for 25, then plan the next check for 15. Compare your texts in the first review. Reuse your reply if you’ve already written it. Circle the controls and draw arrows for the turns in week 1. In week 5 a partner can play the TV. Ask whose goal was met in week 8. Week 12 uses 10 for review, 60 for talks and feedback, 5 for a break and 15 for plans.
 
 All uncredited scenes are fictional. Ask the facilitator to speak last. Read the person’s words and the designer’s interpretation in different voices. No contact, recording or sensitive data is required. The coach must never invent testimony, motives or observations. Use fictional examples only when labelled. After a request to skip records or in a group, never inspect personal files or consent. To resume, ask about the last exercise and let the reader choose where to restart without rewriting history. When testing a design, include a way to decline, correct it or stop.
 
@@ -65,7 +55,7 @@ All uncredited scenes are fictional. Ask the facilitator to speak last. Read the
 
 In weeks 1–9 and 11 use three of the last 15 minutes for that line. In week 10 use the first three minutes of the individual choice period. In week 10 set a direction and use the paper test for the first attempt. In week 11 use the same slot for the return. In week 12 choose again during preparation. The opening ten-minute review consists of the last brand and your three picks. Show the three rows in the part of your talk about tradeoffs. Everyone makes their own choices. Share only what you wish.
 
-**Resuming an earlier edition?** Keep old entries. Match the work, read the missing sections and complete only missing evidence. Check the new price, search, invitation and scheduling cases even if the old number looks familiar.
+**Resuming an earlier edition?** Keep old entries. If you finished a different first story, reuse your screen choice and reasons. If you can’t repeat that scene in week 12, flag the difference. Match the work, read the missing sections and complete only missing evidence. Check the new price, search, invitation and scheduling cases even if the old number looks familiar.
 
 If your week numbers already match, retain your earlier work. Count each first-hand brand encounter once and fill only the gaps. If the week 11 test was unrelated, resume at the week 10 promise. Leave earlier records intact.
 
@@ -86,47 +76,95 @@ If your week numbers already match, retain your earlier work. Count each first-h
 
 ### Week 1
 
-**Which line would you give up?**
+**How many cartons of milk?**
 
-On a train, your theater group’s notes show only three rows. Wednesday’s “Where do we exit?”, a crown repair, Tuesday’s identical question, then a piano brake check. Keep separate entries or group identical notes under Wednesday so the piano is visible? Grouped notes take another tap to edit. Choose the default before you read on. Predict the first tap and why. Save three [feature picks](#what-would-you-keep).
+On your way home from work, you stop at the store. You open the shopping list you share with your sister. It says “milk” twice.
 
-<details>
-<summary>Compare after writing</summary>
+**One carton or two?**
 
-A stage manager opens Tuesday and Wednesday in sequence and marks opposite exits on a plan. “Could Tuesday’s rabbit stand on the left?” Two actors had asked the same question after different incidents. You predicted a tap. Did you also assume resistance to change? Nobody saw the manager try the grouped screen. Dates might help identify speakers or make room for two voices. Ask how the notes were used between rehearsals. Try a manual comparison instead of automatic grouping. Preserve your initial assumption.
+You live together. Whenever either of you notices you’re out of something, you add it to the list on your phone. Whoever gets home first does the shopping. Today it’s your turn.
 
-A new stage assistant needs the note about a collision at the left door. Which note would they open first?
-
-- Wednesday — Where do we exit?
-- Tuesday — Where do we exit?
+Before you open the fridge at the store, write down what you’d do and why. If you’d rather ask, write the text you’d send. This story and its dialogue are fictional.
 
 <details>
-<summary>Choose a day, then compare the longer previews</summary>
+<summary>Once you’ve decided, rewind to breakfast</summary>
 
-- Wednesday — Where do we exit? / Right door blocked by piano
-- Tuesday — Where do we exit? / Actors bumped into each other at the left door
+A few drops of milk fell into my coffee. I rinsed the empty carton, saw the time, typed “milk” and rushed out the door.
 
-</details>
+At the store that evening, I see my sister’s name on the later entry. I call her.
 
-Would that extra line change the first tap? First impressions can prompt a check. A single choice or its speed cannot diagnose bias.
+“I finished the milk this morning, so I put it on the list. What did you need it for?”
 
-Maccarone sums up the conclusion his client reached about paying for help with AI output.
+“Oh, I just saw we were out. One’s fine.”
 
-> “He was paying for my judgment.” — [Dan Maccarone (2026)](week-1.md#주-1), [Human-led is a losing brand](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8), opening client story
+I reach for a carton and remember last Saturday. I’d written it down first that day, too. My sister took the carton from me at the door and slipped it into her bag.
 
-Which part of your reply would you trust a colleague to decide? Kahneman gives the first impression a specific role.
+“This one’s for the get-together tomorrow. Where’s ours?”
+
+That evening I put my shoes back on.
+
+Same names, same order. Today we both noticed an empty fridge. On Saturday the milk was going to two places. **When did I know one would do today? When I saw her name or when I heard her answer?**
+
+Now you get to decide what the notes app shows first. You have a basket in one hand and room for three rows on your phone.
+
+| Separate | Grouped |
+|---|---|
+| 18:05 Sister · Milk | Milk · 2 notes ▸ |
+| 13:10 Me · Bread | 13:10 Me · Bread |
+| 08:10 Me · Milk | 07:50 Sister · Toothpaste |
+
+On the left, scroll for “07:50 Sister · Toothpaste.” On the right, tap Milk to see her 18:05 entry and mine from 08:10. Both designs keep every note.
+
+Which would you want as you pass the toothpaste aisle? What if you want to check whether you added milk this morning before calling your sister?
+
+**Pick the first screen.** Predict your first move and name one thing you still won’t know.
+
+<details>
+<summary>After choosing a screen, look in the basket</summary>
+
+I chose the right one. I didn’t want to make another trip for toothpaste. But imagine I’d written “Milk 2.” I counted notes. Someone shopping might come home with two cartons. I wrote “2 notes” instead. Will that help? I don’t know yet.
+
+On the left, I could let you ask “What’s it for?” right on your sister’s entry. Until she replies, you could stare at those two lines all day and still not tell Saturday from today.
+
+“Two entries, two cartons” and “We always double up, one will do” can both spring to mind. Kahneman gives intuition and deliberate scrutiny the roles of two characters, System 1 and System 2. They’re fictional characters, not regions of the brain. [Chapter 1, Two Systems and Useful Fictions](week-1.md#주-8)
 
 > “System 1 continuously generates suggestions for System 2” — [Daniel Kahneman (2011)](week-1.md#주-8), [Thinking, Fast and Slow](https://us.macmillan.com/books/9780374275631/thinkingfastandslow/), 1st ed., ch. 1, Plot Synopsis, ¶1
 
-What did you accept without checking? When discussing limits on how much we can hold in working memory and for how long, the authors of a review add a condition.
+Treat my first answer as a suggestion and I have something to check. What makes me think today is like Saturday? A quick choice can be right. Standing in the aisle longer won’t tell me my sister’s plans.
+
+Close the list to write a message. Who wrote what, and when? Holding information in mind while using it takes **working memory**. The demands on it are called **cognitive load**. In their review of learning, Sweller and colleagues qualify the limits on capacity and duration. [Human Cognitive Architecture Used in 1998, ¶¶2, 4](week-1.md#주-6)
 
 > “these limits effectively applied only to novel, not familiar information” — [Sweller et al. (2019)](week-1.md#주-6), [Cognitive Architecture and Instructional Design: 20 Years Later](https://link.springer.com/article/10.1007/s10648-019-09465-5), Human Cognitive Architecture Used in 1998, ¶2
 
-Would a date on a rehearsal note mean as much to a new assistant as to someone who was there?
+I could find the milk with my eyes closed. I’ve already forgotten the time on her note. Would keeping it visible while we text save me a trip back to the list? That’s a design hypothesis. [Counting return trips alone can’t tell us the mental effort involved.](week-1.md#주-6)
 
-On paper, compare holding a day in mind while opening notes with seeing both door names at once. Record the first tap. It cannot measure mental load by itself.
+The note you can tap and the reply field are parts of the **interface**. When you tap a note, read a reply and put a carton back, you can trace the **interaction** from your goal through the response to what you do next. [Definitions and sources](reading-list.md#tv가-듣고-답할-때)
+
+I’d let shoppers expand “2 notes” and ask right there. If people keep opening the group just to see the names, I’d try separate rows again. What would change your mind?
+
+At checkout I send my sister a photo. A carton of milk, a loaf of bread, a tube of toothpaste.
+
+“You saw the toothpaste!”
 
 </details>
+
+</details>
+
+**Try your screen on paper.** Keep the screen you chose in the story. Point to where you’d look as you pass the toothpaste. Now find your sister’s entry to ask her a question. What made you pause? What did you need to remember? Compare with a partner or flip the paper and try the other screen alone.
+
+<details>
+<summary>Compare after trying both errands</summary>
+
+I could see her name at once on the left and the toothpaste on the right. But what if she replies “Just get the usual”? Would I want to see who wrote the note or how much we bought last time? I know where I pointed. Difficulty remembering is one possible explanation.
+
+</details>
+
+**Revise your screen.** If the app could fill a cart for you, where should it wait? Circle a control and draw arrows for your action and the response. Keep your choice or revise it. Give a reason and a behavior that could change your mind.
+
+**Weekly** — Keep that decision and your [three feature picks](#what-would-you-keep) with reasons. **Brand 1 of 12.** When did you start liking this place? Record a scene in your [weekly sheet](#weekly-sheet). Next week, choose seven days of storage for free or pay for thirty. Which note would you still open after a week?
+
+<details>
+<summary>Optional · When else might you want to check before choosing?</summary>
 
 **“Play what I watched yesterday.”** You speak to your TV with a guest in the room. You stopped two videos yesterday. Draw the next moment before comparing paths.
 
@@ -141,9 +179,7 @@ What if you have the remote but can only stop playback by speaking? In [week 5](
 
 </details>
 
-A helper calls two notes duplicates. Which would you delete? Put their dates side by side so the reader need not hold one in mind while switching views. If they still pick the wrong note, what cue would let them reconsider that first impression?
-
-**Weekly** — Save your first choice and feature reasons. Who pays in effort when something falls out of view? Try finding a duplicate tomorrow. Which cost might you pay to avoid? **Brand 1 of 12.** When did you start liking this place? Catch the first scene that comes to mind.
+</details>
 
 ### Week 2
 
@@ -273,12 +309,12 @@ For the paper test you may substitute the TV scene. Disclose the simulation. Wit
 
 **Weekly** — Keep a trace separate from interpretation, including how to check and correct the result on an alternative route. If you chose Save, ask a consenting reader to make a note available to a teammate or use the fictional trace. Bring the uncertain moment to week 6. **Brand 5 of 12.** What cue was there when your hand moved or hesitated?
 
-**Try this screen in place of your own.** Two notes say “Where do we exit?” One is dated Wednesday, one Tuesday. A stage assistant needs the note about the left door. Sketch one change. In your decision, name the visible cue, a possible error and the first note you expect them to open. What would change your mind?
+**Try this screen in place of your own.** Go back to the milk entries. Now the names only appear when you open a note. You see “18:05 Milk” and “08:10 Milk.” You want to reply to your sister’s entry. Sketch one change. In your decision, name the visible cue, a possible error and the first note you expect them to open. What would change your mind?
 
 <details>
 <summary>Compare after sketching</summary>
 
-Try showing one detail from each note, “right door” and “left door.” If the assistant still opens both, ask about the last time they did this. Perhaps they needed to compare them. Which cue lets you choose without remembering the date?
+Restore “Sister” beside 18:05 and “Me” beside 08:10. If someone still opens both, ask about the last time they did this. Perhaps they wanted to compare comments. Can they identify the author without remembering the time?
 
 > “Let people recognize information in the interface” — [Jakob Nielsen (1994, reviewed 2024)](reading-list.md#주-1-사용성-점검), [10 Usability Heuristics for User Interface Design](https://www.nngroup.com/articles/ten-usability-heuristics/), heuristic 6, first tip
 
@@ -546,7 +582,7 @@ After the verdict, let an external assistant try yesterday’s link on the same 
 
 **If you choose the same thing, what changed?**
 
-Cover the original. Revisit the [train choice](#week-1) and pick three features again. Compare reasons against actual use. Which observation supported a choice you kept? Which condition would reverse it?
+Cover the original. Revisit the [shopping list](#week-1). Decide what to buy or ask. Then compare the two screens again before revealing the commentary and pick [three features](#what-would-you-keep) again. Compare reasons against actual use. Which observation supported a choice you kept? Which condition would reverse it?
 
 #### Try a different field
 
@@ -562,9 +598,9 @@ Your account now shows one available loan. The receipt still says “Book deposi
 <details>
 <summary>Compare only after the second answer</summary>
 
-On the first API reply and both library answers, independently underline the known limit, the evidence that would change the call and the next action. Compare one disagreement against the record, or repeat tomorrow alone.
+On the first text to your sister and both library answers, independently underline the known limit, the evidence that would change the call and the next action. Compare one disagreement against the record, or repeat tomorrow alone.
 
-“An API exists” became “It can only read events. Which calendar did you edit first yesterday?” At 14:00, “I can’t tell from the receipt. I’ll check the account with the librarian before your bus.” At 14:03, “You have room for one loan. Shall we check this title at the desk?” The account changes the answer about capacity. It cannot prove inspection or eligibility for that title. Without the update, leave the question open.
+“Maybe” became “I’ll do the shopping. Can you get to the cleaners before closing?” At 14:00, “I can’t tell from the receipt. I’ll check the account with the librarian before your bus.” At 14:03, “You have room for one loan. Shall we check this title at the desk?” The account changes the answer about capacity. It cannot prove inspection or eligibility for that title. Without the update, leave the question open.
 
 </details>
 
@@ -591,9 +627,9 @@ I liked voice capture for speed on day one. I kept a folded, dated cover and dro
 
 ## What would you keep?
 
-You have one hand free on the subway and one stop to jot down a question for your next meeting. The signal drops in the tunnel. When the meeting starts, you need to find yesterday’s questions alongside today’s. You can already write, edit, save and search notes.
+You use the same app for shopping and private notes. Reception is poor at the store. While waiting to pay, you jot down a question for tomorrow’s meeting in a private note. Tomorrow you’ll need it alongside the new questions. You can already write, edit, save and search notes.
 
-**Week 1.** Pick three features that appeal to you. Keep your first picks and a reason for each. Folders and tags count as one.
+**Week 1.** Keep your [shopping screen](#week-1) and why you chose it. Pick three additional features. The list layout doesn’t count toward the three. Keep your first picks and a reason for each. Folders and tags count as one.
 
 > Folders and tags · collaborative editing · voice recording · AI summaries · handwriting · Markdown · calendar integration · location reminders · version history · public links · templates · offline storage
 
@@ -614,13 +650,13 @@ You have one hand free on the subway and one stop to jot down a question for you
 <details>
 <summary>Fictional example to open after choosing again</summary>
 
-**First draft.** “Folders and tags keep things tidy. Recording is quick. Offline storage works in tunnels.”
+**First draft.** “Folders and tags keep things tidy. Recording is quick. Offline storage works in the store.”
 
 **Week 3.** “I expected folders to lead me straight to yesterday’s question. On paper I opened today’s section twice. Was it the grouping or the identical meeting names?”
 
 **Week 6.** “I kept the names and pinned yesterday’s question. I pointed straight to it, though I may have remembered the location.”
 
-**Week 12.** “I kept offline storage and used folders with tags for archiving. I like the speed of recording, but saying a private question aloud in a crowded car could give it away. I picked pinning instead. On paper I could read the top question without scanning the list. I haven’t tested that in a meeting.”
+**Week 12.** “I kept offline storage and used folders with tags for archiving. I like the speed of recording, but saying a private question aloud in the checkout line could give it away. I picked pinning instead. On paper I could read the top question without scanning the list. I haven’t tested that in a meeting.”
 
 **A teammate keeps a pick.** “I picked templates out of habit. My partner asked who had time to fill in every field. On paper, a meeting title alone let me start writing immediately. I’ll keep templates and drop the required fields.”
 

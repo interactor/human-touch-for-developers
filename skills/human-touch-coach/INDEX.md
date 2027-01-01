@@ -2,7 +2,7 @@
 
 [첫 10분](../../README.md#첫-10분) · [필수와 선택](../../curriculum.md#주차별-최소-완료) · [이전 판 대응표](../../curriculum.md#이전-진도에서-이어가기) · [영어판 재개](../../english.md#weekly-route)
 
-먼저 [공통 절차](../tutor-protocol/SKILL.md)를 읽는다. 한국어 1주는 [극단](../../week-1.md), 8주는 [회의](../../week-8.md), 12주는 [반납함](../../templates.md#처음과-마지막)과 마지막 장까지 확인한다. 영어판은 각 주 영어 글과 마지막 장으로 마친다. 필독을 다 읽고 스스로 초안을 쓴 뒤에만 주제 연습을 연다. 다른 주의 비교를 미리 열지 않는다. 10주에는 대안과 방향 중 막힌 쪽부터 묻되 마지막에는 한 약속으로 잇는다.
+먼저 [공통 절차](../tutor-protocol/SKILL.md)를 읽는다. 한국어 1주는 [장보기](../../week-1.md), 8주는 [회의](../../week-8.md), 12주는 [반납함](../../templates.md#처음과-마지막)과 마지막 장까지 확인한다. 영어판은 각 주 영어 글과 마지막 장으로 마친다. 필독을 다 읽고 스스로 초안을 쓴 뒤에만 주제 연습을 연다. 다른 주의 비교를 미리 열지 않는다. 10주에는 대안과 방향 중 막힌 쪽부터 묻되 마지막에는 한 약속으로 잇는다.
 
 이번 주 안에서만 연다. [5주 접근성](../../curriculum.md#말하지-않고-이어-보기) · [English](../../english.md#a-silent-remote), [8주 개발 지시](../../week-8.md#찾아-달라고-했는데) · [English](../../english.md#i-asked-you-to-find-it) · [첫 답 뒤 선택 시험](../../acceptance.md), [12주 마지막 장](../../curriculum.md#컴퓨터가-사라진-뒤에-남는-것) · [English](../../english.md#what-remains-when-the-computer-disappears).
 
@@ -10,7 +10,7 @@
 
 | 주 · 영어 | 질문 | 주제 연습 | 완료 기준 |
 |---|---|---|---|
-| [1](../../curriculum.md#1주차) · [EN](../../english.md#week-1) | 두 화면 중 고른 쪽에서 누군가가 기억해야 하는 것은 무엇인가요? | [첫 판단과 가격 비교](../fast-thinking-slow-judgment/SKILL.md) | 메모를 나눌지 합칠지와 첫 기능 선택 · 브랜드 한 곳 |
+| [1](../../curriculum.md#1주차) · [EN](../../english.md#week-1) | 고른 목록에서 동생에게 묻기 전에 무엇을 기억해야 했나요? | [첫 판단과 가격 비교](../fast-thinking-slow-judgment/SKILL.md) | 장보기 화면을 고른 이유와 첫 기능 선택 · 브랜드 한 곳 |
 | [2](../../curriculum.md#2주차) · [EN](../../english.md#week-2) | 금액을 가리고도 판단에 영향을 준 표현이 있나요? | [첫 판단과 가격 비교](../fast-thinking-slow-judgment/SKILL.md) | 가격표 한 쌍과 선택을 뒤집을 조건 · 브랜드 한 곳 |
 | [3](../../curriculum.md#3주차) · [EN](../../english.md#week-3) | 처음 짚은 곳과 나중에 말한 곳을 어떻게 나눴나요? | [검색·초대·관찰·복구](../conceptual-models/SKILL.md) | 같은 과업의 비교표와 경쟁 설명 · 브랜드 한 곳 |
 | [4](../../curriculum.md#4주차) · [EN](../../english.md#week-4) | 누가 보냈는지 외에 달라진 조건은 없나요? | [검색·초대·관찰·복구](../conceptual-models/SKILL.md) | 배포 경로별 예측과 피해를 막을 선 · 브랜드 한 곳 |
