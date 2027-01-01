@@ -41,8 +41,24 @@ function jump(){
 }
 window.addEventListener('hashchange',jump)
 jump()
-const book=document.querySelector('.book')
-if(book && matchMedia('(max-width: 900px)').matches) book.open=false
+const toc=document.querySelector('.toc')
+if(toc) toc.open=matchMedia('(min-width: 1001px)').matches
+const reply=document.querySelector('.reply')
+if(reply){
+  const after=document.querySelector('.after')
+  const words=reply.querySelector('textarea')
+  window.addEventListener('pagehide',()=>{
+    words.value=''
+    after.hidden=true
+  })
+  reply.hidden=false
+  reply.onsubmit=event=>{
+    event.preventDefault()
+    if(!words.value.trim()) return words.focus()
+    after.hidden=false
+    after.focus()
+  }
+}
 for(const button of document.querySelectorAll('.choices button')){
   button.hidden=false
   button.onclick=()=>{

@@ -41,20 +41,20 @@ function make(key,page){
     e?go('picks','Feature choices'):link('worksheets','취향 노트','#취향-노트'),
     link('sources',t('참고 문헌','Sources (한국어)')),link('glossary',t('용어집','Glossary (한국어)')),
     e?go('paper','Paper lesson'):link('modules','모듈'),e?go('worksheets','AI coach','#coach'):link('coach','AI 코치')]
+  const step=(k,cls)=>`<a class="${cls}" href="${url(k)}"><span>${cls==='prev'?'← ':''}${plain(label(k))}${cls==='next'?' →':''}</span>${(weeks.includes(local(k)) || k==='theatre') && key!=='meeting'?`<strong data-week="${k}">${plain(pages[k].title)}</strong>`:''}</a>`
   const reader=page && `<main class="reader" id="main">
     <aside>
-      <details class="book" open><summary>${t("주차와 학습 자료","Weeks and resources")}</summary>
+      <details class="book"><summary>${t("주차와 학습 자료","Weeks and resources")}</summary>
       <nav aria-label="${book}">${go('start',t('첫 10분','First ten minutes'))}${menu}${go('review',t('발표와 평가','Final review'))}${go('closing',t('마지막 장','Closing chapter'))}</nav>
       <nav class="tools" aria-label="${t('공부 자료','Resources')}">${tools.join('')}</nav></details>
+      <details class="toc" ${page.toc?'':'hidden'}><summary>${toc}</summary><nav aria-label="${toc}">${page.toc}</nav></details>
     </aside>
     <div class="paper">
-      ${n?'<div class="reading-head"><b>'+t(n+'주차','Week '+n)+' / 12</b>'+time+'</div>':''}
-      <details class="toc" ${page.toc?'':'hidden'}><summary>${toc}</summary><nav>${page.toc}</nav></details>
+      ${n?'<div class="reading-head"><b>'+t(n+'주차','Week '+n)+'</b>'+time+'</div>':''}
       <article>${page.html}</article>
-      <div class="resources">${tools.join('')}</div>
       <nav class="pager" aria-label="${t('이전과 다음','Previous and next')}">
-        ${prev?link(prev,'← '+label(prev)):go('','← '+t('첫 화면','Home'))}
-        ${next?link(next,label(next)+' →'):go('',t('전체 커리큘럼','All weeks')+' →','#course')}
+        ${prev?step(prev,'prev'):`<a class="prev" href="${url(prefix)}"><span>← ${t('첫 화면','Home')}</span></a>`}
+        ${next?step(next,'next'):`<a class="next" href="${url(prefix)}#course"><span>${t('전체 커리큘럼','All weeks')} →</span></a>`}
       </nav>
     </div>
   </main>`
@@ -68,7 +68,7 @@ function make(key,page){
   <script type="module" src="${root}assets/site.js?v=${revision}"></script></head>
   <body data-key="${key}" data-file="${file}" data-digest="${hash(file)}">
   <a class="skip" href="#main">${t('본문으로 건너뛰기','Skip to content')}</a>
-  <header><a class="brand" href="${url(prefix)}"><img width="26" height="26" alt="" src="${root}assets/mark.svg">Human Touch${page?'<span> for Developers</span>':''}</a>
+  <header><a class="brand" href="${url(prefix)}"><img width="26" height="26" alt="" src="${root}assets/mark.svg">Human Touch</a>
   <nav>${go('',book,'#course')}${go('',t('공부 방법','How to study'),'#study')}<a class="language" href="${other(key)}" lang="${t('en','ko')}">${t('English','한국어')}</a></nav></header>
   ${reader||home(e,pages)}
   <footer><a href="${git}">${brand} ↗</a><div>${page?'<a href="'+git+'/blob/main/'+file+'">'+t('원고','Source')+'</a> · ':''}${link('license','CC BY 4.0')} · ${t('외부 인용 제외','Quotations excluded')} · <a href="${root}assets/notices.txt">${t('서체와 제작 정보','Credits')}</a></div></footer>
@@ -81,12 +81,11 @@ function make(key,page){
 mkdirSync('docs/assets',{recursive:true})
 cpSync('assets','docs/assets',{recursive:true})
 const license=name=>readFileSync('node_modules/'+name+'/LICENSE','utf8')
-const notices=['Human Touch for Developers — Web edition. Original course by interactor and contributors, adapted for the web. https://github.com/interactor/human-touch-for-developers · https://creativecommons.org/licenses/by/4.0/ · Third-party quotations excluded. Original cover illustration generated for this edition with OpenAI ImageGen.','Pretendard',readFileSync('assets/pretendard-license.txt','utf8')]
+const notices=['Human Touch for Developers — Web edition. Original course by interactor and contributors, adapted for the web. https://github.com/interactor/human-touch-for-developers · https://creativecommons.org/licenses/by/4.0/ · Third-party quotations excluded.','Pretendard',readFileSync('assets/pretendard-license.txt','utf8')]
 copyFileSync('node_modules/pretendard/dist/web/variable/woff2/PretendardVariable.woff2','docs/assets/body.woff2')
-for(const [font,style] of [['fraunces','latin-500'],['nanum-myeongjo','korean-700']]){
-  copyFileSync('node_modules/@fontsource/'+font+'/files/'+font+'-'+style+'-normal.woff2','docs/assets/'+font+'.woff2')
-  notices.push(font,license('@fontsource/'+font))
-}
+for(const script of ['korean','latin'])
+  copyFileSync('node_modules/@fontsource/gowun-dodum/files/gowun-dodum-'+script+'-400-normal.woff2','docs/assets/gowun-'+script+'.woff2')
+notices.push('Gowun Dodum',license('@fontsource/gowun-dodum'))
 for(const pkg of ['marked','github-slugger','dompurify']) notices.push(pkg,license(pkg))
 writeFileSync('docs/assets/notices.txt',notices.join('\n\n'))
 writeFileSync('docs/assets/index.json',JSON.stringify(index))

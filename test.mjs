@@ -4,6 +4,7 @@ import {parseHTML} from 'linkedom'
 import {marked} from 'marked'
 import {root,url,files,weeks} from './course.mjs'
 import {pages,sources} from './data.mjs'
+import {preface} from './home.mjs'
 const docs=new Map()
 const read=f=>readFileSync('docs/'+f,'utf8')
 const text=el=>el.textContent.replaceAll('**','').replace(/\s+/gu,'')
@@ -16,7 +17,16 @@ for(const key of ['','en/',...Object.keys(pages)]){
   assert.equal(d.querySelectorAll('.choices details[open]').length,0,key)
   const ids=[...d.querySelectorAll('[id]')].map(h=>h.id)
   assert.equal(new Set(ids).size,ids.length,key)
-  if(!pages[key]){assert.equal(d.querySelectorAll('.choices details').length,3);continue}
+  if(!pages[key]){
+    assert.equal(d.querySelectorAll('.choices details').length,3)
+    // The reply box must ask exactly what the first lesson asks, and the preface must still say what we quote.
+    const start=docs.get(url(key+'start'))||parseHTML(read(key+'start/index.html')).document
+    assert.equal(d.querySelector('.thread .said').textContent,start.querySelector('article .said').textContent.trim())
+    assert(d.querySelector('.reply').hasAttribute('hidden') && d.querySelector('.after').hasAttribute('hidden'))
+    const quote=preface[key?1:0]
+    assert(Object.values(sources).some(source=>source.includes(quote)),quote)
+    continue
+  }
   const article=d.querySelector('article')
   const toc=d.querySelector('.toc')
   assert.equal(toc.hasAttribute('hidden'),!toc.querySelector('a'),key)
@@ -44,6 +54,7 @@ function koreanStoryOrWeek(prefix,week){
 for(const prefix of ['','en/'])for(const week of weeks){
   const d=docs.get(url(prefix+week))
   assert(d.querySelector('.time'))
+  for(const a of d.querySelectorAll('.toc a')) assert(!d.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))).closest('details'),week)
   assert.equal(d.querySelector('.language').getAttribute('href'),url(koreanStoryOrWeek(prefix,week)))
   assert.equal(d.querySelector('[aria-current]').getAttribute('href'),url(prefix+week))
 }
@@ -77,6 +88,7 @@ for(const [path,d] of docs){
   }
 }
 for(const [,asset] of read('assets/site.css').matchAll(/url\(([^)]+)\)/g)) assert(statSync('docs/assets/'+asset).size>1000)
+for(const key of ['theatre','en/week-1']) assert(docs.get(url(key)).querySelector('.screens'),key)
 console.log({pages:docs.size,weeks:24,links,anchors,notes,folds,external:ext.size})
 for(const [key,{md}] of Object.entries(pages)){
   const d=docs.get(url(key))
