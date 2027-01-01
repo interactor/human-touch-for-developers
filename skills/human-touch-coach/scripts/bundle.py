@@ -18,7 +18,7 @@ index = index.replace("](../../", "](course/").replace("](../", "](course/skills
 
 lessons = [
     "README.md", "LICENSE.md", "CONTRIBUTING.md", "curriculum.md", "english.md",
-    "glossary.md", "modules.md", "reading-list.md", "templates.md",
+    "glossary.md", "modules.md", "reading-list.md", "templates.md", "week-1.md",
     "learner-state/README.md", "learner-state/progress-template.md", "skills/README.md",
 ]
 for name in (

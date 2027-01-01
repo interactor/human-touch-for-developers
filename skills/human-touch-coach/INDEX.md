@@ -6,7 +6,7 @@
 
 | 주 · 영어 | 독자의 질문 | 개념과 읽을 범위 | 주제 스킬 | 실습 |
 |---|---|---|---|---|
-| [1](../../curriculum.md#1주차--빠른-생각-느린-판단--ai-시대에-속지-않는-법) · [EN](../../english.md#week-1) | 어떤 말을 곧이곧대로 믿었나 | 빠른 판단 · 모듈 1과 Maccarone 글 | [fast-thinking-slow-judgment](../fast-thinking-slow-judgment/SKILL.md) | [메모 앱 첫 선택](../../templates.md#무엇을-남길-것인가) |
+| [1](../../curriculum.md#1주차--빠른-생각-느린-판단--ai-시대에-속지-않는-법) · [EN](../../english.md#week-1) | 어떤 말을 곧이곧대로 믿었나 | [끝나면 어디로 가요?](../../week-1.md)에서 각자 고른 뒤 펼치기 · 인지부하와 두 화면 · 모듈 1과 Maccarone 글 | [fast-thinking-slow-judgment](../fast-thinking-slow-judgment/SKILL.md) | [메모 앱 첫 선택](../../templates.md#무엇을-남길-것인가) |
 | [2](../../curriculum.md#2주차--오류는-사용자의-잘못이-아니다--없앨-불편과-남길-멈춤) · [EN](../../english.md#week-2) | 왜 다시 눌렀나 | 피드백 · 모듈 2, 노먼 지정 부분과 NN/g 열 가지 | [conceptual-models](../conceptual-models/SKILL.md) | [남길 멈춤](../../templates.md#템플릿-l-불편-나누기-표-마찰-감사-210주차) |
 | [3](../../curriculum.md#3주차--좋은-질문과-나쁜-질문--의견이-아닌-행동-묻기) · [EN](../../english.md#week-3) | 부탁한 기능을 왜 안 쓰나 | 최근 행동 · 면접 일화와 주문 자료, 엄마 테스트의 나쁜 데이터와 중요한 질문 | [user-interviews](../user-interviews/SKILL.md) | [문의에 답하기](../../curriculum.md#질문-뒤에-숨은-질문) |
 | [4](../../curriculum.md#4주차--패턴-찾기--한-사람의-말이-아닌-반복되는-문제) · [EN](../../english.md#week-4) | 한 사람의 말로 충분할까 | 반례 · 엄마 테스트의 약속과 진전, 대화 상대 찾기 | [user-interviews](../user-interviews/SKILL.md) | [두 날 비교](../../templates.md#가상-인터뷰) |

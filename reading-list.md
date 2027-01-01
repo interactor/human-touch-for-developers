@@ -10,11 +10,13 @@
 
 ### 1주차에 꼭 읽을 것
 
-1주차 필수는 세 가지입니다. [커리큘럼 1주차](curriculum.md#1주차--빠른-생각-느린-판단--ai-시대에-속지-않는-법), [모듈 1. 매끄러운 답을 바로 믿지 않기](modules.md#1-매끄러운-답을-바로-믿지-않기)와 Dan Maccarone의 [“Human-led is a losing brand”](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8)(저자 원문)입니다. 보통 수준으로, AI가 만든 평범한 결과 위에서 무엇을 더 잘 골라야 하는지 생각하게 합니다.
+1주차 필수는 세 가지입니다. [「끝나면 어디로 가요?」](week-1.md)와 [모임 안내](curriculum.md#1주차--빠른-생각-느린-판단--ai-시대에-속지-않는-법)를 묶은 1주차 본문, [모듈 1. 매끄러운 답을 바로 믿지 않기](modules.md#1-매끄러운-답을-바로-믿지-않기)와 Dan Maccarone의 [“Human-led is a losing brand”](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8)(저자 원문)입니다. 첫 글에서 각자 한 줄을 쓴 뒤 뒷이야기를 펼치세요. 마지막 글은 도입부의 고객이 어떤 이유로 비용을 지불하는지에 주목해 보세요.<sup>[1](week-1.md#주-1)</sup>
 
 필수 읽기를 마쳐야 1주차 연습을 시작합니다. Maccarone 글만 예외로, 원문이 열리지 않거나 영어가 부담될 때 [README의 ‘왜 지금 이런 스터디인가’](README.md#왜-지금-이런-스터디인가)와 모듈 1을 지정된 대체로 삼을 수 있습니다. 대체를 모두 마치고 못 읽은 원문과 이유를 기록해야 하며, 커리큘럼 1주차도 그대로 마쳐야 시작할 수 있습니다.
 
 ### 1주차에 더 읽고 싶을 때만
+
+[본문](week-1.md)의 ‘화면에서 지운 건 누가 기억할까’를 읽고 인지부하 이론이 궁금하면 Sweller 등의 ‘Categories of Cognitive Load’와 ‘Expertise Reversal Effect’를 보세요.<sup>[6](week-1.md#주-6)</sup> 농구 전술 사례는 Khacharem 등의 표 1에서 선수들의 움직임을 재구성한 점수를 비교하세요.<sup>[7](week-1.md#주-7)</sup> 두 논문은 영어로 된 선택 자료입니다.
 
 대니얼 카너먼의 『Thinking, Fast and Slow』(영어 원서)와 김창준의 『함께 자라기』는 1주차 필수가 아닙니다. 더 깊이 보고 싶을 때 골라 읽는 선택 자료입니다. 두 권을 읽지 않았다고 1주차 연습을 미루지 마세요.
 
@@ -36,7 +38,7 @@ NN/g의 “10 Usability Heuristics for User Interface Design”은 쉬움 수준
 
 ## 생각하는 방식 배우기
 
-대니얼 카너먼의 『Thinking, Fast and Slow』(영어 원서)는 어려움 수준의 선택 심화입니다. 두 시스템, 인지적 편안함, WYSIATI, 앵커링, 계획 오류를 다룬 부분만 읽으면 됩니다. System 1·2는 뇌 속 두 인격이 아니라 설명을 돕는 비유에 가까운 모형으로 보세요. 논란이 큰 priming 부분은 이 공부에서 다루지 않습니다.
+대니얼 카너먼의 『Thinking, Fast and Slow』(영어 원서)는 어려움 수준의 선택 심화입니다. 두 시스템, 인지적 편안함, WYSIATI, 앵커링, 계획 오류를 다룬 부분만 읽으면 됩니다. 두 사고 과정의 구분은 본문의 참고문헌에서 확인할 수 있습니다.<sup>[2](week-1.md#주-2)</sup> 점화는 이 수업에서 다루지 않습니다.
 
 Byron Reeves와 Clifford Nass의 『미디어 방정식』(The Media Equation)은 보통 수준의 선택 토론 재료입니다. 2주나 7주에 말투를 정할 때, 컴퓨터에 예의를 차리거나 성격을 부여하는 실험 사례 한두 개만 참고하세요. 필수가 아닙니다.
 
@@ -106,7 +108,7 @@ Gibson의 『The Ecological Approach to Visual Perception』은 어려움 수준
 
 영상은 모두 선택입니다. 주차마다 하나만 골라 필요한 부분 15분쯤 보면 됩니다. 5주는 Teresa Torres의 CG Talk, 8주는 Y Oslo 2024, 9주는 April Dunford 인터뷰, 10주는 현대카드 DIVE 강의를 봅니다. 나머지 영상은 관심 있을 때만 보세요.
 
-Dan Maccarone의 [“Human-led is a losing brand”](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8)(저자 원문, 영어 글)는 1주차 필수 읽을거리로, 보통 수준이며 약 30분 걸립니다. 필수는 마쳐야 1주차 연습을 시작합니다. 이 글만 원문이 열리지 않거나 영어가 부담될 때 [README의 ‘왜 지금 이런 스터디인가’](README.md#왜-지금-이런-스터디인가)와 [모듈 1](modules.md#1-매끄러운-답을-바로-믿지-않기)을 지정된 대체로 삼을 수 있습니다. 대체를 모두 마치고 못 읽은 원문과 이유를 기록하세요. 커리큘럼 1주차도 그대로 마쳐야 합니다.
+Dan Maccarone의 [“Human-led is a losing brand”](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8)(저자 원문, 영어 글)는 1주차 필수 읽을거리로, 준비 시간 중 20분을 배정합니다. 필수는 마쳐야 1주차 연습을 시작합니다. 이 글만 원문이 열리지 않거나 영어가 부담될 때 [README의 ‘왜 지금 이런 스터디인가’](README.md#왜-지금-이런-스터디인가)와 [모듈 1](modules.md#1-매끄러운-답을-바로-믿지-않기)을 지정된 대체로 삼을 수 있습니다. 대체를 모두 마치고 못 읽은 원문과 이유를 기록하세요. 커리큘럼 1주차도 그대로 마쳐야 합니다.
 
 NN/g의 “10 Usability Heuristics for User Interface Design”(영어 글, 2주)은 쉬움 수준이고 훑는 데 약 10분 걸립니다. 화면에서 빠진 안내와 반응을 빠르게 점검할 수 있습니다. https://www.nngroup.com/articles/ten-usability-heuristics/
 
