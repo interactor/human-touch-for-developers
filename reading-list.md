@@ -1,6 +1,6 @@
 # 읽을거리 — 처음엔 조금만 읽어도 됩니다
 
-책을 구하지 못했다면 [주차표의 대체 칸](curriculum.md#주차별-최소-완료)부터 보세요. 해당 주 본문과 저장소 안의 글만으로 12주를 마칠 수 있습니다. 대체한 원문은 읽은 목록에서 빼세요.
+책을 구하지 못했다면 [주차표의 대체 칸](curriculum.md#주차별-최소-완료)부터 보세요. 해당 주 본문과 저장소 안의 글만으로 12주를 마칠 수 있습니다. 대체한 원문과 이유를 적고 그 원문은 읽은 목록에서 빼세요.
 
 읽은 내용을 오늘 하는 일에 한 번 써 보세요. 책을 덮고 내 생각을 세 줄쯤 적어도 좋고(먼저 내 생각 적기, think first), 쓰던 초안에서 살릴 대목과 지울 대목을 표시해도 좋습니다(고쳐 쓰기, redline). 오늘 내릴 결정에 써 봤다면 무엇이 달라졌는지도 남겨 두세요.
 
@@ -12,7 +12,7 @@
 
 1주차 필수는 세 가지입니다. [커리큘럼 1주차](curriculum.md#1주차--빠른-생각-느린-판단--ai-시대에-속지-않는-법), [모듈 1. 매끄러운 답을 바로 믿지 않기](modules.md#1-매끄러운-답을-바로-믿지-않기)와 Dan Maccarone의 [“Human-led is a losing brand”](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8)(저자 원문)입니다. 보통 수준으로, AI가 만든 평범한 결과 위에서 무엇을 더 잘 골라야 하는지 생각하게 합니다.
 
-필수 읽기를 마쳐야 1주차 연습을 시작합니다. Maccarone 글만 예외로, 원문이 열리지 않거나 영어가 부담될 때 [README의 ‘왜 지금 이런 스터디인가’](README.md#왜-지금-이런-스터디인가)와 모듈 1을 지정된 대체로 삼을 수 있습니다. 대체를 모두 마치고 못 읽은 원문을 기록해야 하며, 커리큘럼 1주차도 그대로 마쳐야 시작할 수 있습니다.
+필수 읽기를 마쳐야 1주차 연습을 시작합니다. Maccarone 글만 예외로, 원문이 열리지 않거나 영어가 부담될 때 [README의 ‘왜 지금 이런 스터디인가’](README.md#왜-지금-이런-스터디인가)와 모듈 1을 지정된 대체로 삼을 수 있습니다. 대체를 모두 마치고 못 읽은 원문과 이유를 기록해야 하며, 커리큘럼 1주차도 그대로 마쳐야 시작할 수 있습니다.
 
 ### 1주차에 더 읽고 싶을 때만
 
@@ -32,7 +32,7 @@ NN/g의 “10 Usability Heuristics for User Interface Design”은 쉬움 수준
 
 ## 난이도 보는 법
 
-쉬움은 처음 읽어도 따라갈 수 있는 수준입니다. 보통은 천천히 읽으면 되고, 모르는 말은 [용어집](glossary.md)에서 찾으면 됩니다. 어려움으로 표시한 자료는 나중에 읽어도 됩니다. 지금 건너뛰어도 공부에 지장이 없습니다.
+쉬움은 처음 읽어도 따라갈 수 있는 수준입니다. 보통은 천천히 읽으면 되고, 모르는 말은 [용어집](glossary.md)에서 찾으면 됩니다. 난이도와 필독 여부는 별개입니다. 어려운 자료도 주차표에 지정된 부분이나 그 대체 자료는 읽으세요.
 
 ## 생각하는 방식 배우기
 
@@ -56,7 +56,7 @@ Richard E. Nisbett의 『생각의 지도』(The Geography of Thought)도 보통
 
 ## 말과 약속 배우기
 
-Winograd와 Flores의 『Understanding Computers and Cognition』(영어 원서)은 어려움 수준이라 언어와 행동, 대화와 약속을 다룬 부분의 핵심 예시만 읽습니다. 7주에 집중해서 보고, 2주에는 말이 상태를 만든다는 감각만 엽니다.
+Winograd와 Flores의 『Understanding Computers and Cognition』(영어 원서)은 어려움 수준이라 언어와 행동, 대화와 약속을 다룬 부분의 핵심 예시만 읽습니다. 7주차 필독입니다. 원서를 대체할 때는 용어집의 ‘말과 약속’과 약속 모듈의 커피 주문 장면을 읽으세요. 모듈의 이름 붙이기와 Suchman 비판 요약도 그대로 읽습니다.
 
 Lucy Suchman의 [“Do Categories Have Politics? The language/action perspective reconsidered”](https://doi.org/10.1007/BF00749015)(Computer Supported Cooperative Work, 1994, 영어 논문)는 어려움 수준의 선택 심화입니다. 7주에는 [modules.md의 Suchman 요약](modules.md#핵심-모듈-말은-약속을-만듭니다)만 읽어도 됩니다. 본문을 열 수 없으면 그 요약으로 진행하세요.
 
@@ -90,7 +90,7 @@ Gibson의 『The Ecological Approach to Visual Perception』은 어려움 수준
 
 ## 골라 읽는 책
 
-필수가 아닙니다. 지금 하는 연습과 맞을 때만 펼치세요.
+2주차 노먼의 지정 부분은 필독입니다. 대체할 때는 모듈 2와 용어집의 해당 항목을 읽으세요. 아래 나머지 책은 선택입니다.
 
 도널드 노먼의 『디자인 오브 에브리데이 씽즈』(The Design of Everyday Things)는 보통 수준으로 2주에 읽습니다. 일상 사물에서 헷갈리는 이유, 일상 행동의 심리, 무엇을 할지 알 수 있게 하는 제약·발견 가능성·피드백, 실수를 설계 문제로 보는 부분만 읽으세요. 개념 모델, 어포던스, 시그니파이어, 매핑, slip/mistake는 그 안에서 찾으면 됩니다. 감성 디자인의 세 층위는 모임 설명으로 충분하니 책에서 못 찾으면 건너뛰세요.
 
@@ -104,7 +104,7 @@ Gibson의 『The Ecological Approach to Visual Perception』은 어려움 수준
 
 영상은 모두 선택입니다. 주차마다 하나만 골라 필요한 부분 15분쯤 보면 됩니다. 5주는 Teresa Torres의 CG Talk, 8주는 Y Oslo 2024, 9주는 April Dunford 인터뷰, 10주는 현대카드 DIVE 강의를 봅니다. 나머지 영상은 관심 있을 때만 보세요.
 
-Dan Maccarone의 [“Human-led is a losing brand”](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8)(저자 원문, 영어 글)는 1주차 필수 읽을거리로, 보통 수준이며 약 30분 걸립니다. 필수는 마쳐야 1주차 연습을 시작합니다. 이 글만 원문이 열리지 않거나 영어가 부담될 때 [README의 ‘왜 지금 이런 스터디인가’](README.md#왜-지금-이런-스터디인가)와 [모듈 1](modules.md#1-매끄러운-답을-바로-믿지-않기)을 지정된 대체로 삼을 수 있습니다. 대체를 모두 마치고 못 읽은 원문을 기록하세요. 커리큘럼 1주차도 그대로 마쳐야 합니다.
+Dan Maccarone의 [“Human-led is a losing brand”](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8)(저자 원문, 영어 글)는 1주차 필수 읽을거리로, 보통 수준이며 약 30분 걸립니다. 필수는 마쳐야 1주차 연습을 시작합니다. 이 글만 원문이 열리지 않거나 영어가 부담될 때 [README의 ‘왜 지금 이런 스터디인가’](README.md#왜-지금-이런-스터디인가)와 [모듈 1](modules.md#1-매끄러운-답을-바로-믿지-않기)을 지정된 대체로 삼을 수 있습니다. 대체를 모두 마치고 못 읽은 원문과 이유를 기록하세요. 커리큘럼 1주차도 그대로 마쳐야 합니다.
 
 NN/g의 “10 Usability Heuristics for User Interface Design”(영어 글, 2주)은 쉬움 수준이고 훑는 데 약 10분 걸립니다. 화면에서 빠진 안내와 반응을 빠르게 점검할 수 있습니다. https://www.nngroup.com/articles/ten-usability-heuristics/
 
