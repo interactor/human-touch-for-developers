@@ -13,10 +13,15 @@ for(const key of ['','en/',...Object.keys(pages)]){
   const {document:d}=parseHTML(read(key+'/index.html'))
   docs.set(url(key),d)
   assert.equal(d.querySelectorAll('h1').length,1,key)
+  assert.equal(d.querySelectorAll('.choices details[open]').length,0,key)
   const ids=[...d.querySelectorAll('[id]')].map(h=>h.id)
   assert.equal(new Set(ids).size,ids.length,key)
   if(!pages[key]){assert.equal(d.querySelectorAll('.choices details').length,3);continue}
   const article=d.querySelector('article')
+  const toc=d.querySelector('.toc')
+  assert.equal(toc.hasAttribute('hidden'),!toc.querySelector('a'),key)
+  assert.equal(pages[key].md.split('<details>').length,pages[key].md.split('</details>').length,key)
+  if(key==='theatre'||key==='en/week-1') assert(!article.querySelector('details details'),key)
   assert(!article.textContent.includes('**'),key)
   assert.equal(text(article),text(book(marked.parse(pages[key].md))),key)
   for (const details of article.querySelectorAll('details')){
