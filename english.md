@@ -33,7 +33,7 @@ Continue to [week 1 and the reading rules](#weekly-route) or try the [45-minute 
 
 ## Weekly route
 
-Working alone? Keep a private [weekly sheet](#weekly-sheet). In a group, swap first drafts with a partner. Each week includes a short reading you can use if you don’t have the book. Write your own answer first. Before pasting anything into AI, remove personal information, credentials and unpublished figures. If anyone could still be identified, use a fictional example. Ask for one hint at a time.
+Keep a private [weekly sheet](#weekly-sheet). Write independently. In groups, swap only what you choose or use a shared fictional draft. Keep personal information, credentials and unpublished figures out of AI. Use fiction if someone could still be identified. You never need to paste your work.
 
 Before the first meeting, do the [ten-minute warm-up](#first-ten-minutes) and bring both API replies. Plan on 50–80 minutes of preparation, a 90-minute meeting and 10–30 minutes to apply and record a decision each week (typically 2 hours 30 minutes to 3 hours 20 minutes in total). Allow 60–90 minutes for preparation in week 11 and 30–60 in week 12.
 
@@ -293,13 +293,19 @@ Use one line in your existing weekly decision. No extra session or recruiting is
 
 ## Weekly sheet
 
-Keep one copy per week in a private folder. Remove identifying details before sharing a copy with a peer. If you’re working alone, cover your decision tomorrow and make the strongest case against it.
+Keep one private copy per week. To resume, you can copy one line for yourself — `Week __ / read __ / open question __ / next section __`. If you’re working alone, cover your decision tomorrow and make the strongest case against it.
 
 - Week, date, source sections, substitution and omission, one idea in my words
 - Prep draft, evidence or simulation, counterexample, revised answer and why I changed or kept it
 - Choice, prediction before use and review date. [One line](#what-would-you-keep) — What new option did I discover? What did I like but leave out? How did my criteria change or hold up?
 - Actual change, date used and trace, outcome or pending, next decision
 - Highest stage, missing work and return date
+
+**Optional practice with AI.** Use this week’s English lesson and sources above. Ask for one hint at a time after drafting. You can use this prompt.
+
+> Don’t assume memory or keep a separate log. Count only reading I confirm. If needed, ask what I want to figure out. Point to the next required section and say why. Keep optional reading separate. Wait for the required reading or its allowed substitute and my own attempt. Then ask for evidence, point back to the passage or give a fictional example. If I’m tired, let me stop at one line. Next week, compare my prediction with what a user actually did. Leave unobserved results pending. Let me decide what to keep or change.
+
+Only if you ask for it after reading and drafting, replace one difficult exercise with **five questions together**, without answers. For example, after [week 2](#week-2), imagine someone pressing Save twice. What appeared between presses? What belief did you infer from that? What other belief fits the same scene? If you change one piece of feedback, what action would each belief predict? If the first prediction fails, what would you revise or leave open? If both predictions match, name the missing evidence. Trace the first unsupported step and revise it yourself. Keep imagined actions separate from observations.
 
 ## Final review
 
