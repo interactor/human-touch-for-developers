@@ -1,6 +1,6 @@
 # 라이선스
 
-이 저장소의 문서와 스킬 설명서, 양식 파일(README.md, english.md, CONTRIBUTING.md, curriculum.md, modules.md, reading-list.md, glossary.md, templates.md, skills/와 learner-state/ 아래 문서)은 크리에이티브 커먼즈 저작자표시 4.0 국제 라이선스(CC BY 4.0)로 공개한다. 각자 만든 학습 기록과, 외부 자료를 인용한 부분은 이 범위에 들어가지 않는다.
+이 저장소의 문서와 스킬 설명서, 양식 파일(README.md, english.md, CONTRIBUTING.md, curriculum.md, week-1.md, week-8.md, acceptance.md, modules.md, reading-list.md, glossary.md, templates.md, skills/와 learner-state/ 아래 문서)은 크리에이티브 커먼즈 저작자표시 4.0 국제 라이선스(CC BY 4.0)로 공개한다. 각자 만든 학습 기록과, 외부 자료를 인용한 부분은 이 범위에 들어가지 않는다.
 
 출처와 라이선스 링크를 밝히고, 고친 부분이 있으면 그 사실을 표시하면 자유롭게 공유하고, 고치고, 상업적으로도 이용할 수 있다.
 
