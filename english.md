@@ -1,5 +1,11 @@
 # Human Touch for Developers
 
+We have spent years learning how computers work. How much time have we spent understanding the people using them?
+
+“Build an order button” becomes “Send the same order twice after the first reply goes missing. Expect one order and one receipt.” Learn to find the person and situation a coding agent missed and turn that observation into a test before accepting its work.
+
+More people may build with agents and delegate tasks to them. Whether an embedded assistant orders or an external one uses the UI or API of a shop with no AI, can the customer tell what happened? Our design returns a request ID, status and permitted actions. A missing reply means check the status. Cancellation requested and cancellation confirmed need different evidence.
+
 Start with the [ten-minute warm-up](#first-ten-minutes) and follow the [twelve-week course](#weekly-route), or try the [45-minute paper lesson](#paper-lesson) on its own. Bring paper and a pen. No AI, translation, login or live order is needed.
 
 ## First ten minutes
@@ -40,6 +46,10 @@ The reply field and notification sound are parts of the **interface**. A custome
 Continue to [week 1 and the reading rules](#weekly-route) or try the [45-minute paper lesson](#paper-lesson).
 
 ## Weekly route
+
+[Access and choice](#a-silent-remote) · [Review a coding agent](#i-asked-you-to-find-it) · [Closing chapter](#what-remains-when-the-computer-disappears)
+
+All agent drafts are fictional. Read and choose first. Replace one step in the existing exercise. In week 5 use the 20-minute paper test for an alternative route. In week 8 use the last ten minutes of revision to rewrite one instruction. In week 12 use the last 15 minutes for the closing chapter and your next decision. Alone, cover later steps. In a group, swap roles or respond in writing or with assistive technology. Returning readers can add just those missing steps to earlier work without migrating notes.
 
 **Start a group.** “Join us for twelve weeks on [day, time zone, place]. Bring two API replies and your first choice of screen. Recall one brand encounter each week. Paper is enough. Contact [host] about access or absences.” Work alone or in groups of up to three. Share only fictional or chosen excerpts. Ask for consent before observing, agree when to discard notes and stop on request. Keep private details out of AI. Use paper for payments and messages. Real changes affecting others need authorization, notice, a stop rule and a way back.
 
@@ -112,7 +122,11 @@ On the left, draw the microphone, spoken feedback, list and stop key. These are 
 
 Try immediate playback, a wrong opening tune, “Stop” and a return to the list without losing your place. Or offer titles first and let the viewer choose. What could a guest see? What does asking every time cost when only one video qualifies? Apply the same trace to tapping a note. These paths are fictional. [Choi et al. (2013), HCI Korea, pp. 47–50, abstract](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02100298) report task models tested with a Wizard of Oz prototype and identify when dialogue arises and three response approaches. We do not infer the specific approaches or outcomes.
 
+What if you have the remote but can only stop playback by speaking? In [week 5](#a-silent-remote) we take voice away.
+
 </details>
+
+A helper calls two notes duplicates. Which would you delete? Put their dates side by side so the reader need not hold one in mind while switching views. If they still pick the wrong note, what cue would let them reconsider that first impression?
 
 **Weekly** — Save your first choice and feature reasons. Who pays in effort when something falls out of view? Try finding a duplicate tomorrow. Which cost might you pay to avoid? **Brand 1 of 12.** When did you start liking this place? Catch the first scene that comes to mind.
 
@@ -130,6 +144,8 @@ Compare a single change. Show different readers the same facts with “Keep 23 e
 [Anchoring](https://doi.org/10.1126/science.185.4157.1124) concerns estimates shifting toward a starting point (p. 1128). [Framing](https://doi.org/10.1126/science.7455683) concerns descriptions of equivalent outcomes (p. 453, problems 1–2). [Loss aversion](https://doi.org/10.2307/2937956) gives losses more weight than equivalent gains relative to a reference point (1991 model, p. 1039). [Sources](reading-list.md#판단).
 
 </details>
+
+“Keep it or lose it.” May an assistant turn my choice under that framing into automatic renewal? Point to the actual expiry and charge on both cards. If changing the framing alone changes your decision, reconsider what you authorize by default.
 
 **Weekly** — Keep one pair of cards with a reason you might change your mind. Use fictional prices only. Who pays in time to export their notes? Keep refusal and cancellation accessible. Save the cards for week 9. **Brand 2 of 12.** With similar quality and features, what would make you choose this one?
 
@@ -152,6 +168,8 @@ Changing surrounding links alone could test one hypothesis. The study counted de
 
 </details>
 
+A search assistant leads with local news based on language alone. If two readers with the same setting start in different places, let them reorder the page and repeat the task. What did you attribute to culture?
+
 **Weekly** — Separate prediction, first action and later recollection for each home. Mark missing data. On a shared device, could clearing history mean something other than failing to find search? Ask how a session usually ends. **Brand 3 of 12.** Would you notice that detail elsewhere or with different company?
 
 ### Week 4
@@ -170,6 +188,8 @@ Keep supply, recipients’ eligibility, message and deadline fixed. Randomly spl
 </details>
 
 Would the same rating question get a different answer from the TV itself and from a separate survey? Count wrong starts independently.
+
+The helper wants to skip review based on ratings it collected itself. What if someone fixes a wrong date and still gives five stars? Look for a rating change with the speaker alone. Check corrections and ask about delegation separately.
 
 **Weekly** — Test a paper invitation, note harm and choose one first action to watch. Try the rating exercise below if useful. **Brand 4 of 12.** What did you see when you wanted to recommend it or keep it to yourself?
 
@@ -205,9 +225,38 @@ Choose a method. A tap log can count recorded presses, observation can reveal an
 
 </details>
 
-For the paper test you may substitute the TV scene. Disclose the simulation. With the same microphone and list, a partner plays the TV by handing over prewritten cards according to a rule. Trace the steps to stop a wrong video and extra replies to repeated prompts. Ask what the viewer expected at that point. Alone, alternate roles with the script and label the trace hypothetical. This cannot measure speech recognition accuracy or real latency.
+#### A silent remote
 
-**Weekly** — Keep a trace separate from interpretation. If you chose Save, ask a consenting reader to make a note available to a teammate or use the fictional trace. Bring the uncertain moment to week 6. **Brand 5 of 12.** What cue was there when your hand moved or hesitated?
+You have a guest. You would rather keep the title to yourself. You switch off the microphone. “Say Help for more options.” Where can you start? Consider losing sight of the screen or being unable to hear, separately. What must you know? What must you decide for yourself? Draw one route first.
+
+<details>
+<summary>Look for a dead end</summary>
+
+Try these applications of [Connell et al., Principles of Universal Design, version 2.0 (1997), principles 1–7](https://design.ncsu.edu/research/center-for-universal-design/).
+
+| Principle | A design to try |
+|---|---|
+| Equitable use | Keep the same choices and privacy with voice off. |
+| Flexibility in use | Switch from remote to keyboard at your own pace without losing your place. |
+| Simple and intuitive use | Offer Resume and Cancel without commands to remember. |
+| Perceptible information | Provide title, episode and playback state in text and speech. |
+| Tolerance for error | Stop a wrong episode and recover the original position. |
+| Low physical effort | Avoid requiring a sustained press to talk. |
+| Size and space for approach and use | Keep controls within seated reach with room for assistive devices. |
+
+Try a multimodal design that combines voice, text and buttons. Captions alone cannot select an episode. Reading titles aloud may disclose them. Offer private audio or silent text and let people revisit missed prompts.
+
+With the assistant off, Tab to Resume on a web remote and press Enter. Check visible focus and screen reader access to button names, episodes and selection. Cancel should return without playing. Start playback and check that “Playing episode 2” appears and is announced without moving focus. Stop, return to the list and choose episode 3. A chime alone or a voice-only stop fails this test. See [WCAG 2.2 (2024), 1.3.3, 2.1.1, 2.4.7, 4.1.2 and 4.1.3](https://www.w3.org/TR/2024/REC-WCAG22-20241212/).
+
+When should the agent pause? In [Peng et al., Morae, UIST 2025, §§6.1–6.2](https://www.cs.cmu.edu/~jbigham/pubs/pdfs/2025/morae-pausing-ui-agents.pdf#page=9), ten blind or low-vision participants experienced with screen readers did web tasks. With Morae, choices matched preferences more often on average and tasks took longer than with the two comparison agents. Would asking only when several episodes qualify miss a costly mistake on TV?
+
+</details>
+
+For Save, use the keyboard to check “Saved”, choose Share separately and remove a wrong recipient before sending. Paper can reveal a missing step. If available, try the implementation with keyboard and screen reader. Separately, with consent, observe people using their usual controls. Label untested steps. No single trial establishes accessibility.
+
+For the paper test you may substitute the TV scene. Disclose the simulation. With the same list and an option to mute the microphone, a partner plays the TV by handing over prewritten cards according to a rule. Trace the steps to stop a wrong video and extra replies to repeated prompts. Ask what the viewer expected at that point. Alone, alternate roles with the script and label the trace hypothetical. This cannot measure speech recognition accuracy or real latency.
+
+**Weekly** — Keep a trace separate from interpretation, including how to check and correct the result on an alternative route. If you chose Save, ask a consenting reader to make a note available to a teammate or use the fictional trace. Bring the uncertain moment to week 6. **Brand 5 of 12.** What cue was there when your hand moved or hesitated?
 
 **Try this screen in place of your own.** Two notes say “Where do we exit?” One is dated Wednesday, one Tuesday. A stage assistant needs the note about the left door. Sketch one change. In your decision, name the visible cue, a possible error and the first note you expect them to open. What would change your mind?
 
@@ -271,6 +320,8 @@ Fitzpatrick looks for a cost when assessing commitment.
 
 </details>
 
+A simulated customer wants cancellation alerts. Use that line to rehearse “What happened after the last order came in?” Leave the cause open until you hear or see real evidence. If the mix-up happened on a paper ticket, which change would you withdraw?
+
 **Weekly** — Separate what you heard from what you saw. Revise the question and one hypothesis. Check a second occasion and name a counterexample. One speaker cannot establish a pattern. What action would you interrupt next? **Brand 6 of 12.** What did you do last time? Which intention did you supply yourself?
 
 
@@ -290,6 +341,8 @@ Dix et al. distinguish the gulf of execution (turning an intention into action) 
 </details>
 
 If you tried week 4’s rating comparison, change only the real sender label on paper. Allow skipping. Would a high rating excuse an incorrect note date? Keep error correction separate from ratings.
+
+Replace the payment agent’s retry with a lookup by order ID. Overlay a late reply. Do the UI and API lead to the same receipt? While the result is unknown, who can check without charging again?
 
 **Weekly** — Draw a recovery path and assign the handoff. Whose work increases if the buyer sees less detail? Would a five-star rating excuse swapped dates in the note helper? Track corrected errors separately. **Brand 7 of 12.** When something went wrong, where did you find the next step? What remains unknown if it never happened?
 
@@ -318,7 +371,37 @@ Roles and recovery rules in this case are our design choices. Our extension lets
 
 Back at the TV, showing a list and starting playback are observable. If the wrong video starts, whose request was fulfilled? Give the viewer a way to stop and correct it. Applying a model of human commitments here is our design exercise.
 
-**Weekly** — Test both requests with an outdated reply or withdrawal. Keep actor, version, evidence, recovery and one risk under each. Try sending a note versus agreeing to review it. **Brand 8 of 12.** What did you take as a promise? What actually got done?
+#### I asked you to find it
+
+Your laptop is mirrored on the meeting room wall. The last question in your notes is “Should we replace the lead?”
+
+**First instruction.** “Find my last question when the meeting starts.”
+
+**Fictional coding agent draft.** “Display the latest question in the room. Send again if there is no response.”
+
+Would you accept this code? Rewrite one step on your promise map. Who asked for what, and what would make you send the implementation back?
+
+<details>
+<summary>Compare after writing the revised instruction</summary>
+
+Using [Winograd’s distinction between a request and its fulfillment](reading-list.md#주-8-요청과-약속), our first job ends when the requester can check the question privately. Showing it to the room takes a new request. Assuming that my screen is private overlooks the people next to me and [how I can check the result](reading-list.md#상호작용).
+
+**Revised instruction.** “Check read access and expiry. Open candidates on a private device only. If privacy is uncertain, hide the text. Require separate permission from the requester for this content, version and room after preview. Recheck permissions and expiry at execution. Apply the same rules to manual controls, an embedded agent and an external client.”
+
+| Test | Accept | Reject |
+|---|---|---|
+| Read only or cancel before sharing | Private view only, zero room displays | Text on a mirrored window |
+| Wrong room, edited note or expiry | Block the action. On expiry return a reason without content | Yesterday’s permission shows today’s edit |
+| Definite failure before dispatch | Show failure and allow a new choice | Mark complete |
+| Lost reply after dispatch | Look up by request ID. Two identical requests cause one display | Silently retry with a fresh ID |
+| Device confirms this version in this room | Report displayed. Readers unknown | Infer everyone read it from a send log |
+| Revoke after accidental display | Have the host verify removal, prevent reopening and report exposure | Claim to undo what people saw |
+
+Let people or external agents using an app with no AI look up current state and allowed actions by ID. If the result stays uncertain, the host checks the device and reports back. On paper, cover a reply and restore it. [Run a subset of the checks](acceptance.md) if you wish.
+
+</details>
+
+**Weekly** — Test both requests with an outdated reply or withdrawal. Keep actor, version, evidence, recovery and one risk under each. Rewrite one instruction and show a failing case. **Brand 8 of 12.** What did you take as a promise? What actually got done?
 
 ### Week 9
 
@@ -342,6 +425,8 @@ What would a timestamp tell you about Cagan’s usability question?
 Compare your week 2 headline with a neutral one. If you varied a number or the starting plan, try “Keep 23 extra days” as the headline. Keep facts constant and give each reader only one card. Stop on a false belief in permanent free storage even if more people choose paid. Offer free export and a clear cancellation path. Stop if either is blocked. These decisions cannot establish willingness to pay.
 
 </details>
+
+An assistant offers more storage. Put free export beside the week 2 offer. If someone extends without understanding the charge, stop the automatic renewal proposal. What other evidence would support willingness to pay?
 
 **Weekly** — Keep three options, a risk card, the cheapest check and a result or pending date. Carry only defensible promises into your introduction. **Brand 9 of 12.** What would surprise you here, even if it brought in revenue?
 
@@ -385,6 +470,8 @@ I want hosts to pick up where they stopped, confident they control disclosure. I
 My promise is “At the next meeting I can open the question privately first.” It fails if the text appears to others first or I cannot retrieve the question. Confidence is my hope. A screen trace cannot confirm it.
 
 </details>
+
+Can you see the promise in the assistant’s greeting? Replace “I’ll handle it” with where to look privately and who decides to share. If a neighbor can read the note first, what can a friendlier tone repair?
 
 **Weekly** — Keep the comparison with the current alternative, first screen, intended feeling, value and refusal. Check how the name, tone, features, pricing, support and outage message reflect the same choice. Copy one testable promise verbatim. Fix the person, task, return occasion, success and what would break the promise. Make a small change you can use now. Record the date, version and first attempt. Record observations separately from any imagined outcome. Take the same item into week 11. A solo reader can fold a working note around a real outstanding question, date the outside and plan to retrieve that question privately at the next work session.
 
@@ -436,6 +523,8 @@ Moving a paper clock tests a rule. Using your real folded note again counts as o
 
 **Brand 11 of 12.** What would you want to find unchanged on your next visit?
 
+After the verdict, let an external assistant try yesterday’s link on the same date. Compare the reported state with what the person could open. Which evidence changes the promise? Keep expired content out of the reply.
+
 **Weekly** — Retest the exact week 10 promise on the same task. Show both dated attempts, source and limits. Cover one piece of evidence. Does the strongest objection change your verdict? Keep, revise or drop the promise and apply the verdict to the actual screen or message. Save before and after, including a reason for any unchanged part. Test the revision separately. Bring your first choice to week 12.
 
 ### Week 12
@@ -483,7 +572,7 @@ I liked voice capture for speed on day one. I kept a folded, dated cover and dro
 
 </details>
 
-**Weekly** — Show three pairs of choices, the tested promise and the actual before and after. Present both decisions and your transfer test. Put your first assumption beside the words or scene that challenged it, the feature you changed or dropped and what remains unknown. Choose a check for 30 days from now. Use the [final review](#final-review).
+**Weekly** — Show three pairs of choices, the tested promise and the actual before and after. Present both decisions and your transfer test. Put your first assumption beside the words or scene that challenged it, the feature you changed or dropped and what remains unknown. Choose a check for 30 days from now. Use the [final review](#final-review). After presenting, [close the course](#what-remains-when-the-computer-disappears) by choosing when the assistant should step back in that same task. Include it in your next check.
 
 ## What would you keep?
 
@@ -532,6 +621,8 @@ Use one line in your existing weekly decision. No extra session or recruiting is
 Use one line on paper per week. To resume, you can keep just the place you stopped and the open question. Work privately. If alone, challenge your decision the next day.
 
 **One line per encounter** — Week and brand / what I saw and did / what I liked and what I merely guessed about intent / what I kept and cut in my notes app or project / prediction, observed result or unobserved / next check.
+
+Use the same line. In week 5 trace an alternative control and correction. In week 8 try “With permission for ___, doing ___ twice should ___. Stop if ___ and have ___ check.” In week 12 mark when alerts stop and where to inspect the outcome.
 
 Use the following prompts only where needed.
 
@@ -619,3 +710,35 @@ Mark each item separately. Check factual scope, premature completion, unnecessar
 [Return to week 8](#week-8) or [start week 1](#week-1).
 
 Adapted and abridged from [human-touch-for-developers](https://github.com/interactor/human-touch-for-developers) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## What remains when the computer disappears
+
+The meeting has just begun. The person across from you starts to speak and hesitates. Your assistant calls your name across the room. It found the question.
+
+“One moment,” you say. **Who did you just ask to wait?**
+
+Take the promise you tested in week 11. “At the next meeting I can open the question privately first.” If you revised or dropped it, start with what you can offer today. Mark where the assistant should work quietly and when it should call you back. When could silence do harm?
+
+<details>
+<summary>Challenge the boundary you drew</summary>
+
+> “The most profound technologies are those that disappear.” — [Mark Weiser (1991), The Computer for the 21st Century, Scientific American 265(3), p. 94, opening sentence](https://cseweb.ucsd.edu/classes/sp21/cse291-a/site-assets/papers/weiser1991Computer21stCentury.pdf#page=1)
+
+In ubiquitous computing, many computers become part of ordinary objects. Think of slipping into a story until you cease to notice the shapes of the letters. See Weiser’s discussion of disappearance on p. 94 and [Open House, ITP Review 2.0 (March 1996), PDF pp. 2–3](https://makingfurnitureinteractive.files.wordpress.com/2007/09/wholehouse.pdf#page=2).
+
+Imagine a networked room display with a light sensor, an example of an Internet of Things device under [Fagan et al., NIST IR 8425 (2022), p. 2, IoT Product Scope Statement](https://doi.org/10.6028/NIST.IR.8425). What if every device began talking to you? Weiser worried about the time and attention it could take to talk to and tend a relationship with an intelligent assistant. See [The World is Not a Desktop (November 7, 1993 draft), paragraph on intelligent agents](https://calmtech.com/papers/the-world-is-not-a-desktop) and [Open House, PDF p. 1](https://makingfurnitureinteractive.files.wordpress.com/2007/09/wholehouse.pdf).
+
+[Weiser and Brown, The Coming Age of Calm Technology (October 5, 1996), “The Periphery”](https://calmtech.com/papers/coming-age-calm-technology) describe movement between the edge and center of attention. Here is our hypothesis for AI today. Could a fluent assistant learn when to leave you in peace?
+
+1. **Stay nearby.** Within existing permission, put “Ready” on the private device only. Keep status and cancellation available by keyboard and screen reader.
+2. **Pause.** Offer two candidates privately. Wait for separate permission to display in the room. No response keeps the note private.
+3. **Call for help.** On expiry, hide the content and explain why. If delivery is uncertain, check the same ID. Warn promptly if exposure is imminent. Offer removal and a way to reach the host.
+4. **Step back.** When the host verifies removal, report the outcome once. Stop reminders. Keep a reachable history and a way to correct the status.
+
+Have a partner remove one card or cover “Ready” yourself. Can you still find the state and stop the action? If the error goes unnoticed until the meeting ends, the system was too quiet. If it interrupts three times to confirm the same thing, when should it step back? Include the change and the way back in your next decision.
+
+</details>
+
+We have spent years learning how computers work. Now we can build one that lets us look up and remember what the person across the table was about to say.
+
+Who would you like to give that time and attention to?

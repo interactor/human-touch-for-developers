@@ -1,6 +1,6 @@
 # 어디까지 읽고 어디서 대조할까
 
-[주차표](curriculum.md#주차별-최소-완료)의 각 주 글이 필수입니다. 1주에는 [극단 이야기](week-1.md), 8주에는 [일정 도우미](week-8.md), 12주에는 [반납함](templates.md#처음과-마지막)도 읽습니다. 첫 시도 전에는 그 주의 해설과 인용을 가립니다. 아래 원전은 모두 선택입니다. 외부 책을 읽지 않은 경우에도 동봉 본문으로 마칠 수 있습니다. 읽지 않은 책을 읽었다고 표시하지 마세요.
+[주차표](curriculum.md#주차별-최소-완료)의 각 주 글이 필수입니다. 1주에는 [극단 이야기](week-1.md), 8주에는 [일정 도우미](week-8.md), 12주에는 [반납함](templates.md#처음과-마지막)과 [마지막 장](curriculum.md#컴퓨터가-사라진-뒤에-남는-것)도 읽습니다. 첫 시도 전에는 그 주의 해설과 인용을 가립니다. 아래 원전은 모두 선택입니다. 외부 책을 읽지 않은 경우에도 동봉 본문으로 마칠 수 있습니다. 읽지 않은 책을 읽었다고 표시하지 마세요.
 
 | 주 | 두 번째로 읽을 때 찾아볼 곳 |
 |---|---|
@@ -8,13 +8,13 @@
 | 2 | [비교 숫자, 표현, 기준 상태](#판단) |
 | 3 | [첫 문서 관찰](#검색-비교)과 [회상 연구](#주-4-맥락과-회상) |
 | 4 | [순위와 초대](#검색-순위와-초대), [평가 응답](#주-2-평가를-묻는-컴퓨터) |
-| 5 | [표시와 알아보기](#주-1-사용성-점검), [관찰](#조사-방법)과 [모의 실험](#tv가-듣고-답할-때) |
+| 5 | [표시와 알아보기](#주-1-사용성-점검), [관찰](#조사-방법), [모의 실험](#tv가-듣고-답할-때), [접근성과 선택권](#접근성과-선택권) |
 | 6 | [과거 질문과 약속](#주-3-인터뷰), [모집과 면담](#조사-방법) |
 | 7 | [간극과 복구](#상호작용) |
-| 8 | [대화](#주-8-요청과-약속)와 [기술 문서](#일정-데이터) |
+| 8 | [대화](#주-8-요청과-약속)와 [기술 문서](#일정-데이터), [인수 시험](week-8.md#찾아-달라고-했는데) |
 | 9 | [성과와 가정](#주-5-가정-찾기), [위험](#주-6-제품-위험), [가격 판단](#판단) |
 | 10 | [대안과 가치](#주-7-대안과-가치), [취향과 방향](templates.md#취향-노트) |
-| 11·12 | [평가 기준](curriculum.md#평가-기준표와-발표-형식), [같은 약속의 재시험](curriculum.md#11주차), [세 곳의 선택](templates.md#세-곳에서-남긴-것) |
+| 11·12 | [평가 기준](curriculum.md#평가-기준표와-발표-형식), [같은 약속의 재시험](curriculum.md#11주차), [세 곳의 선택](templates.md#세-곳에서-남긴-것), [일상과 주의](#일상과-주의) |
 
 ## 판단
 
@@ -60,6 +60,20 @@ Alan Dix, Janet Finlay, Gregory D. Abowd & Russell Beale (2004). [Human–Comput
 
 - Google (2026-07-07 갱신), [Calendar API v3, Events](https://developers.google.com/workspace/calendar/api/v3/reference/events), Resource representations의 status와 attendees[].responseStatus. 일정의 상태와 참석자의 답은 별도 필드다.
 - C. Daboo 편 (2009-12), IETF [RFC 5546, iTIP](https://www.rfc-editor.org/rfc/rfc5546.html), VEVENT의 [3.2.2 REQUEST](https://www.rfc-editor.org/rfc/rfc5546.html#section-3.2.2), [3.2.3 REPLY](https://www.rfc-editor.org/rfc/rfc5546.html#section-3.2.3), [3.2.7 COUNTER](https://www.rfc-editor.org/rfc/rfc5546.html#section-3.2.7). 두 문서는 서로 다른 층위의 예시다. 특정 API가 모든 메시지를 지원한다고 가정하지 않는다.
+
+## 접근성과 선택권
+
+- Bettye Rose Connell, Mike Jones, Ron Mace, Jim Mueller, Abir Mullick, Elaine Ostroff, Jon Sanford, Ed Steinfeld, Molly Story, Gregg Vanderheiden 편 (1997년 4월 1일). [The Principles of Universal Design, 2.0판](https://design.ncsu.edu/research/center-for-universal-design/), The Center for Universal Design, NC State University. 정의와 원칙 1–7, 특히 1a·1c, 2a·2d, 3a·3d·3e, 4a·4e, 5b·5c, 6c·6d, 7a–7d. 5주 표는 이 원칙을 TV에 적용한 교안의 설계안이다.
+- W3C, Alastair Campbell 외 편 (2024년 12월 12일 권고판). [Web Content Accessibility Guidelines 2.2](https://www.w3.org/TR/2024/REC-WCAG22-20241212/). 웹 조작을 대조할 때 [1.3.3 감각에만 의존하는 지시](https://www.w3.org/TR/WCAG22/#sensory-characteristics), [2.1.1 키보드](https://www.w3.org/TR/WCAG22/#keyboard), [2.4.7 초점 표시](https://www.w3.org/TR/WCAG22/#focus-visible), [3.3.1 자동 감지한 입력 오류 설명](https://www.w3.org/TR/WCAG22/#error-identification), [4.1.2 이름·역할·값](https://www.w3.org/TR/WCAG22/#name-role-value), [4.1.3 초점을 옮기지 않고 알 수 있는 상태 메시지](https://www.w3.org/TR/WCAG22/#status-messages)를 참조한다. 일부 기준을 적용한 것으로 TV나 웹 전체의 적합성을 판정할 수 없다.
+- Yi-Hao Peng, Dingzeyu Li, Jeffrey P. Bigham, Amy Pavel (2025). [Morae: Proactively Pausing UI Agents for User Choices](https://doi.org/10.1145/3746059.3747797), ACM UIST ’25. [저자 공개본 arXiv:2508.21456v1, PDF 9면](https://www.cs.cmu.edu/~jbigham/pubs/pdfs/2025/morae-pausing-ui-agents.pdf#page=9), §6.1 Participants와 Procedure, §6.2 Results의 Active User Involvement in Decision-Making. 3개 웹 서비스의 9개 과업에서 3개 에이전트를 비교했다. 선호에 맞는 선택과 소요 시간의 차이를 보고했다. TV 실습의 효과를 조사한 연구는 아니다.
+
+## 일상과 주의
+
+- Mark Weiser (1991년 9월). [The Computer for the 21st Century](https://cseweb.ucsd.edu/classes/sp21/cse291-a/site-assets/papers/weiser1991Computer21stCentury.pdf#page=1), Scientific American 265권 3호, 인쇄 94쪽 첫 문단과 가운데 단의 심리적 사라짐에 관한 단락. 마지막 장의 짧은 인용과 교안 번역은 첫 문장이다.
+- Mark Weiser (1993년 11월 7일자 원고). [The World is Not a Desktop](https://calmtech.com/papers/the-world-is-not-a-desktop), 도구의 비가시성을 설명한 둘째 문단과 ‘Take intelligent agents’로 시작하는 문단. 웹에 실린 원고 날짜를 썼다.
+- Mark Weiser (1996년 3월). [Open House](https://makingfurnitureinteractive.files.wordpress.com/2007/09/wholehouse.pdf), ITP Review 2.0. PDF 1면 비서 비유에 관한 회고, 2면 여러 컴퓨터와 한 사람, 3면 일상 사물에 관한 전망. PDF 면수는 원 잡지의 쪽수가 아니다.
+- Michael Fagan, Katerina N. Megas, Paul Watrobski, Jeffrey Marron, Barbara B. Cuthill (2022년 9월). [Profile of the IoT Core Baseline for Consumer IoT Products](https://doi.org/10.6028/NIST.IR.8425), NIST IR 8425, 인쇄 2쪽 ‘IoT Product Scope Statement’의 기기 정의. 오늘날의 용어를 구분하는 데 썼다.
+- Mark Weiser, John Seely Brown (1996년 10월 5일). [The Coming Age of Calm Technology](https://calmtech.com/papers/coming-age-calm-technology), ‘The Periphery’ 첫 세 문단과 이어지는 두 가지 이유. 주의가 오가는 원리와 교안에서 만든 회의실 동작을 구분한다.
 
 ## 더 읽고 싶다면
 
