@@ -26,13 +26,13 @@ export const link = (key,title,hash='') => '<a href="'+url(key)+hash+'">'+plain(
 const breaks = {
   'README.md':{'첫 10분':'start','왜 지금 이런 스터디인가':'together'},
   'curriculum.md':{'평가 기준표와 발표 형식':'review','컴퓨터가 사라진 뒤에 남는 것':'closing'},
-  'english.md':{'First ten minutes':'en/start','Weekly route':'en/guide','What would you keep?':'en/picks',
-    'Weekly sheet':'en/worksheets','Final review':'en/review','Paper lesson':'en/paper',
+  'english.md':{'First ten minutes':'en/start','Reading guide':'en/guide','What would you keep?':'en/picks',
+    'Worksheet':'en/worksheets','Final review':'en/review','Paper lesson':'en/paper',
     'What remains when the computer disappears':'en/closing'}
 }
 weeks.forEach((key,i)=>{
-  breaks['curriculum.md'][(i+1)+'주차']=key
-  breaks['english.md']['Week '+(i+1)]='en/'+key
+  breaks['curriculum.md'][(i+1)+'장']=key
+  breaks['english.md']['Chapter '+(i+1)]='en/'+key
 })
 
 // Preserve the source order and GitHub's per-file heading IDs across page boundaries.
@@ -55,8 +55,9 @@ export function chapters(doc,file,source,index,clean) {
     const box=doc.createElement('div')
     // Retain legacy GitHub bookmarks in static and live pages without allowing arbitrary attributes.
     const aliases=[]
-    const body=md.replace(/<a name="([가-힣0-9-]+)"><\/a>/g,(_,id)=>{
-      aliases.push(id)
+    const body=md.replace(/<a name="([a-z가-힣0-9-]+)"><\/a>/g,(_,id,offset)=>{
+      const count=marked.lexer(md.slice(0,offset)).filter(token=>token.type==='heading').length
+      aliases.push([id, count-1])
       return ''
     })
     // Korean particles after a closing parenthesis defeat CommonMark's delimiter rule.
@@ -87,10 +88,10 @@ export function chapters(doc,file,source,index,clean) {
     }else{
       top.outerHTML='<h1 id="'+top.id+'">'+top.innerHTML+'</h1>'
     }
-    for(const id of aliases){
+    for(const [id,position] of aliases){
       const anchor=doc.createElement('span')
       anchor.id=id
-      box.querySelector('h1').prepend(anchor)
+      box.querySelector('[id="'+heads[position].id+'"]').prepend(anchor)
       index[file][id]=key
     }
     return {key,file,week,title,box,md}

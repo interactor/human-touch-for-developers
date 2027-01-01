@@ -26,8 +26,8 @@ export function home(e,pages){
    <div class="intro">
    <h1 lang="en">Human Touch <span>for Developers</span></h1>
    <p>${t('우리는 오랫동안 컴퓨터를 이해하는 법을 배웠습니다. 그 컴퓨터를 쓰는 사람은 얼마나 이해하고 있을까요?','We have spent years learning how computers work. How well do we know the people using them?')}</p>
-   <p>${t('12주 동안 일상의 선택을 따라가며 제품에 무엇을 남길지 정합니다.','Spend twelve weeks tracing everyday choices into decisions about what to build.')}</p>
-   <div class="actions"><a class="primary" href="${url(prefix+'start')}">${t('첫 수업 시작하기','Start the first lesson')}</a><a href="#course">${t('12주 질문 보기','See all 12 weeks')}</a></div>
+   <p>${t('일상의 선택을 따라가며 제품에 무엇을 남길지 정합니다.','Follow everyday decisions from a shopping list to the products you build.')}</p>
+   <div class="actions"><a class="primary" href="${url(prefix+'start')}">${t('첫 수업 시작하기','Start the first lesson')}</a><a href="#course">${t('목차 보기','Browse chapters')}</a></div>
    </div>
    <div class="thread">
     <p>${plain(lesson[at-1])}</p>
@@ -38,7 +38,7 @@ export function home(e,pages){
   </section>
   <section class="scene" id="try">
     <h2 class="said">${t('“지난번 것으로 드릴까요?”','“The usual?”')}</h2>
-    <p class="folio">${t('10주차에서 가져온 장면','A scene from week 10')}</p>
+    <p class="folio">${t('10장','Chapter 10')}</p>
     <div class="moments">
      <p>${t('점심시간, 단골 식당에 줄이 길어요. 주인이 내게만 들리게 묻습니다. 메뉴판을 다시 볼 필요도 없고, 나를 기억해 줘서 기분이 좋습니다.','There’s a line at your favorite lunch counter. The cook leans in so only you can hear. You don’t have to scan the menu. It feels good to be remembered.')}</p>
      <p>${t('오후 회의에서 노트북을 프로젝터에 연결합니다. AI 비서도 지난번 일을 기억해요. 미뤄 둔 질문이 하나 있습니다. 오늘은 외부 손님도 와 있어요.','That afternoon you connect your laptop to a projector. Your AI assistant remembers, too. There’s a question left over from the last meeting. Today you have guests.')}</p>
@@ -46,29 +46,29 @@ export function home(e,pages){
     <div>
      <h3>${t('비서가 어떻게 하면 좋을까요?','What should the assistant do?')}</h3>
      <div class="choices">${questions.map(([a,b,c],i)=>`<details name="scene"><summary>${a}</summary><div><h3>${b}</h3><p>${c}</p>
-       ${go('week-10',t('10주차에서 내 화면 그려 보기 →','Sketch your screen in week 10 →'),t('#지난번-것으로-드릴까요','#the-usual'))}
+       ${go('week-10',t('10장에서 내 화면 그려 보기 →','Sketch your screen in Chapter 10 →'),t('#지난번-것으로-드릴까요','#the-usual'))}
        <button type="button" hidden>${t('다시 고르기','Choose again')}</button></div></details>`).join('')}</div>
     </div>
   </section>
   <section class="spread" id="course">
     <div><h2>${t('어떤 판단이 달라질까요?','What might you reconsider?')}</h2>
-    <p>${t('매주 한 장면을 읽고, 사람이 한 일을 관찰합니다. 먼저 내 판단을 적고 작은 실험을 해 보세요. 동료와 서로의 근거를 비평하거나 다음 날 내 답을 반박합니다.','Read a scene. Observe what someone did. Write down your judgment and run a small experiment. Critique each other’s evidence or challenge your own answer the next day.')}</p>
-    <p>${t('모임은 90분입니다. 준비와 적용까지 보통 한 주에 150–200분을 씁니다.','Meet for 90 minutes. Most weeks take 150–200 minutes including preparation and practice.')}</p>
+    <p>${t('한 장면을 읽고, 사람이 한 일을 관찰합니다. 먼저 내 판단을 적고 작은 실험을 해 보세요. 동료와 서로의 근거를 비평하거나 내 답을 직접 반박합니다.','Read a scene. Observe what someone did. Write down your judgment and run a small experiment. Critique each other’s evidence or challenge your own answer.')}</p>
+    <p>${t('어디서 멈췄는지 기억나지 않으면 마지막으로 고른 답부터 찾아보세요.','Lost your place? Find the last choice you made and pick up there.')}</p>
     ${go('guide',t('준비물과 모임 진행안','Preparation and facilitation'),t('#진행자-시간표',''))}</div>
     <div class="list">${weeks.map((k,i)=>`<a href="${url(prefix+k)}"><span>${i+1}</span><strong data-week="${prefix+k}">${plain(pages[prefix+k].title)}</strong></a>`).join('')}</div>
   </section>
   <section id="study">
    <div class="lead"><h2>${t('종이와 펜이면 됩니다.','Bring paper and a pen.')}</h2>
-   <p>${t('설치도 계정도 필요 없습니다. 혼자라면 내일의 나에게, 함께라면 옆 사람에게 첫 답을 건네 보세요.','No installation or account needed. Give your first answer to a partner, or come back to it tomorrow on your own.')}</p></div>
+   <p>${t('설치도 계정도 필요 없습니다. 혼자라면 잠시 뒤의 나에게, 함께라면 옆 사람에게 첫 답을 건네 보세요.','No installation or account needed. Give your first answer to a partner, or come back to it on your own.')}</p></div>
    <div class="ways">
    ${study(t('혼자 쓰는 취향 노트','Your taste notebook'),
      t('“B가 친절하다.” 결제가 거절된 화면을 보고 이렇게 썼습니다. 어느 대목이 그랬나요? 첫 줄에 할 일이 나와서라면, 급한 사람은 카드 정보를 볼까요, 곧장 다시 시도할까요?','“B feels clearer.” You’re comparing two payment errors. If the first line suggests a next step, will a hurried reader check their card or tap Retry?'),
-     [go('worksheets',t('취향 노트 양식','Weekly sheet'),t('#취향-노트','')),go(t('worksheets','week-10'),t('비교할 장면','Compare the screens'),t('#첫-행동-실습','#keep-a-taste-note'))])}
+     [go('worksheets',t('취향 노트 양식','Worksheet'),t('#취향-노트','')),go(t('worksheets','week-10'),t('비교할 장면','Compare the screens'),t('#첫-행동-실습','#keep-a-taste-note'))])}
    ${study(t('동료와 읽기','With a group'),
-     t('2–3명이 먼저 각자 답합니다. 진행자는 마지막에 말합니다. 내 답을 공개하기 어렵다면 가상의 답 한 줄을 함께 고쳐도 좋습니다.','Work in twos or threes. Write independently and let the host speak last. Edit a fictional reply together if you’d rather keep your own private.'),
+     t('2–3명이 먼저 각자 답합니다. 진행자는 마지막에 말합니다. 내 답을 공개하기 어렵다면 교안 속 답장을 함께 고쳐도 좋습니다.','Work in twos or threes. Write independently and let the host speak last. Edit a reply from the book together if you’d rather keep your own private.'),
      [go(t('together','guide'),t('모임 열기','Start a group'),t('#모임-열기','#start-a-group')),go('guide',t('진행자 시간표','Session plan'),t('#진행자-시간표','#session-plan'))])}
    ${study(t('답을 쓴 뒤에만, 선택형 AI 코치','Optional AI coach, after you write'),
-     t('모의 회고에서 한 사람은 빠르게 남기려고 녹음을 골랐다가 계산대 앞에서 말하기가 꺼려져 질문 고정으로 바꿉니다. 코치는 묻습니다. “다음 회의 직전에 무엇부터 보게 될까요?”','In a practice conversation, a shopper picks voice notes for speed, then switches to pinning a question when speaking in line feels awkward. The coach asks, “What will you look at first just before your next meeting?”'),
+     t('한 사람은 빠르게 남기려고 녹음을 골랐다가 계산대 앞에서 말하기가 꺼려져 질문 고정으로 바꿉니다. 코치는 묻습니다. “다음 회의 직전에 무엇부터 보게 될까요?”','A shopper picks voice notes for speed, then switches to pinning a question when speaking in line feels awkward. The coach asks, “What will you look at first just before your next meeting?”'),
      [go(t('coach','worksheets'),t('기록 없이 코치 써 보기','Try the no-notes prompt'),t('','#coach'))])}
    </div>
   </section>

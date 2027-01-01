@@ -6,7 +6,7 @@ import {pages,sources,index} from './data.mjs'
 import {home} from './home.mjs'
 
 const hash=file=>createHash('sha256').update(sources[file]).digest('hex')
-const names={start:'첫 10분',theatre:'1주차 장보기 이야기',meeting:'8주차 회의 초대',review:'발표와 평가',closing:'마지막 장',guide:'진행자 시간표',preface:'서문'}
+const names={start:'첫 10분',theatre:'1장 장보기 이야기',meeting:'8장 회의 초대',review:'발표와 평가',closing:'마지막 장',guide:'진행자 시간표',preface:'서문'}
 const pathKo=['preface','start','theatre',...weeks,'review','closing']
 const pathEn=['preface','start',...weeks,'review','closing'].map(k=>'en/'+k)
 const pairs={
@@ -25,7 +25,7 @@ function make(key,page){
   const go=(k,label,hash)=>link(prefix+k,label,hash)
   const lang=t('ko','en')
   const file=page?.file||t('curriculum.md','english.md')
-  const book=t('12주 교안','Course'),toc=t('이 글의 목차','On this page')
+  const book=t('목차','Course'),toc=t('이 글의 목차','On this page')
   const brand='Human Touch for Developers'
   const title=page?plain(key==='preface'?names.preface:page.title)+' · '+brand:brand
   const n=page?.week || ({theatre:1,meeting:8}[key])
@@ -35,26 +35,26 @@ function make(key,page){
   const prev=key==='meeting'?'week-7':path[pos-1]
   const next=key==='meeting'?'week-8':local(key)==='guide'?prefix+'start':
     key.startsWith('coach/')?'coach':pos<0?prefix+'guide':path[pos+1]
-  const label=k=>key==='meeting' && k==='week-8'?'8주차 실습 마무리':weeks.includes(local(k))?t(local(k).slice(5)+'주차','Week '+local(k).slice(5)):names[k]||pages[k]?.title
-  const time=n?`<div class="time">${t('준비','Prepare')} ${n===11?'60–90':n===12?'30–60':'50–80'}${t('분',' min')} · ${t('모임 90분','Meet 90 min')} · ${t('적용 10–30분','Apply 10–30 min')}</div>`:''
-  const tools=[go('guide',t('주차별 안내','Study guide')),go('worksheets',t('워크시트','Weekly sheet')),
+  const label=k=>key==='meeting' && k==='week-8'?'8장 실습 마무리':weeks.includes(local(k))?t(local(k).slice(5)+'장','Chapter '+local(k).slice(5)):names[k]||pages[k]?.title
+  const time=n?'<div class="time">'+go('guide',t('모임 진행 예시','Sample session'),t('#진행자-시간표','#session-plan'))+'</div>':''
+  const tools=[go('guide',t('장별 안내','Study guide')),go('worksheets',t('워크시트','Worksheet')),
     e?go('picks','Feature choices'):link('worksheets','취향 노트','#취향-노트'),
     link('sources',t('참고 문헌','Sources (한국어)')),link('glossary',t('용어집','Glossary (한국어)')),
     e?go('paper','Paper lesson'):link('modules','모듈'),e?go('worksheets','AI coach','#coach'):link('coach','AI 코치')]
   const step=(k,cls)=>`<a class="${cls}" href="${url(k)}"><span>${cls==='prev'?'← ':''}${plain(label(k))}${cls==='next'?' →':''}</span>${(weeks.includes(local(k)) || k==='theatre') && key!=='meeting'?`<strong data-week="${k}">${plain(pages[k].title)}</strong>`:''}</a>`
   const reader=page && `<main class="reader" id="main">
     <aside>
-      <details class="book"><summary>${t("주차와 학습 자료","Weeks and resources")}</summary>
+      <details class="book"><summary>${t("목차와 학습 자료","Chapters and resources")}</summary>
       <nav aria-label="${book}">${go('start',t('첫 10분','First ten minutes'))}${menu}${go('review',t('발표와 평가','Final review'))}${go('closing',t('마지막 장','Closing chapter'))}</nav>
       <nav class="tools" aria-label="${t('공부 자료','Resources')}">${tools.join('')}</nav></details>
       <details class="toc" ${page.toc?'':'hidden'}><summary>${toc}</summary><nav aria-label="${toc}">${page.toc}</nav></details>
     </aside>
     <div class="paper">
-      ${n?'<div class="reading-head"><b>'+t(n+'주차','Week '+n)+'</b>'+time+'</div>':''}
+      ${n?'<div class="reading-head"><b>'+t(n+'장','Chapter '+n)+'</b>'+time+'</div>':''}
       <article>${page.html}</article>
       <nav class="pager" aria-label="${t('이전과 다음','Previous and next')}">
         ${prev?step(prev,'prev'):`<a class="prev" href="${url(prefix)}"><span>← ${t('첫 화면','Home')}</span></a>`}
-        ${next?step(next,'next'):`<a class="next" href="${url(prefix)}#course"><span>${t('전체 커리큘럼','All weeks')} →</span></a>`}
+        ${next?step(next,'next'):`<a class="next" href="${url(prefix)}#course"><span>${t('전체 커리큘럼','All chapters')} →</span></a>`}
       </nav>
     </div>
   </main>`
@@ -62,7 +62,7 @@ function make(key,page){
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://raw.githubusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <title>${title}</title><meta name="description" content="${t('AI와 제품을 만드는 개발자를 위한 12주 오픈소스 스터디. 사용자 관찰부터 제품 설계, 브랜딩까지 직접 해 보며 판단력과 취향을 기릅니다.','An open 12-week course in judgment and taste for developers building products with AI.')}">
+  <title>${title}</title><meta name="description" content="${t('AI와 제품을 만드는 개발자를 위한 오픈소스 스터디. 사용자 관찰부터 제품 설계, 브랜딩까지 직접 해 보며 판단력과 취향을 기릅니다.','An open course in judgment and taste for developers building products with AI.')}">
   <link rel="alternate" hreflang="${t('en','ko')}" href="${other(key)}">
   <link rel="icon" href="${root}assets/mark.svg"><link rel="stylesheet" href="${root}assets/site.css?v=${revision}">
   <script type="module" src="${root}assets/site.js?v=${revision}"></script></head>

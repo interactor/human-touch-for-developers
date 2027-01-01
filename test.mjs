@@ -13,6 +13,10 @@ let links=0,anchors=0,notes=0,folds=0,ext=new Set()
 for(const key of ['','en/',...Object.keys(pages)]){
   const {document:d}=parseHTML(read(key+'/index.html'))
   docs.set(url(key),d)
+  // Route names and old bookmarks can contain "week". Check only reader-facing copy.
+  const copy=[d.title,d.body.textContent,d.querySelector('meta[name="description"]').getAttribute('content'),
+    ...[...d.querySelectorAll('[aria-label]')].map(el=>el.getAttribute('aria-label'))].join(' ')
+  assert.doesNotMatch(copy,/첫 장문|각장 번호|장의의|주차|12주|이번 주|수업을 위해 지|교안에서 만든 장면|가상 예시|창작 예시|\b(?:12|twelve)[ -]weeks?\b|\bweeks? \d+|each week|weekly (?:sheet|route)|fictional (?:day|example)|are fictional/i,key)
   assert.equal(d.querySelectorAll('h1').length,1,key)
   assert.equal(d.querySelectorAll('.choices details[open]').length,0,key)
   const ids=[...d.querySelectorAll('[id]')].map(h=>h.id)
@@ -53,7 +57,12 @@ function koreanStoryOrWeek(prefix,week){
 }
 for(const prefix of ['','en/'])for(const week of weeks){
   const d=docs.get(url(prefix+week))
-  assert(d.querySelector('.time'))
+  const n=week.slice(5)
+  const chapter=prefix?'chapter-'+n:n+'장'
+  const old=prefix?week:n+'주차'
+  assert.equal(d.getElementById(old).parentElement.id,chapter)
+  assert.equal(d.querySelector('.reading-head b').textContent,prefix?'Chapter '+n:chapter)
+  assert(d.querySelector('.time a'))
   for(const a of d.querySelectorAll('.toc a')) assert(!d.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))).closest('details'),week)
   assert.equal(d.querySelector('.language').getAttribute('href'),url(koreanStoryOrWeek(prefix,week)))
   assert.equal(d.querySelector('[aria-current]').getAttribute('href'),url(prefix+week))
@@ -89,7 +98,7 @@ for(const [path,d] of docs){
 }
 for(const [,asset] of read('assets/site.css').matchAll(/url\(([^)]+)\)/g)) assert(statSync('docs/assets/'+asset).size>1000)
 for(const key of ['theatre','en/week-1']) assert(docs.get(url(key)).querySelector('.screens'),key)
-console.log({pages:docs.size,weeks:24,links,anchors,notes,folds,external:ext.size})
+console.log({pages:docs.size,chapters:24,links,anchors,notes,folds,external:ext.size})
 for(const [key,{md}] of Object.entries(pages)){
   const d=docs.get(url(key))
   for(const [,id] of md.matchAll(/<a name="([^"]+)"><\/a>/g)){
