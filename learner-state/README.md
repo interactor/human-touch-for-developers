@@ -78,7 +78,7 @@
 ## 관련 문서
 
 - 읽을 본문: [../curriculum.md](../curriculum.md), [../modules.md](../modules.md), [../reading-list.md](../reading-list.md)
-- 읽은 뒤 연습 도우미: [../skills/README.md](../skills/README.md) — 스킬 아홉 개의 순서와 링크가 있습니다.
+- 읽은 뒤 연습 도우미: [../skills/README.md](../skills/README.md) — 통합 코치와 기존 연습 스킬의 순서와 링크가 있습니다.
 - 주차 계획: [../curriculum.md](../curriculum.md)
 - 어려운 말 풀이: [../glossary.md](../glossary.md)
 - 기록 양식: [../templates.md](../templates.md)

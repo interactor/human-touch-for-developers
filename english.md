@@ -346,6 +346,8 @@ Keep one private copy per week. To resume, you can copy one line for yourself �
 - Actual change, date used and trace, outcome or pending, next decision
 - Highest stage, missing work and return date
 
+**Optional coach.** Open the whole repository and ask your assistant to follow [human-touch-coach](skills/human-touch-coach/SKILL.md) in English. Try “Start Human Touch with me”, “Resume Human Touch” or “How has my judgment changed?” Keep the course files together or use the [portable bundle](skills/README.md#통합-학습-코치). Local notes require consent on your own device. Say “No notes today” to skip file access. The paper route needs no coach.
+
 **Optional practice with AI.** Use this week’s English lesson and sources above. Ask for one hint at a time after drafting. You can use this prompt.
 
 > Don’t assume memory or keep a separate log. Count only reading I confirm. If needed, ask what I want to figure out. Point to the next required section and say why. Keep optional reading separate. Wait for the required reading or its allowed substitute and my own attempt. Then ask for evidence, point back to the passage or give a fictional example. If I’m tired, let me stop at one line. Next week, compare my prediction with what a user actually did. Leave unobserved results pending. Let me decide what to keep or change.
