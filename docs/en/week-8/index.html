@@ -1,0 +1,97 @@
+<!doctype html><html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://raw.githubusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Done. But are we finished? · Human Touch for Developers</title><meta name="description" content="An open 12-week course in judgment and taste for developers building products with AI.">
+  <link rel="alternate" hreflang="ko" href="/human-touch-for-developers/week-8/">
+  <link rel="icon" href="/human-touch-for-developers/assets/mark.svg"><link rel="stylesheet" href="/human-touch-for-developers/assets/site.css">
+  <script type="module" src="/human-touch-for-developers/assets/site.js"></script></head>
+  <body data-key="en/week-8" data-file="english.md" data-digest="673ed57a789bbfac8b6bc51c9063bcdaebf2eaf65c0ae2c4fd3aadceff40a9c5">
+  <a class="skip" href="#main">Skip to content</a>
+  <header><a class="brand" href="/human-touch-for-developers/en/"><img width="26" height="26" alt="" src="/human-touch-for-developers/assets/mark.svg">Human Touch<span> for Developers</span></a>
+  <nav><a href="/human-touch-for-developers/en/#course">Course</a><a href="/human-touch-for-developers/en/#study">How to study</a><a class="language" href="/human-touch-for-developers/week-8/" lang="ko">한국어</a></nav></header>
+  <main class="reader" id="main">
+    <aside>
+      <details class="book" open><summary>Course</summary>
+      <nav aria-label="Course"><a href="/human-touch-for-developers/en/start/">First ten minutes</a><a href="/human-touch-for-developers/en/week-1/" ><span>01</span> <span data-week="en/week-1">Which line would you give up?</span></a><a href="/human-touch-for-developers/en/week-2/" ><span>02</span> <span data-week="en/week-2">How much would you pay for the same 23 days?</span></a><a href="/human-touch-for-developers/en/week-3/" ><span>03</span> <span data-week="en/week-3">What else was beside the box?</span></a><a href="/human-touch-for-developers/en/week-4/" ><span>04</span> <span data-week="en/week-4">Would you open the same invitation from a friend?</span></a><a href="/human-touch-for-developers/en/week-5/" ><span>05</span> <span data-week="en/week-5">Did a second tap mean the first one failed?</span></a><a href="/human-touch-for-developers/en/week-6/" ><span>06</span> <span data-week="en/week-6">What did “yes” leave out?</span></a><a href="/human-touch-for-developers/en/week-7/" ><span>07</span> <span data-week="en/week-7">Did payment fail, or only the reply?</span></a><a href="/human-touch-for-developers/en/week-8/" aria-current="page"><span>08</span> <span data-week="en/week-8">Done. But are we finished?</span></a><a href="/human-touch-for-developers/en/week-9/" ><span>09</span> <span data-week="en/week-9">Which assumption could sink the plan?</span></a><a href="/human-touch-for-developers/en/week-10/" ><span>10</span> <span data-week="en/week-10">What would you give up to keep your promise?</span></a><a href="/human-touch-for-developers/en/week-11/" ><span>11</span> <span data-week="en/week-11">Will it still work at the next meeting?</span></a><a href="/human-touch-for-developers/en/week-12/" ><span>12</span> <span data-week="en/week-12">If you choose the same thing, what changed?</span></a><a href="/human-touch-for-developers/en/closing/">Closing chapter</a></nav>
+      <nav class="tools" aria-label="Resources"><a href="/human-touch-for-developers/en/guide/">Study guide</a><a href="/human-touch-for-developers/en/worksheets/">Weekly sheet</a><a href="/human-touch-for-developers/en/picks/">Feature choices</a><a href="/human-touch-for-developers/sources/">Sources (한국어)</a><a href="/human-touch-for-developers/glossary/">Glossary (한국어)</a><a href="/human-touch-for-developers/en/paper/">Paper lesson</a><a href="/human-touch-for-developers/en/worksheets/">AI coach</a></nav></details>
+    </aside>
+    <div class="paper">
+      <div class="reading-head"><b>Week 8 / 12</b><div class="time">Prepare 50–80 min · Meet 90 min · Apply 10–30 min</div></div>
+      <details class="toc" ><summary>On this page</summary><nav><a href="#i-asked-you-to-find-it">I asked you to find it</a></nav></details>
+      <article><div class="folio" id="week-8">Week 8</div>
+<h1 id="question">Done. But are we finished?</h1>
+<p>A says “Send Minsu an invitation for 3 pm.” B says “Agree on a time with Minsu and schedule a meeting.” Both meetings last 30 minutes today in Seoul. A permits one send. B permits booking only after agreement. Write two completion tests and name the person accountable.</p>
+<details>
+<summary>Compare after writing</summary>
+<p>A send record with the right recipient and time supports “Sent, awaiting reply.” B has an event but no reply. Pause, check what went out and have the coordinator correct the booking and notify affected people. Google <a href="https://developers.google.com/workspace/calendar/api/v3/reference/events">Events</a> distinguishes event status from attendees[].responseStatus. A confirmed event can still have a pending attendee.</p>
+<p>Winograd’s human Conversation for Action separates request, promise, report and the requester’s recognition of fulfillment. He describes the limits of his diagram.</p>
+<blockquote>
+<p>“not a model of the mental state of a speaker or hearer” — <a href="/human-touch-for-developers/sources/#주-8-요청과-약속">Terry Winograd (1987)</a>, <a href="https://doi.org/10.1207/s15327051hci0301_2">A Language/Action Perspective on the Design of Cooperative Work</a>, §3.2, p. 8, second paragraph below Fig. 1</p>
+</blockquote>
+<p>A coordinator promising to ask is no promise from Minsu. Refusal may close a request unfulfilled. A 3:30 counteroffer requires renewed agreement if the requester is only free until 3:30. Match both replies to the current time and duration before booking. If the time changes, reopen the agreement and have the coordinator check both responses against the new version. The coordinator reports the event ID. A 15-minute booking fails the test and reopens the work. Withdrawal can end the conversation while cleanup remains. Assign an owner for cancellation and notice. Let the attendee decline without disclosing why. Direct evidence can spare an extra confirmation click. Silence is no consent to attend. <a href="/human-touch-for-developers/sources/#주-8-요청과-약속">Winograd, pp. 8–9</a> and <a href="/human-touch-for-developers/sources/#일정-데이터">iTIP REQUEST, REPLY and COUNTER</a>.</p>
+<p>A manager hears “I’ll try” as agreement. Could Minsu safely decline? Ask privately how to record it, permit refusal or correction without a reason and have the coordinator correct shared status without disclosing private circumstances.</p>
+<p>Roles and recovery rules in this case are our design choices. Our extension lets AI propose times and hands exceptions back to the human coordinator. A delayed acceptance for an earlier slot must not close the new request.</p>
+</details>
+<p>Back at the TV, showing a list and starting playback are observable. If the wrong video starts, whose request was fulfilled? Give the viewer a way to stop and correct it. Applying a model of human commitments here is our design exercise.</p>
+<h2 id="i-asked-you-to-find-it">I asked you to find it</h2>
+<p>Your laptop is mirrored on the meeting room wall. The last question in your notes is “Should we replace the lead?”</p>
+<p><strong>First instruction.</strong> “Find my last question when the meeting starts.”</p>
+<p><strong>Fictional coding agent draft.</strong> “Display the latest question in the room. Send again if there is no response.”</p>
+<p>Would you accept this code? Rewrite one step on your promise map. Who asked for what, and what would make you send the implementation back?</p>
+<details>
+<summary>Compare after writing the revised instruction</summary>
+<p>Using <a href="/human-touch-for-developers/sources/#주-8-요청과-약속">Winograd’s distinction between a request and its fulfillment</a>, our first job ends when the requester can check the question privately. Showing it to the room takes a new request. Assuming that my screen is private overlooks the people next to me and <a href="/human-touch-for-developers/sources/#상호작용">how I can check the result</a>.</p>
+<p><strong>Revised instruction.</strong> “Check read access and expiry. Open candidates on a private device only. If privacy is uncertain, hide the text. Require separate permission from the requester for this content, version and room after preview. Recheck permissions and expiry at execution. Apply the same rules to manual controls, an embedded agent and an external client.”</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Accept</th>
+<th>Reject</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Read only or cancel before sharing</td>
+<td>Private view only, zero room displays</td>
+<td>Text on a mirrored window</td>
+</tr>
+<tr>
+<td>Wrong room, edited note or expiry</td>
+<td>Block the action. On expiry return a reason without content</td>
+<td>Yesterday’s permission shows today’s edit</td>
+</tr>
+<tr>
+<td>Definite failure before dispatch</td>
+<td>Show failure and allow a new choice</td>
+<td>Mark complete</td>
+</tr>
+<tr>
+<td>Lost reply after dispatch</td>
+<td>Look up by request ID. Two identical requests cause one display</td>
+<td>Silently retry with a fresh ID</td>
+</tr>
+<tr>
+<td>Device confirms this version in this room</td>
+<td>Report displayed. Readers unknown</td>
+<td>Infer everyone read it from a send log</td>
+</tr>
+<tr>
+<td>Revoke after accidental display</td>
+<td>Have the host verify removal, prevent reopening and report exposure</td>
+<td>Claim to undo what people saw</td>
+</tr>
+</tbody></table></div>
+<p>Let people or external agents using an app with no AI look up current state and allowed actions by ID. If the result stays uncertain, the host checks the device and reports back. On paper, cover a reply and restore it. <a href="/human-touch-for-developers/check/">Run a subset of the checks</a> if you wish.</p>
+</details>
+<p><strong>Weekly</strong> — Test both requests with an outdated reply or withdrawal. Keep actor, version, evidence, recovery and one risk under each. Rewrite one instruction and show a failing case. <strong>Brand 8 of 12.</strong> What did you take as a promise? What actually got done?</p>
+</article>
+      <div class="resources"><a href="/human-touch-for-developers/en/guide/">Study guide</a><a href="/human-touch-for-developers/en/worksheets/">Weekly sheet</a><a href="/human-touch-for-developers/en/picks/">Feature choices</a><a href="/human-touch-for-developers/sources/">Sources (한국어)</a><a href="/human-touch-for-developers/glossary/">Glossary (한국어)</a><a href="/human-touch-for-developers/en/paper/">Paper lesson</a><a href="/human-touch-for-developers/en/worksheets/">AI coach</a></div>
+      <nav class="pager" aria-label="Previous and next">
+        <a href="/human-touch-for-developers/en/week-7/">← Week 7</a>
+        <a href="/human-touch-for-developers/en/week-9/">Week 9 →</a>
+      </nav>
+    </div>
+  </main>
+  <footer><a href="https://github.com/interactor/human-touch-for-developers">Human Touch for Developers ↗</a><div><a href="https://github.com/interactor/human-touch-for-developers/blob/main/english.md">Source</a> · <a href="/human-touch-for-developers/license/">CC BY 4.0</a> · Quotations excluded · <a href="/human-touch-for-developers/assets/notices.txt">Credits</a></div></footer>
+  </body></html>

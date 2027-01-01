@@ -1,0 +1,97 @@
+import {build} from 'esbuild'
+import {mkdirSync,writeFileSync,copyFileSync,cpSync,readFileSync} from 'node:fs'
+import {createHash} from 'node:crypto'
+import {root,plain,git,weeks,local,en,link,url} from './course.mjs'
+import {pages,sources,index} from './data.mjs'
+import {home} from './home.mjs'
+
+const hash=file=>createHash('sha256').update(sources[file]).digest('hex')
+const names={start:'첫 10분',theatre:'1주차 극단 이야기',meeting:'8주차 회의 초대',review:'발표와 평가',closing:'마지막 장',guide:'진행자 시간표',preface:'서문'}
+const pathKo=['preface','start','theatre',...weeks,'review','closing']
+const pathEn=['preface','start',...weeks,'review','closing'].map(k=>'en/'+k)
+const pairs={
+  'theatre':'en/week-1','meeting':'en/week-8','together':'en/guide',
+  'en/picks':'worksheets/#무엇을-남길-것인가','en/paper':'worksheets/#판단-연습과-채점',
+  'coach':'en/worksheets','journal':'en/worksheets','notes':'en/worksheets',
+  'modules':'en/guide','check':'en/week-8/#i-asked-you-to-find-it'
+}
+function other(key){
+  const opposite=en(key)?local(key):'en/'+key
+  const target=pairs[key] || (pages[opposite]?opposite:en(key)?'':'en/')
+  return target.includes('#')?root+target:url(target)
+}
+function make(key,page){
+  const e=en(key), t=(ko,eng)=>e?eng:ko, prefix=e?'en/':''
+  const go=(k,label,hash)=>link(prefix+k,label,hash)
+  const lang=t('ko','en')
+  const file=page?.file||t('curriculum.md','english.md')
+  const book=t('12주 교안','Course'),toc=t('이 글의 목차','On this page')
+  const brand='Human Touch for Developers'
+  const title=page?plain(page.title)+' · '+brand:brand
+  const menu=weeks.map((k,i)=>`<a href="${url(prefix+k)}" ${key===prefix+k?'aria-current="page"':''}><span>${String(i+1).padStart(2,'0')}</span> <span data-week="${prefix+k}">${plain(pages[prefix+k].title)}</span></a>`).join('')
+  const path=e?pathEn:pathKo
+  const pos=path.indexOf(key)
+  const prev=key==='meeting'?'week-8':path[pos-1]
+  const next=key==='meeting'?'week-9':pos<0?prefix+'guide':path[pos+1]
+  const label=k=>weeks.includes(local(k))?t(local(k).slice(5)+'주차','Week '+local(k).slice(5)):names[k]||pages[k]?.title
+  const n=page?.week || ({theatre:1,meeting:8}[key])
+  const time=n?`<div class="time">${t('준비','Prepare')} ${n===11?'60–90':n===12?'30–60':'50–80'}${t('분',' min')} · ${t('모임 90분','Meet 90 min')} · ${t('적용 10–30분','Apply 10–30 min')}</div>`:''
+  const tools=[go('guide',t('주차별 안내','Study guide')),go('worksheets',t('워크시트','Weekly sheet')),
+    e?go('picks','Feature choices'):link('worksheets','취향 노트','#취향-노트'),
+    link('sources',t('참고 문헌','Sources (한국어)')),link('glossary',t('용어집','Glossary (한국어)')),
+    e?go('paper','Paper lesson'):link('modules','모듈'),e?go('worksheets','AI coach'):link('coach','AI 코치')]
+  const reader=page && `<main class="reader" id="main">
+    <aside>
+      <details class="book" open><summary>${book}</summary>
+      <nav aria-label="${book}">${go('start',t('첫 10분','First ten minutes'))}${menu}${go('closing',t('마지막 장','Closing chapter'))}</nav>
+      <nav class="tools" aria-label="${t('공부 자료','Resources')}">${tools.join('')}</nav></details>
+    </aside>
+    <div class="paper">
+      <div class="reading-head">${n?'<b>'+t(n+'주차','Week '+n)+' / 12</b>':go('',book,'#course')}${time}</div>
+      <details class="toc" ${page.toc?'':'hidden'}><summary>${toc}</summary><nav>${page.toc}</nav></details>
+      <article>${page.html}</article>
+      <div class="resources">${tools.join('')}</div>
+      <nav class="pager" aria-label="${t('이전과 다음','Previous and next')}">
+        ${prev?link(prev,'← '+label(prev)):go('','← '+t('첫 화면','Home'))}
+        ${next?link(next,label(next)+' →'):go('',t('전체 커리큘럼','All weeks')+' →','#course')}
+      </nav>
+    </div>
+  </main>`
+  const doc=`<!doctype html><html lang="${lang}"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://raw.githubusercontent.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>${title}</title><meta name="description" content="${t('AI와 제품을 만드는 개발자를 위한 12주 오픈소스 스터디. 사용자 관찰부터 제품 설계, 브랜딩까지 직접 해 보며 판단력과 취향을 기릅니다.','An open 12-week course in judgment and taste for developers building products with AI.')}">
+  <link rel="alternate" hreflang="${t('en','ko')}" href="${other(key)}">
+  <link rel="icon" href="${root}assets/mark.svg"><link rel="stylesheet" href="${root}assets/site.css">
+  <script type="module" src="${root}assets/site.js"></script></head>
+  <body data-key="${key}" data-file="${file}" data-digest="${hash(file)}">
+  <a class="skip" href="#main">${t('본문으로 건너뛰기','Skip to content')}</a>
+  <header><a class="brand" href="${url(prefix)}"><img width="26" height="26" alt="" src="${root}assets/mark.svg">Human Touch${page?'<span> for Developers</span>':''}</a>
+  <nav>${go('',book,'#course')}${go('',t('공부 방법','How to study'),'#study')}<a class="language" href="${other(key)}" lang="${t('en','ko')}">${t('English','한국어')}</a></nav></header>
+  ${reader||home(e,pages)}
+  <footer><a href="${git}">${brand} ↗</a><div>${page?'<a href="'+git+'/blob/main/'+file+'">'+t('원고','Source')+'</a> · ':''}${link('license','CC BY 4.0')} · ${t('외부 인용 제외','Quotations excluded')} · <a href="${root}assets/notices.txt">${t('서체와 제작 정보','Credits')}</a></div></footer>
+  </body></html>`
+  const dir='docs/'+key
+  mkdirSync(dir,{recursive:true})
+  writeFileSync(dir+'/index.html',doc)
+}
+
+mkdirSync('docs/assets',{recursive:true})
+cpSync('assets','docs/assets',{recursive:true})
+const license=name=>readFileSync('node_modules/'+name+'/LICENSE','utf8')
+const notices=['Human Touch for Developers — Web edition. Original course by interactor and contributors, adapted for the web. https://github.com/interactor/human-touch-for-developers · https://creativecommons.org/licenses/by/4.0/ · Third-party quotations excluded. Original cover illustration generated for this edition with OpenAI ImageGen.','Pretendard',readFileSync('assets/pretendard-license.txt','utf8')]
+copyFileSync('node_modules/pretendard/dist/web/variable/woff2/PretendardVariable.woff2','docs/assets/body.woff2')
+for(const [font,style] of [['fraunces','latin-500'],['nanum-myeongjo','korean-700']]){
+  copyFileSync('node_modules/@fontsource/'+font+'/files/'+font+'-'+style+'-normal.woff2','docs/assets/'+font+'.woff2')
+  notices.push(font,license('@fontsource/'+font))
+}
+for(const pkg of ['marked','github-slugger','dompurify']) notices.push(pkg,license(pkg))
+writeFileSync('docs/assets/notices.txt',notices.join('\n\n'))
+writeFileSync('docs/assets/index.json',JSON.stringify(index))
+writeFileSync('docs/.nojekyll','')
+await build({entryPoints:['live.mjs'],bundle:true,format:'esm',minify:true,outfile:'docs/assets/live.js'})
+make('')
+make('en/')
+for (const [key,page] of Object.entries(pages)) make(key,page)
+console.log('Built',Object.keys(pages).length+2,'pages from',Object.keys(sources).length,'files')

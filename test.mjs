@@ -1,0 +1,66 @@
+import assert from 'node:assert/strict'
+import {readFileSync,statSync} from 'node:fs'
+import {parseHTML} from 'linkedom'
+import {marked} from 'marked'
+import {root,url,files,weeks} from './course.mjs'
+import {pages,sources} from './data.mjs'
+const docs=new Map()
+const read=f=>readFileSync('docs/'+f,'utf8')
+const text=el=>el.textContent.replace(/\s+/gu,'')
+const book=html=>parseHTML('<html><body>'+html+'</body></html>').document.body
+let links=0,anchors=0,notes=0,folds=0,ext=new Set()
+for(const key of ['','en/',...Object.keys(pages)]){
+  const {document:d}=parseHTML(read(key+'/index.html'))
+  docs.set(url(key),d)
+  assert.equal(d.querySelectorAll('h1').length,1,key)
+  const ids=[...d.querySelectorAll('[id]')].map(h=>h.id)
+  assert.equal(new Set(ids).size,ids.length,key)
+  if(!pages[key]){assert.equal(d.querySelectorAll('.choices details').length,3);continue}
+  const article=d.querySelector('article')
+  assert.equal(text(article),text(book(marked.parse(pages[key].md))),key)
+  for (const details of article.querySelectorAll('details')){
+    assert.equal(details.firstElementChild.tagName,'SUMMARY',key)
+    assert(!details.hasAttribute('open'),key)
+    folds++
+  }
+  assert.equal(article.querySelectorAll('details').length,pages[key].md.split('<details>').length-1,key)
+  assert.equal(article.querySelectorAll('sup a').length,pages[key].md.split('<sup>').length-1,key)
+}
+for(const file of Object.keys(files)){
+  const source=sources[file].replace(/^---\n[\s\S]*?\n---\n/,'')
+  const contents=Object.values(pages).filter(p=>p.file===file).map(p=>text(docs.get(url(p.key)).querySelector('article'))).join('')
+  assert.equal(contents,text(book(marked.parse(source))),file)
+}
+for(const prefix of ['','en/'])for(const week of weeks){
+  const d=docs.get(url(prefix+week))
+  assert(d.querySelector('.time'))
+  assert.equal(d.querySelector('.language').getAttribute('href'),url((prefix?'':'en/')+week))
+  assert.equal(d.querySelector('[aria-current]').getAttribute('href'),url(prefix+week))
+}
+for(const [path,d] of docs){
+  for(const el of d.querySelectorAll('[href],[src]')){
+    const href=el.getAttribute('href')||el.getAttribute('src')
+    if(/^https?:/.test(href)){ext.add(href);continue}
+    const u=new URL(href,'https://example.org'+path)
+    assert(u.pathname.startsWith(root),href)
+    if(!u.pathname.endsWith('/')){
+      assert(statSync('docs/'+u.pathname.slice(root.length)).size>0,href)
+      if(el.tagName==='IMG')assert(el.hasAttribute('alt'))
+      continue
+    }
+    const dest=docs.get(u.pathname)
+    assert(dest,path+' '+href)
+    links++
+    if(u.hash){
+      anchors++
+      assert(dest.getElementById(decodeURIComponent(u.hash.slice(1))),path+' '+href)
+    }
+    if(el.closest('sup')){
+      assert.equal(url(u.searchParams.get('from')),path)
+      assert.equal(el.id,'cite-'+u.searchParams.get('ref'))
+      notes++
+    }
+  }
+}
+for(const [,asset] of read('assets/site.css').matchAll(/url\(([^)]+)\)/g)) assert(statSync('docs/assets/'+asset).size>1000)
+console.log({pages:docs.size,weeks:24,links,anchors,notes,folds,external:ext.size})

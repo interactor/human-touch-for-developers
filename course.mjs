@@ -1,0 +1,108 @@
+import { marked } from 'marked'
+import Slugger from 'github-slugger'
+
+export const root = '/human-touch-for-developers/'
+export const git = 'https://github.com/interactor/human-touch-for-developers'
+export const weeks = Array.from({length:12}, (_,i) => 'week-' + (i+1))
+export const files = {
+  'README.md':'preface', 'curriculum.md':'guide', 'english.md':'en/preface',
+  'week-1.md':'theatre', 'week-8.md':'meeting', 'templates.md':'worksheets',
+  'reading-list.md':'sources', 'glossary.md':'glossary', 'modules.md':'modules',
+  'acceptance.md':'check', 'CONTRIBUTING.md':'contribute', 'LICENSE.md':'license',
+  'learner-state/README.md':'notes', 'learner-state/progress-template.md':'journal',
+  'skills/README.md':'coach', 'skills/human-touch-coach/NOTES.md':'coach/notes',
+  'skills/human-touch-coach/INDEX.md':'coach/index-guide'
+}
+for (const skill of ['human-touch-coach','brand-judgment','capstone-evidence','conceptual-models',
+  'conversation-action','discovery-habits','fast-thinking-slow-judgment','positioning','tutor-protocol','user-interviews']) {
+  files['skills/'+skill+'/SKILL.md'] = 'coach/'+skill
+}
+export const url = key => root + key.replace(/(?=[^/])([^/]+)$/, '$1/')
+export const plain = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]))
+export const en = key => key.startsWith('en/')
+export const local = key => key.replace(/^en\//,'')
+export const link = (key,title,hash='') => '<a href="'+url(key)+hash+'">'+plain(title)+'</a>'
+
+const breaks = {
+  'README.md':{'첫 10분':'start','왜 지금 이런 스터디인가':'together'},
+  'curriculum.md':{'평가 기준표와 발표 형식':'review','컴퓨터가 사라진 뒤에 남는 것':'closing'},
+  'english.md':{'First ten minutes':'en/start','Weekly route':'en/guide','What would you keep?':'en/picks',
+    'Weekly sheet':'en/worksheets','Final review':'en/review','Paper lesson':'en/paper',
+    'What remains when the computer disappears':'en/closing'}
+}
+weeks.forEach((key,i)=>{
+  breaks['curriculum.md'][(i+1)+'주차']=key
+  breaks['english.md']['Week '+(i+1)]='en/'+key
+})
+
+// Preserve the source order and GitHub's per-file heading IDs across page boundaries.
+export function split(file,source) {
+  let key=files[file]
+  const parts={[key]:''}
+  for(const line of source.replace(/^---\n[\s\S]*?\n---\n/,'').split('\n')){
+    const title = line.match(/^#{2,3} (.+)$/)?.[1]
+    if (Object.hasOwn(breaks[file]||{},title)) key=breaks[file][title]
+    parts[key]=(parts[key]||'')+line+'\n'
+  }
+  if(Object.keys(parts).length!==1+Object.keys(breaks[file]||{}).length) throw Error('Missing section in '+file)
+  return parts
+}
+
+export function chapters(doc,file,source,index,clean) {
+  const slug=new Slugger()
+  index[file]={}
+  return Object.entries(split(file,source)).map(([key,md])=>{
+    const box=doc.createElement('div')
+    box.innerHTML=clean(marked.parse(md))
+    const heads=[...box.querySelectorAll('h1,h2,h3,h4,h5,h6')]
+    for(const h of heads){
+      h.id=slug.slug(h.textContent)
+      index[file][h.id]=key
+    }
+    const week=weeks.indexOf(local(key))+1
+    const top=heads[0]
+    if (!top) throw Error('Missing title in '+key)
+    const question=week && top.nextElementSibling
+    const title=(question || top).textContent.trim()
+    const level=Number(top.tagName[1])
+    for(const h of heads){
+      if(h===top || h===question) continue
+      const n=Math.max(2,Number(h.tagName[1])-level+1-(week && !en(key) ? 1 : 0))
+      h.outerHTML='<h'+n+' id="'+h.id+'">'+h.innerHTML+'</h'+n+'>'
+    }
+    if(week){
+      top.outerHTML='<div class="folio" id="'+top.id+'">'+top.textContent+'</div>'
+      question.outerHTML='<h1 id="'+(question.id||'question')+'">'+plain(title)+'</h1>'
+    }else{
+      top.outerHTML='<h1 id="'+top.id+'">'+top.innerHTML+'</h1>'
+    }
+    return {key,file,week,title,box,md}
+  })
+}
+
+export function render({key,file,box},index){
+  const english=en(key)
+  let ref=0
+  for(const a of box.querySelectorAll('a[href]')){
+    const href=decodeURI(a.getAttribute('href'))
+    if(/^https?:\/\//.test(href)) continue
+    const u=new URL(href,'https://book.invalid/'+file)
+    const dest=decodeURI(u.pathname.slice(1))
+    const id=decodeURIComponent(u.hash.slice(1))
+    const page=id? index[dest]?.[id]:files[dest]
+    if(!page) throw Error(key+' → '+href)
+    const note=a.parentNode.tagName==='SUP'
+    if(note){
+      a.id='cite-'+(++ref)
+      a.setAttribute('aria-label',(english?'Note ':'각주 ')+a.textContent)
+    }
+    a.setAttribute('href',(key===page && !note && id?'':url(page))+
+      (note?'?from='+key+'&ref='+ref:'')+(id?'#'+id:''))
+  }
+  for(const table of box.querySelectorAll('table')){
+    table.outerHTML='<div class="scroll" tabindex="0" role="region" aria-label="'+(english?'Table':'표')+'">'+table.outerHTML+'</div>'
+  }
+  const toc=[...box.querySelectorAll('h2,h3')].filter(h=>!h.closest('details') && (h.tagName==='H2'||key!=='worksheets'))
+    .map(h=>'<a href="#'+h.id+'">'+plain(h.textContent)+'</a>').join('')
+  return {html:box.innerHTML,toc}
+}

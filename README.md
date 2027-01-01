@@ -1,0 +1,36 @@
+# Human Touch for Developers · 웹 교안
+
+[한국어](https://interactor.github.io/human-touch-for-developers/) · [English](https://interactor.github.io/human-touch-for-developers/en/)
+
+교안은 main의 Markdown에서 고친다. gh-pages의 docs는 정적 출력이다. GitHub Pages의 게시 원본은 gh-pages 브랜치의 /docs로 둔다. 이 브랜치의 소스를 main에 병합할 필요가 없다.
+
+## 원고와 갱신
+
+- 글을 열 때 assets/site.js가 해당 공개 원고 한 파일을 raw.githubusercontent.com에서 인증 정보 없이 읽고 게시본과 비교한다. 일반적인 본문 수정은 GitHub 캐시가 만료된 뒤 다시 방문하면 반영된다. 두 언어의 첫 화면도 각 주 제목을 원고에서 갱신한다. 선택 내용은 보내거나 저장하지 않는다.
+- 변경이 있을 때만 live.mjs와 문서 색인을 불러온다. DOMPurify로 허용한 요소만 남기고 빌드와 같은 course.mjs로 다시 그린다. 읽는 도중 해설을 열었거나 본문에 초점이 있으면 다음 방문에 갱신한다. JavaScript가 꺼져 있거나 원고를 읽을 수 없으면 마지막 정적 판으로 읽는다.
+- 새 파일, 주차 경계 제목, 다른 파일에서 참조하는 절의 앵커, 주별 시간표나 구성 변경은 course.mjs의 files와 breaks, build.mjs의 경로와 시간, assets/site.js의 대응 대목을 함께 검토한다. 구조가 바뀌거나 정적 판을 갱신할 때는 아래 순서로 다시 만든다. 자동으로 main에 쓰거나 별도 작업을 예약하지 않는다.
+- 영어판의 1주와 8주에는 한국어 별책에 해당하는 실습이 들어 있다. 공개 원고에 영어 짝이 없는 자료는 한국어로 표시하고 영어판 길잡이나 관련 실습으로 연결한다. 문헌과 인용은 원래 언어를 보존한다. 개인 학습 기록은 읽거나 배포하지 않는다.
+
+## 재현
+
+Node.js 22 이상과 npm으로 두 브랜치를 나란히 준비한다. main을 다른 곳에 두었다면 두 npm 명령에 같은 COURSE 경로를 지정한다.
+
+```sh
+git clone --branch main --single-branch https://github.com/interactor/human-touch-for-developers.git src
+git clone --branch gh-pages --single-branch https://github.com/interactor/human-touch-for-developers.git site
+cd site
+npm ci
+npm run build
+npm test
+mkdir -p ../preview
+ln -s "$PWD/docs" ../preview/human-touch-for-developers
+python3 -m http.server 8000 --bind 127.0.0.1 --directory ../preview
+```
+
+http://127.0.0.1:8000/human-touch-for-developers/ 에서 첫 수업과 해설을 연다. 로컬에서 실험 중인 원고와 main이 다르면 브라우저가 main을 가져오므로 로컬 정적 출력은 JavaScript를 끄거나 HTML 파일을 직접 검사한다. 변경한 소스와 docs를 검토한 다음 gh-pages에 커밋하고 일반 푸시하면 게시된다. 이 브랜치에는 교안 원본, 개인 기록, 별도 책 파일을 추가하지 않는다.
+
+npm test는 원고별 본문과 생성 HTML의 글자 순서, 접힌 해설, 개별 주차, 언어 전환, 내부 링크, 각주 복귀 위치와 정적 자산을 대조한다. 외부 출판사와 회원제 링크의 접근 권한은 검사하지 않는다.
+
+## 출처
+
+[원본 교안](https://github.com/interactor/human-touch-for-developers/tree/main)은 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)에 따라 웹용으로 재구성했다. 외부 인용의 권리는 각 저작권자에게 있다. 표지 손과 커서 삽화는 이 웹판을 위해 OpenAI ImageGen으로 생성했다. Pretendard, 나눔명조, Fraunces는 SIL Open Font License 1.1을 따른다. [서체와 브라우저 라이브러리 고지](docs/assets/notices.txt)를 함께 배포한다.
