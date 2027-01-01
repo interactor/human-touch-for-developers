@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect x="1" y="4" width="21" height="11" rx="5.5" fill="#17211d"/><rect x="10" y="17" width="21" height="11" rx="5.5" fill="#ffd83d"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="#17211d">
+  <title>Human Touch for Developers</title>
+  <path d="M2 6a4 4 0 0 1 8 0c0 7 8 1 9 6-5 2-9 6-9 14a4 4 0 0 1-8 0Z"/>
+  <path transform="rotate(180 16 16)" d="M2 6a4 4 0 0 1 8 0c0 7 8 1 9 6-5 2-9 6-9 14a4 4 0 0 1-8 0Z"/>
+</svg>

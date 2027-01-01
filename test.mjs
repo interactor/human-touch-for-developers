@@ -17,6 +17,11 @@ for(const key of ['','en/',...Object.keys(pages)]){
   const copy=[d.title,d.body.textContent,d.querySelector('meta[name="description"]').getAttribute('content'),
     ...[...d.querySelectorAll('[aria-label]')].map(el=>el.getAttribute('aria-label'))].join(' ')
   assert.doesNotMatch(copy,/첫 장문|각장 번호|장의의|주차|12주|이번 주|수업을 위해 지|교안에서 만든 장면|가상 예시|창작 예시|\b(?:12|twelve)[ -]weeks?\b|\bweeks? \d+|each week|weekly (?:sheet|route)|fictional (?:day|example)|are fictional/i,key)
+  const brand=d.querySelector('header .brand')
+  assert.equal(brand.getAttribute('aria-label'),'Human Touch for Developers',key)
+  assert.equal(brand.getAttribute('href'),url(key.startsWith('en/')?'en/':''),key)
+  assert.equal(brand.querySelector('img').getAttribute('alt'),'',key)
+  assert.deepEqual([...d.querySelectorAll('link[rel="icon"]')].map(el=>el.getAttribute('sizes')),['16x16','32x32','any'],key)
   assert.equal(d.querySelectorAll('h1').length,1,key)
   assert.equal(d.querySelectorAll('.choices details[open]').length,0,key)
   const ids=[...d.querySelectorAll('[id]')].map(h=>h.id)
