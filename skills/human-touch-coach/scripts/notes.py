@@ -62,13 +62,13 @@ def manage(args):
     if not CONSENT.exists():
         raise SystemExit("No consent")
     private(CONSENT)
-    if CONSENT.read_text() != VERSION:
+    if CONSENT.read_text(encoding="utf-8") != VERSION:
         raise SystemExit("Unknown consent")
     if args.action == "enable":
         return
     path = ROOT / (args.file + ".md")
     private(path)
-    text = path.read_text()
+    text = path.read_text(encoding="utf-8")
     if args.action == "read":
         print(text, end="")
         return

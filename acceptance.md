@@ -32,6 +32,8 @@ def send(request_id, target, permit=None, expired=False, failed=False):
     return state
 
 def device(request_id, action, permit=None, expired=False):
+    if request_id not in requests:
+        return "unknown"
     target, state = requests[request_id]
     if action == "display" and state == "sent":
         if expired or target != permit:
@@ -39,7 +41,7 @@ def device(request_id, action, permit=None, expired=False):
             return
         shows.append(target)
         requests[request_id] = (target, "displayed")
-    if action == "remove":
+    if action == "remove" and state in ("sent", "displayed"):
         requests[request_id] = (target, "removed")
 
 assert send(1, note) == "blocked"                 # read only
@@ -48,7 +50,9 @@ edit = ("reader", "question", 3, "room A")
 assert send(1, edit, note) == "blocked"
 assert send(1, note, note, failed=True) == "not sent"
 assert lookup(1) == send(1, note, note) == "not sent"
-assert lookup(99) == "unknown"
+device(1, "remove")
+assert lookup(1) == "not sent"
+assert device(99, "display") == lookup(99) == "unknown"
 assert send(4, note, note) == "sent"
 device(4, "display", note, expired=True)
 assert lookup(4) == "blocked" and not shows
