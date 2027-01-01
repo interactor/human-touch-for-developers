@@ -171,3 +171,7 @@ pre code{background:none;padding:0}
 }
 .time{word-spacing:.05em;text-wrap:balance}
 @media(max-width:760px){.time{word-spacing:0}.reading-head{flex-direction:column;align-items:start}}
+.permalink{display:inline-block;vertical-align:middle;font:500 16px/1.6 Pretendard,sans-serif;text-decoration:none;opacity:0;padding:0 6px}
+.permalink::after{content:'#'}
+:is(h2,h3,h4):hover .permalink,.permalink:focus-visible{opacity:1}
+@media(hover:none){.permalink{opacity:1}}

@@ -53,7 +53,12 @@ export function chapters(doc,file,source,index,clean) {
   index[file]={}
   return Object.entries(split(file,source)).map(([key,md])=>{
     const box=doc.createElement('div')
-    box.innerHTML=clean(marked.parse(md))
+    // Korean particles after a closing parenthesis defeat CommonMark's delimiter rule.
+    box.innerHTML=clean(marked.parse(md).replace(/\*\*([^*<>\n]+\))\*\*(?=[가-힣])/g,'<strong>$1</strong>'))
+    if (key==='en/worksheets'){
+      const coach=[...box.querySelectorAll('p')].find(p=>p.textContent.startsWith('Optional coach.'))
+      if(coach) coach.id='coach'
+    }
     const heads=[...box.querySelectorAll('h1,h2,h3,h4,h5,h6')]
     for(const h of heads){
       h.id=slug.slug(h.textContent)
@@ -104,5 +109,12 @@ export function render({key,file,box},index){
   }
   const toc=[...box.querySelectorAll('h2,h3')].filter(h=>!h.closest('details') && (h.tagName==='H2'||key!=='worksheets'))
     .map(h=>'<a href="#'+h.id+'">'+plain(h.textContent)+'</a>').join('')
+  for (const h of box.querySelectorAll('h2,h3,h4')){
+    const a=box.ownerDocument.createElement('a')
+    a.href='#'+h.id
+    a.className='permalink'
+    a.setAttribute('aria-label',(english?'Link to ':'이 대목 링크 · ')+h.textContent)
+    h.append(a)
+  }
   return {html:box.innerHTML,toc}
 }

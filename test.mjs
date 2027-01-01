@@ -6,7 +6,7 @@ import {root,url,files,weeks} from './course.mjs'
 import {pages,sources} from './data.mjs'
 const docs=new Map()
 const read=f=>readFileSync('docs/'+f,'utf8')
-const text=el=>el.textContent.replace(/\s+/gu,'')
+const text=el=>el.textContent.replaceAll('**','').replace(/\s+/gu,'')
 const book=html=>parseHTML('<html><body>'+html+'</body></html>').document.body
 let links=0,anchors=0,notes=0,folds=0,ext=new Set()
 for(const key of ['','en/',...Object.keys(pages)]){
@@ -17,6 +17,7 @@ for(const key of ['','en/',...Object.keys(pages)]){
   assert.equal(new Set(ids).size,ids.length,key)
   if(!pages[key]){assert.equal(d.querySelectorAll('.choices details').length,3);continue}
   const article=d.querySelector('article')
+  assert(!article.textContent.includes('**'),key)
   assert.equal(text(article),text(book(marked.parse(pages[key].md))),key)
   for (const details of article.querySelectorAll('details')){
     assert.equal(details.firstElementChild.tagName,'SUMMARY',key)

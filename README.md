@@ -34,3 +34,7 @@ npm test는 원고별 본문과 생성 HTML의 글자 순서, 접힌 해설, 개
 ## 출처
 
 [원본 교안](https://github.com/interactor/human-touch-for-developers/tree/main)은 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)에 따라 웹용으로 재구성했다. 외부 인용의 권리는 각 저작권자에게 있다. 표지 손과 커서 삽화는 이 웹판을 위해 OpenAI ImageGen으로 생성했다. Pretendard, 나눔명조, Fraunces는 SIL Open Font License 1.1을 따른다. [서체와 브라우저 라이브러리 고지](docs/assets/notices.txt)를 함께 배포한다.
+
+## 화면 확인
+
+2027-01-01 공개 URL에서 Chromium 기반 ego-browser로 확인한 [데스크톱](verification/desktop.png), [모바일](verification/mobile.png), [키보드로 고른 장면](verification/choice.png). 캡처는 게시 폴더 밖에 둔다.

@@ -51,7 +51,7 @@ export function home(e,pages){
   ${go(t('together','guide'),t('모임 열기','Start a group'),t('#모임-열기',''))}　${go('guide',t('진행자 시간표','Session plan'),t('#진행자-시간표',''))}
   <h3>${t('답을 쓴 뒤에만, 선택형 AI 코치','Optional AI coach, after you write')}</h3>
   <p>${t('모의 회고에서 한 사람은 빠르게 남기려고 녹음을 골랐다가 전철에서 말하기가 꺼려져 질문 고정으로 바꿉니다. 코치는 묻습니다. “다음 회의 직전에 무엇부터 보게 될까요?”','In a practice conversation, a commuter picks voice notes for speed, then switches to pinning a question when speaking on the train feels awkward. The coach asks, “What will you look at first just before your next meeting?”')}</p>
-  ${go(t('coach','worksheets'),t('기록 없이 코치 써 보기','Try the no-notes prompt'))}</div></section>
+  ${go(t('coach','worksheets'),t('기록 없이 코치 써 보기','Try the no-notes prompt'),t('','#coach'))}</div></section>
   <section class="spread end"><h2>${t('서문에서','From the preface')}</h2><div><blockquote>${t('오후에 떠올린 아이디어를 저녁에 직접 써 볼 수 있다면, 한참 뒤에나 할 줄 알았던 고민도 그날 저녁에 시작됩니다. 이대로 내보낼까. 한 번 더 고칠까. 애초에 이걸 만드는 게 맞았을까.','“Build an order button” becomes “Send the same order twice after the first reply goes missing. Expect one order and one receipt.”')}</blockquote>
   ${go('preface',t('서문 읽기','Read the preface'))}　${link('contribute',t('함께 고치기','Contribute (Korean)'))}　<a href="${'https://github.com/interactor/human-touch-for-developers'}">GitHub ↗</a></div></section>
   </main>`

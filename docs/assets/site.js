@@ -4,6 +4,7 @@ const english=document.documentElement.lang==='en'
 const alternate=document.querySelector('.language')
 const basic=alternate.href
 const pairs=[
+  ['coach/#통합-학습-코치','en/worksheets/#coach'],
   ['week-5/#말하지-않고-이어-보기','en/week-5/#a-silent-remote'],
   ['week-6/#질문-뒤에-숨은-질문','en/week-6/#the-question-behind-the-question'],
   ['meeting/#찾아-달라고-했는데','en/week-8/#i-asked-you-to-find-it'],
@@ -14,8 +15,10 @@ const pairs=[
   ['worksheets/#취향-노트','en/worksheets/']
 ]
 function jump(){
-  const id=decodeURIComponent(location.hash.slice(1))
-  const pair=pairs.find(p=>p.includes(location.pathname.slice(root.length)+decodeURIComponent(location.hash)))
+  let id
+  try{ id=decodeURIComponent(location.hash.slice(1)) }
+  catch{ return }
+  const pair=pairs.find(p=>p.includes(location.pathname.slice(root.length)+(id?'#'+id:'')))
   alternate.href=pair?root+pair[english?0:1]:basic
   if(!key || key==='en/') alternate.hash=location.hash
   const target=document.getElementById(id)
@@ -33,6 +36,7 @@ function jump(){
     back.href=root+from+'/#cite-'+ref
     target.after(back)
   }
+  if(target.id.startsWith('cite-'))target.focus({preventScroll:true})
   target.scrollIntoView()
 }
 window.addEventListener('hashchange',jump)

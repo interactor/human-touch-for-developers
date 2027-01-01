@@ -28,26 +28,26 @@ function make(key,page){
   const book=t('12주 교안','Course'),toc=t('이 글의 목차','On this page')
   const brand='Human Touch for Developers'
   const title=page?plain(page.title)+' · '+brand:brand
-  const menu=weeks.map((k,i)=>`<a href="${url(prefix+k)}" ${key===prefix+k?'aria-current="page"':''}><span>${String(i+1).padStart(2,'0')}</span> <span data-week="${prefix+k}">${plain(pages[prefix+k].title)}</span></a>`).join('')
+  const n=page?.week || ({theatre:1,meeting:8}[key])
+  const menu=weeks.map((k,i)=>`<a href="${url(prefix+k)}" ${n===i+1?'aria-current="page"':''}><span>${String(i+1).padStart(2,'0')}</span> <span data-week="${prefix+k}">${plain(pages[prefix+k].title)}</span></a>`).join('')
   const path=e?pathEn:pathKo
   const pos=path.indexOf(key)
   const prev=key==='meeting'?'week-8':path[pos-1]
   const next=key==='meeting'?'week-9':pos<0?prefix+'guide':path[pos+1]
   const label=k=>weeks.includes(local(k))?t(local(k).slice(5)+'주차','Week '+local(k).slice(5)):names[k]||pages[k]?.title
-  const n=page?.week || ({theatre:1,meeting:8}[key])
   const time=n?`<div class="time">${t('준비','Prepare')} ${n===11?'60–90':n===12?'30–60':'50–80'}${t('분',' min')} · ${t('모임 90분','Meet 90 min')} · ${t('적용 10–30분','Apply 10–30 min')}</div>`:''
   const tools=[go('guide',t('주차별 안내','Study guide')),go('worksheets',t('워크시트','Weekly sheet')),
     e?go('picks','Feature choices'):link('worksheets','취향 노트','#취향-노트'),
     link('sources',t('참고 문헌','Sources (한국어)')),link('glossary',t('용어집','Glossary (한국어)')),
-    e?go('paper','Paper lesson'):link('modules','모듈'),e?go('worksheets','AI coach'):link('coach','AI 코치')]
+    e?go('paper','Paper lesson'):link('modules','모듈'),e?go('worksheets','AI coach','#coach'):link('coach','AI 코치')]
   const reader=page && `<main class="reader" id="main">
     <aside>
-      <details class="book" open><summary>${book}</summary>
+      <details class="book" open><summary>${t("주차와 학습 자료","Weeks and resources")}</summary>
       <nav aria-label="${book}">${go('start',t('첫 10분','First ten minutes'))}${menu}${go('closing',t('마지막 장','Closing chapter'))}</nav>
       <nav class="tools" aria-label="${t('공부 자료','Resources')}">${tools.join('')}</nav></details>
     </aside>
     <div class="paper">
-      <div class="reading-head">${n?'<b>'+t(n+'주차','Week '+n)+' / 12</b>':go('',book,'#course')}${time}</div>
+      ${n?'<div class="reading-head"><b>'+t(n+'주차','Week '+n)+' / 12</b>'+time+'</div>':''}
       <details class="toc" ${page.toc?'':'hidden'}><summary>${toc}</summary><nav>${page.toc}</nav></details>
       <article>${page.html}</article>
       <div class="resources">${tools.join('')}</div>
