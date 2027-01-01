@@ -31,10 +31,16 @@ http://127.0.0.1:8000/human-touch-for-developers/ 에서 첫 수업과 해설을
 
 npm test는 원고별 본문과 생성 HTML의 글자 순서, 접힌 해설, 개별 주차, 언어 전환, 내부 링크, 각주 복귀 위치와 정적 자산을 대조한다. 외부 출판사와 회원제 링크의 접근 권한은 검사하지 않는다.
 
+## 디자인
+
+- 회색 말풍선과 고운돋움은 장면 속 사람의 말과 화면에 보이는 글이다. 노란색은 독자가 답할 차례에만 쓴다. 답장 칸, 굵은 질문, 답을 쓴 뒤 여는 해설, 첫 수업 단추가 여기에 든다.
+- course.mjs의 render가 원고의 생김새만 보고 표시를 붙인다. 출처 링크가 없는 인용은 장면, 있는 인용은 출처 인용이다. 굵은 글씨가 물음표로 끝나면 독자에게 묻는 질문이고, 굵은 말 뒤에 전각 빈칸이 오거나 마침표로 끝나면 실습 단계다. 시각으로 시작하는 두 칸 표는 나란히 놓은 두 화면이 된다. 원고에 웹 전용 표기를 넣지 않는다.
+- 첫 화면의 문자는 첫 10분 원고에서 가져온다. 독자가 쓴 답장은 보내거나 저장하지 않는다.
+
 ## 출처
 
-[원본 교안](https://github.com/interactor/human-touch-for-developers/tree/main)은 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)에 따라 웹용으로 재구성했다. 외부 인용의 권리는 각 저작권자에게 있다. 표지 손과 커서 삽화는 이 웹판을 위해 OpenAI ImageGen으로 생성했다. Pretendard, 나눔명조, Fraunces는 SIL Open Font License 1.1을 따른다. [서체와 브라우저 라이브러리 고지](docs/assets/notices.txt)를 함께 배포한다.
+[원본 교안](https://github.com/interactor/human-touch-for-developers/tree/main)은 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)에 따라 웹용으로 재구성했다. 외부 인용의 권리는 각 저작권자에게 있다. Pretendard와 고운돋움은 SIL Open Font License 1.1을 따른다. [서체와 브라우저 라이브러리 고지](docs/assets/notices.txt)를 함께 배포한다.
 
 ## 화면 확인
 
-2027-01-01 공개 URL에서 Chromium 기반 ego-browser로 확인한 [데스크톱](verification/desktop.png), [모바일](verification/mobile.png), [키보드로 고른 장면](verification/choice.png). 캡처는 게시 폴더 밖에 둔다.
+2027-01-01 로컬 빌드를 Chromium 기반 ego-browser로 확인한 [데스크톱](verification/desktop.png), [모바일](verification/mobile.png), [화면 고르기](verification/choice.png). 캡처는 게시 폴더 밖에 둔다.

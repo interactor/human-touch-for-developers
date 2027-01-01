@@ -116,7 +116,29 @@ export function render({key,file,box},index){
     a.setAttribute('href',(key===page && !note && id?'':url(page))+
       (note?'?from='+key+'&ref='+ref:'')+(id?'#'+id:''))
   }
+  // Scenes, citations and the reader's own decisions look different without touching the manuscript.
+  for(const quote of box.querySelectorAll('blockquote')) quote.className=quote.querySelector('a')?'quote':'said'
+  for(const lead of box.querySelectorAll('p>strong:first-child')){
+    const p=lead.parentNode
+    if(p.firstChild!==lead) continue
+    const after=lead.nextSibling
+    if(after?.nodeType===3 && (after.data.startsWith('\u3000') || lead.textContent.endsWith('.'))){
+      p.className='step'
+      after.data=after.data.replace(/^\u3000/,' ')
+    }
+  }
+  for(const strong of box.querySelectorAll('p>strong')){
+    if(!/[?？]$/.test(strong.textContent)) continue
+    strong.className='ask'
+    if(strong.parentNode.textContent.trim()===strong.textContent) strong.parentNode.className='question'
+  }
+  for(const p of box.querySelectorAll('p')){
+    if(/^[“"][^“”"]+[”"]$/.test(p.textContent.trim())) p.className='line'
+    else if(p.children.length===1 && p.firstElementChild.tagName==='EM' && p.textContent.trim()===p.firstElementChild.textContent) p.className='note'
+  }
   for(const table of box.querySelectorAll('table')){
+    const row=table.querySelector('tbody tr')
+    if(row?.children.length===2 && [...table.querySelectorAll('td')].some(td=>/^\d\d:\d\d/.test(td.textContent))) table.className='screens'
     table.outerHTML='<div class="scroll" tabindex="0" role="region" aria-label="'+(english?'Table':'표')+'">'+table.outerHTML+'</div>'
   }
   const toc=[...box.querySelectorAll('h2,h3')].filter(h=>!h.closest('details') && (h.tagName==='H2'||key!=='worksheets'))
