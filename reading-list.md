@@ -4,7 +4,7 @@
 
 읽은 내용을 오늘 하는 일에 한 번 써 보세요. 책을 덮고 내 생각을 세 줄쯤 적어도 좋고(먼저 내 생각 적기, think first), 쓰던 초안에서 살릴 대목과 지울 대목을 표시해도 좋습니다(고쳐 쓰기, redline). 오늘 내릴 결정에 써 봤다면 무엇이 달라졌는지도 남겨 두세요.
 
-아래에서는 읽을 부분을 페이지가 아니라 주제와 장 이름으로 적었습니다. 영어 제목을 함께 적은 책은 원서 목차를 따랐습니다. 번역본을 읽는다면 목차에서 같은 주제를 찾으세요. 판마다 장 제목이 다를 수 있습니다. 영어 원문만 있는 글과 논문은 그렇게 표시했습니다. 책 미확보, 원문 접근 불가, 영어 부담에 따른 지정 대체와 필수 범위는 [주차표](curriculum.md#주차별-최소-완료)를 따르세요. 못 읽은 부분의 주장은 근거로 쓰지 마세요.
+읽을 범위는 주제와 장 이름으로 찾으세요. 각주의 쪽수는 표시한 판본에만 해당합니다. 영어 제목을 함께 적은 책은 원서 목차를 따랐습니다. 번역본을 읽는다면 목차에서 같은 주제를 찾으세요. 판마다 장 제목이 다를 수 있습니다. 영어 원문만 있는 글과 논문은 그렇게 표시했습니다. 책 미확보, 원문 접근 불가, 영어 부담에 따른 지정 대체와 필수 범위는 [주차표](curriculum.md#주차별-최소-완료)를 따르세요. 못 읽은 부분의 주장은 근거로 쓰지 마세요.
 
 ## 처음엔 이것만
 
@@ -38,27 +38,27 @@ NN/g의 “10 Usability Heuristics for User Interface Design”은 쉬움 수준
 
 ## 생각하는 방식 배우기
 
-대니얼 카너먼의 『Thinking, Fast and Slow』(영어 원서)는 어려움 수준의 선택 심화입니다. 두 시스템, 인지적 편안함, WYSIATI, 앵커링, 계획 오류를 다룬 부분만 읽으면 됩니다. 두 사고 과정의 구분은 본문의 참고문헌에서 확인할 수 있습니다.<sup>[2](week-1.md#주-2)</sup> 점화는 이 수업에서 다루지 않습니다.
+카너먼을 더 읽고 싶다면 [첫 판단을 돌아본 뒤](week-1.md#무슨-뜻으로-쉽다고-했을까) 1장의 ‘Two Systems’와 ‘Useful Fictions’를 짝지어 읽으세요(선택, 약 10분). 처음에 본 것과 나중에 따져 본 것이 어떻게 달랐나요?<sup>[8](week-1.md#주-8)</sup> 인지적 편안함, WYSIATI, 앵커링, 계획 오류도 선택 심화입니다. 점화는 다루지 않습니다.
 
-Byron Reeves와 Clifford Nass의 『미디어 방정식』(The Media Equation)은 보통 수준의 선택 토론 재료입니다. 2주나 7주에 말투를 정할 때, 컴퓨터에 예의를 차리거나 성격을 부여하는 실험 사례 한두 개만 참고하세요. 필수가 아닙니다.
+『미디어 방정식』은 [2주차의 두 평가 창](curriculum.md#누가-묻고-있나요)과 [7주차의 평가 설계](curriculum.md#평가-요청을-어디에-붙일까)에 쓰는 선택 자료입니다. 예측을 먼저 쓴 뒤 2장 ‘Politeness’의 첫 실험을 읽어 보세요(약 5분). 어떤 조건을 바꿨나요?<sup>[2](#주-2-평가를-묻는-컴퓨터)</sup> 원서 없이도 두 활동을 할 수 있습니다.
 
-Richard E. Nisbett의 『생각의 지도』(The Geography of Thought)도 보통 수준의 선택 토론 재료입니다. 전체와 부분을 보는 방식의 차이를 다룬 부분만 참고하세요. 문화 안의 차이도 크고 개인에게 그대로 적용할 수 없으니, 내 기준을 모두의 기준으로 착각하지 않는 데만 씁니다. 특정 주차의 필수가 아닙니다.
+『생각의 지도』는 [10주차 비평](curriculum.md#어느-단서가-남았나요) 뒤에 읽는 선택 자료입니다. 4장 ‘Perceiving the World’에서 사람들이 장면을 어떻게 설명했는지 보세요(약 5분).<sup>[4](#주-4-맥락과-회상)</sup>
 
 ## 핵심 책 네 권
 
 각 주차에 맞는 부분만 골라 읽으세요. 네 권을 순서대로 다 읽는 과제가 아닙니다.
 
-롭 피츠패트릭의 『엄마 테스트』(The Mom Test)는 쉬움 수준으로 3–4주에 읽습니다. 3주는 나쁜 데이터를 피하기와 중요한 질문 묻기(원서 목차의 Avoiding Bad Data, Asking Important Questions), 4주는 약속과 진전, 대화 상대 찾기(Commitment and Advancement, Finding Conversations)를 다룬 부분입니다.
+『엄마 테스트』는 3주차에 ‘Avoiding bad data’와 ‘Asking important questions’를 읽습니다(약 45분). [주문 문의](curriculum.md#질문-뒤에-숨은-질문)에 답할 때 어떤 대답이 내 계획을 바꿀지 생각하세요.<sup>[3](#주-3-인터뷰)</sup> 책을 구하지 못하면 [확장 모듈 3](modules.md#확장-모듈-3-ai-시대에-사람과-증거를-다루기)을 읽고 면접 일화와 주문 자료까지 마칩니다. 4주차는 약속과 진전, 대화 상대 찾기(Commitment and advancement, Finding conversations)입니다.
 
 테레사 토레스의 『Continuous Discovery Habits』(영어 원서)는 보통 수준이며 5·6·8주에 봅니다. 5주는 지속적 발견과 성과·산출물, 6주는 기회-솔루션 트리와 기회 우선순위, 8주는 아이디어가 아니라 가정을 시험하기를 다룬 부분입니다. 목차에서 이 주제들을 찾으세요.
 
-마티 케이건의 『인스파이어드』(Inspired)는 보통 수준의 선택 토론 재료입니다. 7주에 가치·사용성·실현 가능성·사업 타당성 위험을 다룬 부분만 참고하세요. 필수가 아닙니다.
+『인스파이어드』는 7주차 선택 토론용입니다. 2008년 초판을 읽는다면 ‘Great Products by Design’ 첫 항목을 보세요. [8주차 카드](curriculum.md#무엇부터-확인할까)의 네 가지 위험은 개정판을 설명한 저자 글에서 확인할 수 있습니다.<sup>[6](#주-6-제품-위험)</sup>
 
 에이프릴 던포드의 『Obviously Awesome』(영어 원서)은 보통 수준이며 9–10주에 읽습니다. 9주는 경쟁 대안과 고유 속성, 10주는 가치와 시장 범주를 다룬 부분입니다.
 
 ## 말과 약속 배우기
 
-Winograd와 Flores의 『Understanding Computers and Cognition』(영어 원서)은 어려움 수준이라 언어와 행동, 대화와 약속을 다룬 부분의 핵심 예시만 읽습니다. 7주차 필독입니다. 원서를 대체할 때는 용어집의 ‘말과 약속’과 약속 모듈의 커피 주문 장면을 읽으세요. 모듈의 이름 붙이기와 Suchman 비판 요약도 그대로 읽습니다.
+Winograd와 Flores의 『Understanding Computers and Cognition』(영어 원서)은 어려움 수준이라 언어와 행동, 대화와 약속을 다룬 부분의 핵심 예시만 읽습니다. 7주차 필독입니다. 5.4절 그림 5.1에서 [수락을 표시할 때](curriculum.md#누가-맡았나요) 필요한 사건을 찾아보세요.<sup>[8](#주-8-요청과-약속)</sup> 원서를 대체할 때는 용어집의 ‘말과 약속’과 약속 모듈의 커피 주문 장면을 읽으세요. 모듈의 이름 붙이기와 Suchman 비판 요약도 그대로 읽습니다.
 
 Lucy Suchman의 [“Do Categories Have Politics? The language/action perspective reconsidered”](https://doi.org/10.1007/BF00749015)(Computer Supported Cooperative Work, 1994, 영어 논문)는 어려움 수준의 선택 심화입니다. 7주에는 [modules.md의 Suchman 요약](modules.md#핵심-모듈-말은-약속을-만듭니다)만 읽어도 됩니다. 본문을 열 수 없으면 그 요약으로 진행하세요.
 
@@ -110,7 +110,7 @@ Gibson의 『The Ecological Approach to Visual Perception』은 어려움 수준
 
 Dan Maccarone의 [“Human-led is a losing brand”](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8)(저자 원문, 영어 글)는 1주차 필수 읽을거리로, 준비 시간 중 20분을 배정합니다. 필수는 마쳐야 1주차 연습을 시작합니다. 이 글만 원문이 열리지 않거나 영어가 부담될 때 [README의 ‘왜 지금 이런 스터디인가’](README.md#왜-지금-이런-스터디인가)와 [모듈 1](modules.md#1-매끄러운-답을-바로-믿지-않기)을 지정된 대체로 삼을 수 있습니다. 대체를 모두 마치고 못 읽은 원문과 이유를 기록하세요. 커리큘럼 1주차도 그대로 마쳐야 합니다.
 
-NN/g의 “10 Usability Heuristics for User Interface Design”(영어 글, 2주)은 쉬움 수준이고 훑는 데 약 10분 걸립니다. 화면에서 빠진 안내와 반응을 빠르게 점검할 수 있습니다. https://www.nngroup.com/articles/ten-usability-heuristics/
+2주차에는 [NN/g의 영어 글](https://www.nngroup.com/articles/ten-usability-heuristics/)에서 열 가지 항목을 훑어보세요(약 10분). [메모 목록](curriculum.md#목록에-남길-단서)을 고른다면 6번에서 잠깐 멈추세요. 목록에 보이지 않아 따로 기억해야 하는 정보가 있나요?<sup>[1](#주-1-사용성-점검)</sup>
 
 Teresa Torres의 “CG Talk: The What & Why of Continuous Discovery”(영상, 5주 선택)는 보통 수준이며 전체 약 30분입니다. 필요한 부분만 15분쯤 보세요. https://www.youtube.com/watch?v=O950bQ2rUAo
 
@@ -125,3 +125,45 @@ April Dunford 인터뷰 “Why Great Products Get Ignored”(영상, 9주 선택
 현대카드 DIVE의 “1강. Sales vs Marketing vs Branding — 정태영”(영상, 10주 선택)은 보통 수준이고 전체 약 30분입니다. 필요한 부분만 15분쯤 보세요. 브랜드 페르소나, 곧 성격과 말투를 한결같이 지키는 법을 참고할 수 있습니다. https://www.youtube.com/watch?v=S6J8texGR0U
 
 브런치의 “기획자/PO/PM을 위한 자료, 이거면 됩니다”(글)는 쉬움 수준이며 훑는 데 15분 걸립니다. 공부가 끝난 뒤 더 찾을 자료를 어디서 시작할지 정할 수 있습니다. https://brunch.co.kr/@dldydwo815/10
+
+[5주차에 가정을 찾는 법](curriculum.md#인터뷰에서-선택으로)과 [9주차 대안 비교](curriculum.md#지난-회의에서-쓴-방법)는 아래 저자 글도 참고했습니다. 글은 선택이며 지정 독서와 대체 범위는 그대로입니다.
+
+## 실습에 쓴 자료
+
+책은 출판사나 저자 안내에서 구입처를 확인하거나 도서관에서 제목과 저자로 찾으세요. 아래 링크 중 서지 안내는 전문을 제공하지 않을 수 있습니다. 열람할 수 있어도 복제와 배포에 관한 조건은 별도로 확인하세요. 모임에는 교안과 링크를 공유하세요.
+
+### 주 1 사용성 점검
+
+Jakob Nielsen (1994-04-24, 2024-01-30 검토). [10 Usability Heuristics for User Interface Design](https://www.nngroup.com/articles/ten-usability-heuristics/#toc-6-recognition-rather-than-recall-6). Nielsen Norman Group, 도입부와 6번 ‘Recognition Rather than Recall’. 화면에 무엇을 드러낼지 살피는 실무 지침입니다.
+
+### 주 2 평가를 묻는 컴퓨터
+
+Byron Reeves & Clifford Nass (1996). [The Media Equation: How People Treat Computers, Television, and New Media Like Real People and Places](https://web.stanford.edu/group/cslipublications/cslipublications/site/1575860538.shtml). 영어판, CSLI Publications / Cambridge University Press. 2장 ‘Politeness’, 22–23쪽 ‘Observing Polite Interactions with Computers’의 첫 실험 설계, 23–24쪽 ‘People Are Polite to Computers, Too’의 예상과 결과, 24쪽의 기기 위치 논의. 24–25쪽의 종이 설문과 음성 비교는 별도 실험입니다.
+
+### 주 3 인터뷰
+
+Rob Fitzpatrick (2013-08-01). [The Mom Test: How to Talk to Customers and Learn If Your Business Is a Good Idea When Everybody Is Lying to You](https://www.momtestbook.com/). 영어판 v1.0, foundercentric.com. 2장 ‘Avoiding bad data’(23–40쪽) 중 23쪽과 ‘Anchor fluff’ 28–29쪽, 3장 ‘Asking important questions’(41–55쪽) 중 도입부 41쪽. 대화 원칙을 정리한 1장 13쪽은 참고용입니다. 한국어판과 다른 판본은 장 주제로 찾으세요. 이 책은 저자의 실무 조언입니다.
+
+### 주 4 맥락과 회상
+
+Richard E. Nisbett (2003). *The Geography of Thought: How Asians and Westerners Think Differently… and Why*. Free Press, 4장 ‘Perceiving the World’, Masuda와 진행한 연구를 소개하는 대목. [출판사의 2004년판 안내](https://www.simonandschuster.com/books/The-Geography-of-Thought/Richard-Nisbett/9780743255356). 본문 수치는 다음 논문을 따릅니다.
+
+Takahiko Masuda & Richard E. Nisbett (2001). [Attending Holistically Versus Analytically: Comparing the Context Sensitivity of Japanese and Americans](https://pubmed.ncbi.nlm.nih.gov/11708567/). *Journal of Personality and Social Psychology*, 81(5), 922–934. 연구 1의 참가자와 회상 절차는 924–925쪽, 범주별 비교는 927쪽 ‘Attention to field’와 929쪽 표 2의 ‘Background’, ‘Focal fish’ 행입니다.
+
+### 주 5 가정 찾기
+
+Teresa Torres (2023-08-02). [Everyone Can Do Continuous Discovery—Even You! Here’s How](https://www.producttalk.org/getting-started-with-discovery/). *Product Talk*, 강연록 ‘What Is Discovery? A Quick Overview’의 정의와 ‘Scenario 1: The Feature Factory’에서 해법의 사용 과정을 따라가며 가정을 찾는 대목. 저자의 실무 제안입니다.
+
+### 주 6 제품 위험
+
+Marty Cagan (2008). *Inspired: How to Create Products Customers Love*. SVPG Press, 초판, ISBN 978-0-9816904-0-7. 확인한 전자 문서에는 인쇄 쪽 번호가 없습니다. ‘Great Products by Design’의 첫 항목은 가치·사용성·실현 가능성을 꼽습니다. 같은 저자의 [The Four Big Risks](https://www.svpg.com/four-big-risks/)(2017-12-04, Silicon Valley Product Group) 도입부와 첫 목록은 개정판에서 사업 타당성을 따로 다룬 이유와 네 가지 위험을 설명합니다. 수업에서는 이 구분을 시험 순서를 고르는 데 씁니다.
+
+### 주 7 대안과 가치
+
+April Dunford, [Positioning and Competition](https://www.aprildunford.com/post/positioning-and-competition)(2020-12-28), ‘Positioning Against Competitors vs. Competitive Alternatives’와 ‘Not Every Competitor is an Alternative’. 같은 저자의 [A Quickstart Guide to Positioning](https://www.aprildunford.com/post/a-quickstart-guide-to-positioning)(2021-03-15), ‘Each Component Depends on the Others’와 ‘A Customer-Centric Methodology’. 두 글 모두 저자 사이트의 실무 안내입니다.
+
+### 주 8 요청과 약속
+
+Terry Winograd & Fernando Flores (1986). [Understanding Computers and Cognition: A New Foundation for Design](https://books.google.com/books/about/Understanding_Computers_and_Cognition.html?id=2sRC8vcDYNEC). Ablex Publishing Corporation. 5.4절 ‘Recurrence and formalization’, 64–65쪽, 그림 5.1과 바로 아래 문단.
+
+Terry Winograd (1987, 학술지 지면 표기 1987–1988). [A Language/Action Perspective on the Design of Cooperative Work](https://doi.org/10.1207/s15327051hci0301_2). *Human–Computer Interaction*, 3(1), 3–30. 3.2절 ‘Conversations for Action’, 7–8쪽, 그림 1과 아래 첫 문단. 같은 대화 모형을 다룹니다. 화면의 상태와 로그 예시는 수업에서 정했습니다.

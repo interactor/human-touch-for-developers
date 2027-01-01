@@ -120,7 +120,11 @@
 
 동료가 웃습니다. 당신도 대답이 금방 떠올랐나요? 아니면 전철 한 정거장을 다 가도록 답을 못 썼나요?
 
-판단을 연구하는 한 가지 관점에서는 저절로 답이 떠오르는 과정과 주의를 기울여 차근차근 따져 보는 과정을 구분합니다. 앞쪽을 System 1, 뒤쪽을 System 2라고 부릅니다.<sup>[2](#주-2)</sup> 이 구분을 빌려 어젯밤으로 돌아가 봅시다. 저는 ‘두 건 다 남잖아’까지는 바로 떠올랐습니다. 화요일 걸 열려면 수요일을 눌러야 한다는 건, 제 손가락으로 두 화면을 번갈아 짚어 보다가 알았습니다. 당신은 어디에서 멈췄나요?
+판단을 연구하는 한 가지 관점에서는 저절로 답이 떠오르는 과정과 주의를 기울여 차근차근 따져 보는 과정을 구분합니다. 앞쪽을 System 1, 뒤쪽을 System 2라고 부릅니다.<sup>[2](#주-2)</sup> 카너먼은 두 과정을 이야기 속 인물처럼 그립니다. 뇌에서 각자 자리를 차지하는 두 부위를 가리키는 말은 아닙니다.<sup>[8](#주-8)</sup>
+
+이 구분을 빌려 어젯밤으로 돌아가 봅시다. 저는 ‘두 건 다 남잖아’까지는 바로 떠올랐습니다. 화요일 걸 열려면 수요일을 눌러야 한다는 건, 제 손가락으로 두 화면을 번갈아 짚어 보다가 알았습니다. 당신은 어디에서 멈췄나요?
+
+금방 골라도 두 날짜를 다 봤을 수 있고, 오래 고민해도 피아노만 보고 있었을 수 있어요. 답을 내기까지 걸린 시간만으로 그 선택에 무슨 편향이 있었다고 말할 수 있을까요? 처음 쓴 한 줄에서 눈에 먼저 들어온 단서에 밑줄을 긋고, 같은 칸에 ‘___을 보게 되면 다시 고르겠다’고 이어 보세요.
 
 그런데 제가 동료에게 “설명도 쉬워서 믿었어”라고 말하면 ‘쉽다’는 또 다른 뜻이 됩니다. 글자가 눈에 잘 들어왔다는 걸까요? 읽자마자 뜻을 알았다는 걸까요? 마침 제가 고른 쪽에 유리한 설명이었다는 걸까요?
 
@@ -233,5 +237,9 @@ John Sweller, Jeroen J. G. van Merriënboer & Fred Paas (2019). [Cognitive Archi
 ### 주 7
 
 Aïmen Khacharem, Khaled Trabelsi, Florian A. Engel, Billy Sperlich & Slava Kalyuga (2020). [The Effects of Temporal Contiguity and Expertise on Acquisition of Tactical Movements](https://doi.org/10.3389/fpsyg.2020.00413). *Frontiers in Psychology*, 11, 논문 413. ‘Materials and Methods’의 ‘Participants’, ‘Experimental Materials’와 ‘Procedure’, ‘Results’의 ‘Pictorial Recall Test’와 표 1의 ‘Pictorial recall’ 행에서 동시 제시(C)와 짧은 구간별 제시(AV+, VA+)를 비교했습니다. 한 번만 보여 준 조건의 한계는 ‘Discussion’의 첫 번째 제한점에 나옵니다.
+
+### 주 8
+
+Daniel Kahneman (2011). [Thinking, Fast and Slow](https://us.macmillan.com/books/9780374275631/thinkingfastandslow/). 영어 초판, Farrar, Straus and Giroux. 1장 ‘The Characters of the Story’의 ‘Two Systems’와 ‘Plot Synopsis’에서 자동으로 떠오르는 인상과 주의를 들여 검토하는 일을, ‘Useful Fictions’에서 이 비유의 한계를 설명합니다. 확인한 전자 문서에는 인쇄 쪽 번호가 없습니다. 메모를 고르는 일은 이 수업의 응용입니다.
 
 </details>

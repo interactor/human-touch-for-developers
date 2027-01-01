@@ -50,7 +50,7 @@ In week 12, allow 10 minutes for review, 60 for up to three talks with feedback,
 Use a product you know. If you cannot change it, change something you control, such as the checklist you use when handing work over. Keep simulations on paper. A change affecting other people, payments or messages needs prior approval, notice, a stop rule and a way back. Keep personal details, credentials and private figures out of shared notes.
 
 1. Read the short lesson under the week heading and the named source sections. In week 3 also read the [interview story](#first-ten-minutes) and customer brief before rehearsal. Keep the reply and commentary covered. No purchase is required. If a book is unavailable, a link fails or the language is a barrier, read the full **Substitute** for that source. This applies to Norman and the heuristics in week 2 and the Winograd and Flores examples in week 7 too. Record which source you replaced and why. Finish any remaining sections before practice. If stuck after reading, connect one underlined line to something you have seen.
-2. Close the text and do the **Prep** exercise from memory. To finish the week, complete **Weekly** too. Write down one change you’ll make, what you expect to happen and when you’ll check. Try any optional exercise that interests you. For the **Full** challenge, complete them all. Record how far you got before moving on.
+2. Close the text and do the **Prep** exercise from memory. To finish the week, complete **Weekly** too. Write down one change you’ll make, what you expect to happen and when you’ll check. The extra examples in weeks 1–10 fit the existing prompts. They add no time or completion requirements at any level. Try any optional exercise that interests you. For the **Full** challenge, complete them all. Record how far you got before moving on.
 3. Cover the feedback prompt until you have a draft. Ask a peer for a counterexample or try the prompt yourself the next day. Save both versions on the [weekly sheet](#weekly-sheet). Apply one small decision and start the next week by comparing the result with your prediction.
 
 The choice of a personal problem and short trials draws on Kim Chang-jun’s *야생 학습*. No additional reading is required.
@@ -69,6 +69,8 @@ Underline the action your API reply implies. If only one calendar is edited, ske
 - Weekly — The log says “10:02 order received. 10:04 store confirmation pending.” Use it to correct “Received means cooking.” Name a user, their alternative, the difference you expect and the behavior that would reveal it.
 - Feedback — Could the store still decline? Full — Mark facts versus choices and revise a time estimate using comparable past work.
 
+After choosing, underline the cue you noticed first. Add one detail that would change your mind to the same line. Kahneman uses two characters to describe spontaneous impressions and deliberate checks.<sup>[8](week-1.md#주-8)</sup> Neither the time you took nor one choice diagnoses a bias.
+
 ### Week 2
 
 A user may think Save publishes a draft. The screen teaches that belief through its labels and response. Read Norman, *The Design of Everyday Things*, on conceptual models, affordances, signifiers, feedback, mapping and slips versus mistakes. Skim [all ten usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/).
@@ -81,11 +83,29 @@ You edited one of two calendars. Both are visible and the only message is “Sav
 - Weekly — Redraw the screen and explain your choice. Feedback — What would a rushed person do?
 - Full — Classify the error, list three problems, reject one fix and ask a question that tests your guess.
 
+**Try this screen in place of your own.** Two notes say “Where do we exit?” One is dated Wednesday, one Tuesday. A stage assistant needs the note about the left door. Sketch one change. In your decision, name the visible cue, a possible error and the first note you expect them to open. What would change your mind?
+
+<details>
+<summary>Compare after sketching</summary>
+
+Try showing one detail from each note, “right door” and “left door.” If the assistant still opens both, ask about the last time they did this. Perhaps they needed to compare them. Nielsen’s sixth heuristic guides the design.<sup>[1](reading-list.md#주-1-사용성-점검)</sup> A tap alone does not measure mental load.
+
+</details>
+
+**Optional during comparison.** An AI helper just organized two notes. The same box appears immediately. A says “Note helper” and B says “Separate feedback tool.” Both ask “How satisfied are you with this result?” Choose 1 (very dissatisfied) through 5 (very satisfied), or skip. Predict higher ratings for A, B or neither. Write which cue you used before comparing with a partner.
+
+<details>
+<summary>Open after predicting</summary>
+
+In the first experiment reported by Reeves and Nass, 22 people took a computer lesson and a test. The computer praised its own teaching. Half answered the same evaluation questions on that computer, half on another across the room. The first group rated it more favorably on 20 of 22 attributes.<sup>[2](reading-list.md#주-2-평가를-묻는-컴퓨터)</sup> The authors interpreted this as politeness. The machine and location changed. A label alone is a new hypothesis for [week 7](#week-7). Ratings do not tell us who learned more.
+
+</details>
+
 ### Week 3
 
 Praise costs little. A recent workaround leaves details you can check. Read Fitzpatrick, *The Mom Test*, “Avoiding Bad Data” and “Asking Important Questions.”
 
-**Substitute.** Ask about the person's life, ask about specific past actions and leave room to listen. “Would you use this?” invites politeness. “Walk me through yesterday's lunch order” can reveal a queue, an abandoned order or no problem at all. Simulated replies only rehearse questions.
+**Substitute.** Fitzpatrick recommends asking about a specific past event and making room to listen. Choose a question whose answer could alter your plan.<sup>[3](reading-list.md#주-3-인터뷰)</sup> This is practical advice. Simulated replies only rehearse questions.
 
 After the customer replies, circle the verb that changes the ranking of your motives. Next week cover your interpretation and reread the words.
 
@@ -97,7 +117,7 @@ After the customer replies, circle the verb that changes the ranking of your mot
 
 [The interview excerpt](https://x.com/a16z/status/2137632495080444104) is optional. The following customer case and reply are fictional.
 
-**Write first.** A customer asks a fictional ordering service, “Do you integrate with delivery platforms?” Your notes confirm automatic order imports from Platform A. They say nothing about cancellations or other platforms. Cover the reply and commentary. Within the ten-minute rehearsal, answer directly, flag unknowns, list at least three distinct possible motives and ask one neutral question about a recent event.
+**Write first.** A customer asks a fictional ordering service, “Do you integrate with delivery platforms?” Your notes confirm automatic order imports from Platform A. They say nothing about cancellations or other platforms. Cover the reply and commentary. Within the ten-minute rehearsal, answer directly, flag unknowns, list at least three distinct possible motives and write your own question. What would “Yes” to “Would you use the integration?” leave unknown? Keep the interviewer fixed. Rewrite your question to invite a recent sequence of actions without suggesting a problem. Work alone on paper or draft separately before one reader reveals the reply.
 
 <details>
 <summary>Read the customer’s reply after drafting</summary>
@@ -109,7 +129,7 @@ After the customer replies, circle the verb that changes the ranking of your mot
 <details>
 <summary>Compare after updating your hypotheses</summary>
 
-**Compare.** “We automatically import orders from A. I need to check cancellation updates and support for other platforms.” Possible motives include avoiding retyping, catching cancellations and reconciling sales across channels. “Walk me through the last delivery order you handled. What happened after it came in?” leaves all three open. Move missed cancellations ahead of retyping given the wasted meal. Ask when each screen changed before concluding that sync is unavailable.
+**Compare.** “We automatically import orders from A. I need to check cancellation updates and support for other platforms.” Possible motives include avoiding retyping, catching cancellations and reconciling sales across channels. “Walk me through the last delivery order you handled. What happened after it came in?” leaves all three open. Move missed cancellations ahead of retyping given the wasted meal. Ask when each screen changed before concluding that sync is unavailable. If both screens showed the cancellation but the cook used a paper ticket, what would you reconsider?
 
 </details>
 
@@ -146,6 +166,15 @@ Yesterday, two taps and a three-minute wait. Today, one tap and eight minutes. W
 - Prep — Write one observable outcome. Weekly — List three things to skip, a guardrail and ordinary, edge and failure cases.
 - Feedback — Could your number rise while service gets worse? Full — Justify each exclusion and specify when to explore more options or narrow them.
 
+For your outcome sentence, revisit the fictional [week 3 reply](#the-question-behind-the-question) after drafting it. Suppose a cancelled order turns gray. Who must see it, and when? Torres suggests walking through use to uncover assumptions.<sup>[5](reading-list.md#주-5-가정-찾기)</sup> Write what would make you drop this idea.
+
+<details>
+<summary>Compare after writing</summary>
+
+I want fewer repeat meals after cancellation. If the cook reaches only for a paper ticket, I would reconsider changing the screen. That action is still unobserved. Check your prediction against evidence on the week 8 card.
+
+</details>
+
 ### Week 6
 
 A problem tree connects an outcome to obstacles and then to possible fixes. Read Torres on opportunity solution trees and prioritizing opportunities.
@@ -168,13 +197,31 @@ Cover the log after 08:44. Circle who can check the claim. Bring the point where
 - Prep — Map one promise, deadline, failure signal and recovery message. Weekly — Use the 08:44 log in the [paper lesson](#paper-lesson) to mark when automation stops. Finalize just one map with the responsible party and who can accept the result.
 - Feedback — Who can reopen a wrong delivery? Full — Revise the draft, compare three alternatives, classify eight events, trace refusal and cancellation, show delegation and front/back work, then note a limitation and assess your choice.
 
-Optional during the log exercise, inspired by Reeves and Nass’s *The Media Equation*. On identical paper slips vary only “Payment is probably complete” versus “Payment is definitely complete.” Predict which wording might lead someone to skip checking. Give a consenting partner one random slip. Ask “Would you trust this? What would you check?” Note the first line they point to or that they skipped checking. Alone, draw one and trace your own check. Record the prediction and observation on the same map. Whether certainty discourages checking is a classroom hypothesis. One choice cannot establish an effect.
+**Use the same map.** If a shared note says “Please return the key by five,” and the log says “Sent, then opened,” what status can you show? Write the next event that would justify “Accepted.”
+
+<details>
+<summary>Compare after writing an event</summary>
+
+A recipient can accept, decline or propose different terms.<sup>[8](reading-list.md#주-8-요청과-약속)</sup> I would show “Read” until the recipient agrees to this request and deadline. “I can do six” leaves five unsettled. A friendly automatic reply cannot make that commitment for them. Return to the order map.
+
+</details>
+
+**Optional during the log exercise. Pick one of the two trials.** For the [week 2 feedback box](#week-2), predict a rating difference or none. Name an action and a result that would reverse your choice. On paper, the original says “Return chairs Thursday, keys Friday.” The helper shows “Thursday — keys, Friday — chairs.” Say “Mark Friday’s actual task. You may edit the list.” Show the box only after the task. Keep everything except the sender label fixed. Explain the fictional labels and allow skipping. Randomly give each willing reader one version, or draw one alone and mark it simulated. Record first mark, error correction, final accuracy and rating or skip separately. Compare ratings by label, keeping skips separate.
+
+<details>
+<summary>Compare after recording</summary>
+
+A fictional reader left chairs on Friday and gave five stars. I would still require human review before updating a calendar. The label appeared too late to explain performance. Repeated ties would challenge my prediction of higher helper ratings. One run cannot establish an effect. In use, identify the real recipient of feedback.
+
+</details>
+
+**Alternative tone trial.** On identical paper slips vary only “Payment is probably complete” versus “Payment is definitely complete.” Predict which wording might lead someone to skip checking. Give a consenting partner one random slip. Ask “What would you do next? Show me on paper.” Note the first line they point to or that they skipped checking. Alone, draw one and trace your own check. Record the prediction and observation on the same map. Whether certainty discourages checking is a classroom hypothesis. One choice cannot establish an effect.
 
 ### Week 8
 
 Test the assumption that would overturn the choice. Read Torres on testing assumptions.
 
-**Substitute.** Following a paper checkout shows whether someone can use it. It cannot establish willingness to buy. Separate desire, usability, feasibility and business viability. Decide in advance what would stop the trial.
+**Substitute.** Following a paper checkout shows whether someone can use it. It cannot establish willingness to buy. Separate desire, usability, feasibility and business viability.<sup>[6](reading-list.md#주-6-제품-위험)</sup> Decide in advance what would stop the trial.
 
 Predict which lookup card allows a retry before revealing it. Strike any unsupported promise from next week’s introduction.
 
@@ -182,9 +229,18 @@ Predict which lookup card allows a retry before revealing it. Strike any unsuppo
 - Weekly — Add a stop rule and guardrail. Replay the fictional log with cards A–C in the [paper lesson](#paper-lesson), record recovery and schedule a separate test. Mark it pending until results arrive. No live trial is required.
 - Feedback — Would one duplicate force a stop? Full — Run the separate safe test, record the decision at the week 9 review, add failures to the case set and state what you misjudged.
 
+For the gray order example, pick one assumption that could end the plan and the cheapest check. Write your stop rule before comparing.
+
+<details>
+<summary>Compare after choosing</summary>
+
+I would compare fictional timestamps first. If a cancellation sent at 12:01 arrives at 12:03 after cooking started at 12:02, investigate delays before testing color. This rehearsal leaves real outcomes pending.
+
+</details>
+
 ### Week 9
 
-Compare with what people would do without you, including doing nothing. Read Dunford, *Obviously Awesome*, on competitive alternatives and unique attributes.
+Compare with what people would do without you, including doing nothing.<sup>[7](reading-list.md#주-7-대안과-가치)</sup> Read Dunford, *Obviously Awesome*, on competitive alternatives and unique attributes.
 
 **Substitute.** A pickup slot might help a worker on a short break but add work for staff. A shared link can introduce someone who never signs up. Ask where they first heard about you, then separately whether they joined. Look for earlier encounters that disprove the proposed first contact.
 
@@ -193,6 +249,15 @@ A friend sends a link on Monday. The reader signs up via search on Wednesday. Wh
 - Prep — List three alternatives including the current method and draft one sentence.
 - Weekly — Review week 8. If stopped, change the offer. Write alternative → distinctive feature → supported benefit → audience and exclusions → category → sentence. Add who pays the cost, an access barrier, its owner and how to check first contact.
 - Feedback — Did you count sign-ups as evidence of first contact? Full — Show edits, rejected category and audience, gaps, next check, recall cue, distinctive element, pricing, payer's reason and contrary channel evidence.
+
+For your one sentence, consider what someone might use instead, alone or with a teammate. Ask a customer “How did you find your earlier questions in the last meeting?” Allow for no such occasion. Fictional reply — “I got too many chat matches and asked again.” Write who benefits from what difference over that alternative.<sup>[7](reading-list.md#주-7-대안과-가치)</sup>
+
+<details>
+<summary>Compare after drafting</summary>
+
+A weekly meeting host could find deferred questions by meeting date without interrupting a colleague. I would revise that claim if the host cannot recall the date. Asking again might already work well.
+
+</details>
 
 #### Practice grading before week 10
 
@@ -228,6 +293,15 @@ Contrast your favorite line with the action you predicted. Take one claim you co
 - Prep — Give three reasons each for liking one interaction and disliking another. List differences before choosing.
 - Weekly — On a fake screen use “Payment declined. No order exists. Check your card before retrying.” Move only the last sentence to the front for B. Keep buttons identical. Predict each first action in writing. Alone, mark both unobserved and rehearse tomorrow. With volunteers, give each consenting reader just one version at random. Observe the first tap for 30 seconds before asking why. Record no tap if watched throughout, unobserved if missed. A stated intention or your next-day guess is practice only.
 - Feedback — Would repeated declines reverse your choice? Submit a critique, a conflicting touchpoint and a decision with a counterexample. Full — Observe both versions with different readers, explain misses, rewrite, give three judgments with a before/after example, repair a promise and revisit pauses and exclusion.
+
+Before observing, predict which cue will matter and what action would surprise you. Revisit this line during critique. Only after the 30 seconds, ask “What did you notice first?” Keep the tap and the explanation separate. Alone, leave the other person’s response unknown.
+
+<details>
+<summary>After writing, compare what the study measured</summary>
+
+In a recall task, 36 US participants at Michigan and 41 Japanese participants at Kyoto described underwater scenes. The groups averaged 20.11 and 30.88 background references respectively. The difference for focal fish was not statistically significant.<sup>[4](reading-list.md#주-4-맥락과-회상)</sup> The researchers counted descriptions. Do not infer gaze or a person’s next tap from nationality. Past experience with duplicate orders might matter. Ask what happened last time.
+
+</details>
 
 #### Keep a taste note
 
