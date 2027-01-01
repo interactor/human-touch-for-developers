@@ -9,9 +9,9 @@ Set your own criteria first. This fictional model follows one person, question a
 <details>
 <summary>선택 · Python 3로 실행하기 / Optional Python 3 check</summary>
 
-코드만 복사해 Python 3에서 실행하세요. 같은 본인이 상태만 조회할 수 있다고 가정합니다. 허용 여부와 만료 여부는 시험 입력입니다. 실패가 확정되면 그 번호는 닫고 새 선택을 기다립니다. 실제 인증, 동시 실행, 기기의 삭제나 접근성을 시험하지 않습니다.
+코드만 복사해 Python 3에서 실행하세요. 같은 본인이 상태만 조회할 수 있다고 가정합니다. 허용 여부와 만료 여부는 시험 입력입니다. 실패가 확정되면 그 번호는 닫습니다. 다시 보내려면 새 결정과 새 번호가 필요합니다. 이미 쓴 번호로 같은 요청이 오면 상태만 돌려줍니다. 이 모형에서는 본인이 언제든 표시를 중단할 수 있다고 가정합니다. 실제 인증, 동시 실행, 기기의 삭제나 접근성을 시험하지 않습니다.
 
-Run the code alone with Python 3. Assume the same person can still check status without seeing content. Permission and expiry are test inputs. A confirmed failure closes that ID. A new attempt requires a fresh decision and ID. This does not test authentication, concurrent calls, actual removal from a device or accessibility.
+Run the code alone with Python 3. Assume the same person can still check status without seeing content. Permission and expiry are test inputs. A confirmed failure closes that ID. A new attempt requires a fresh decision and ID. Repeating the same request under an existing ID only returns its state. The model assumes the same person can always stop the display. This does not test authentication, concurrent calls, actual removal from a device or accessibility.
 
 ```python
 note = ("reader", "question", 2, "room A")

@@ -12,9 +12,9 @@ for file in ("SKILL.md", "NOTES.md"):
 (target / "scripts").mkdir()
 shutil.copyfile(coach / "scripts/notes.py", target / "scripts/notes.py")
 
-index = (coach / "INDEX.md").read_text()
+index = (coach / "INDEX.md").read_text(encoding="utf-8")
 index = index.replace("](../../", "](course/").replace("](../", "](course/skills/")
-(target / "INDEX.md").write_text(index.replace("/SKILL.md", "/guide.md"))
+(target / "INDEX.md").write_text(index.replace("/SKILL.md", "/guide.md"), encoding="utf-8")
 
 lessons = [
     "README.md", "LICENSE.md", "CONTRIBUTING.md", "curriculum.md", "english.md",
@@ -28,7 +28,7 @@ for name in (
 ):
     lessons.append(f"skills/{name}/SKILL.md")
 for file in lessons:
-    text = (repo / file).read_text().replace("/SKILL.md", "/guide.md")
+    text = (repo / file).read_text(encoding="utf-8").replace("/SKILL.md", "/guide.md")
     if file == "skills/README.md":
         text = text.replace("skills/human-touch-coach/guide.md", "human-touch-coach/SKILL.md")
         text = text.replace("](human-touch-coach/guide.md)", "](../../SKILL.md)")
@@ -37,4 +37,4 @@ for file in lessons:
         text = text.replace("](skills/human-touch-coach/guide.md)", "](../SKILL.md)")
     dest = target / "course" / file.replace("/SKILL.md", "/guide.md")
     dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_text(text)
+    dest.write_text(text, encoding="utf-8")
