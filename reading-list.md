@@ -132,7 +132,15 @@ April Dunford 인터뷰 “Why Great Products Get Ignored”(영상, 9주 선택
 
 책은 출판사나 저자 안내에서 구입처를 확인하거나 도서관에서 제목과 저자로 찾으세요. 아래 링크 중 서지 안내는 전문을 제공하지 않을 수 있습니다. 열람할 수 있어도 복제와 배포에 관한 조건은 별도로 확인하세요. 모임에는 교안과 링크를 공유하세요.
 
+본문의 ‘교안 번역’은 이 교안을 위해 영문에서 직접 옮긴 말입니다. 짧은 인용은 앞뒤 맥락을 찾아가는 길잡이입니다. 필독과 대체 범위는 그대로입니다.
+
+### 서문 대담
+
+Ben Horowitz, Brian Halligan 진행 (2026-02-26). [Ben Horowitz On What Makes a Great Founder](https://sequoiacap.com/podcast/ben-horowitz-on-what-makes-a-great-founder/), *Long Strange Trip*, Sequoia Capital. 공식 대담록의 ‘Main conversation’에서 영업 책임자를 뽑는 면접관을 이야기하는 답변. [방송일과 회차 정보](https://podcasts.apple.com/ca/podcast/ben-horowitz-on-what-makes-a-great-founder/id1852309009?i=1000751724974). 고객 문의는 교안에서 만든 장면입니다.
+
 ### 주 1 사용성 점검
+
+Don Norman (2008). [Signifiers, not affordances](https://jnd.org/signifiers-not-affordances/). *Interactions*, 15(6), ACM. 저자 게시본에서 본문 중간의 ‘Signifiers, Not Affordances’ 소제목 바로 앞 문단은 단서를, 소제목 아래 첫 문단은 가능한 행동을 설명합니다.
 
 Jakob Nielsen (1994-04-24, 2024-01-30 검토). [10 Usability Heuristics for User Interface Design](https://www.nngroup.com/articles/ten-usability-heuristics/#toc-6-recognition-rather-than-recall-6). Nielsen Norman Group, 도입부와 6번 ‘Recognition Rather than Recall’. 화면에 무엇을 드러낼지 살피는 실무 지침입니다.
 
@@ -142,7 +150,7 @@ Byron Reeves & Clifford Nass (1996). [The Media Equation: How People Treat Compu
 
 ### 주 3 인터뷰
 
-Rob Fitzpatrick (2013-08-01). [The Mom Test: How to Talk to Customers and Learn If Your Business Is a Good Idea When Everybody Is Lying to You](https://www.momtestbook.com/). 영어판 v1.0, foundercentric.com. 2장 ‘Avoiding bad data’(23–40쪽) 중 23쪽과 ‘Anchor fluff’ 28–29쪽, 3장 ‘Asking important questions’(41–55쪽) 중 도입부 41쪽. 대화 원칙을 정리한 1장 13쪽은 참고용입니다. 한국어판과 다른 판본은 장 주제로 찾으세요. 이 책은 저자의 실무 조언입니다.
+Rob Fitzpatrick (2013-08-01). [The Mom Test: How to Talk to Customers and Learn If Your Business Is a Good Idea When Everybody Is Lying to You](https://www.momtestbook.com/). 영어판 v1.0, foundercentric.com. 2장 ‘Avoiding bad data’(23–40쪽) 중 23쪽과 ‘Anchor fluff’ 28–29쪽, 3장 ‘Asking important questions’(41–55쪽) 중 도입부 41쪽. 4주차에는 63쪽 ‘Commitment’ 항목에서 시간·평판·돈을 예로 든 대목을 씁니다. 대화 원칙을 정리한 1장 13쪽은 참고용입니다. 한국어판과 다른 판본은 장 주제로 찾으세요. 이 책은 저자의 실무 조언입니다.
 
 ### 주 4 맥락과 회상
 
@@ -154,16 +162,18 @@ Takahiko Masuda & Richard E. Nisbett (2001). [Attending Holistically Versus Anal
 
 Teresa Torres (2023-08-02). [Everyone Can Do Continuous Discovery—Even You! Here’s How](https://www.producttalk.org/getting-started-with-discovery/). *Product Talk*, 강연록 ‘What Is Discovery? A Quick Overview’의 정의와 ‘Scenario 1: The Feature Factory’에서 해법의 사용 과정을 따라가며 가정을 찾는 대목. 저자의 실무 제안입니다.
 
+Teresa Torres (2022-03-16). [Discovering Solutions: Quickly Determine Which Ideas Will Work (And Which Won’t)](https://www.producttalk.org/discovering-solutions/). *Product Talk*, 도입부 다섯째 문단. 인터뷰와 가정 검증의 역할을 나누는 실무 제안입니다.
+
 ### 주 6 제품 위험
 
 Marty Cagan (2008). *Inspired: How to Create Products Customers Love*. SVPG Press, 초판, ISBN 978-0-9816904-0-7. 확인한 전자 문서에는 인쇄 쪽 번호가 없습니다. ‘Great Products by Design’의 첫 항목은 가치·사용성·실현 가능성을 꼽습니다. 같은 저자의 [The Four Big Risks](https://www.svpg.com/four-big-risks/)(2017-12-04, Silicon Valley Product Group) 도입부와 첫 목록은 개정판에서 사업 타당성을 따로 다룬 이유와 네 가지 위험을 설명합니다. 수업에서는 이 구분을 시험 순서를 고르는 데 씁니다.
 
 ### 주 7 대안과 가치
 
-April Dunford, [Positioning and Competition](https://www.aprildunford.com/post/positioning-and-competition)(2020-12-28), ‘Positioning Against Competitors vs. Competitive Alternatives’와 ‘Not Every Competitor is an Alternative’. 같은 저자의 [A Quickstart Guide to Positioning](https://www.aprildunford.com/post/a-quickstart-guide-to-positioning)(2021-03-15), ‘Each Component Depends on the Others’와 ‘A Customer-Centric Methodology’. 두 글 모두 저자 사이트의 실무 안내입니다.
+April Dunford, [Positioning and Competition](https://www.aprildunford.com/post/positioning-and-competition)(2020-12-28), ‘Positioning Against Competitors vs. Competitive Alternatives’, ‘Status Quo Wins One Deal in Four’와 ‘Not Every Competitor is an Alternative’. 같은 저자의 [A Quickstart Guide to Positioning](https://www.aprildunford.com/post/a-quickstart-guide-to-positioning)(2021-03-15), ‘Each Component Depends on the Others’와 ‘A Customer-Centric Methodology’. 두 글 모두 저자 사이트의 실무 안내입니다.
 
 ### 주 8 요청과 약속
 
 Terry Winograd & Fernando Flores (1986). [Understanding Computers and Cognition: A New Foundation for Design](https://books.google.com/books/about/Understanding_Computers_and_Cognition.html?id=2sRC8vcDYNEC). Ablex Publishing Corporation. 5.4절 ‘Recurrence and formalization’, 64–65쪽, 그림 5.1과 바로 아래 문단.
 
-Terry Winograd (1987, 학술지 지면 표기 1987–1988). [A Language/Action Perspective on the Design of Cooperative Work](https://doi.org/10.1207/s15327051hci0301_2). *Human–Computer Interaction*, 3(1), 3–30. 3.2절 ‘Conversations for Action’, 7–8쪽, 그림 1과 아래 첫 문단. 같은 대화 모형을 다룹니다. 화면의 상태와 로그 예시는 수업에서 정했습니다.
+Terry Winograd (1987, 학술지 지면 표기 1987–1988). [A Language/Action Perspective on the Design of Cooperative Work](https://doi.org/10.1207/s15327051hci0301_2). *Human–Computer Interaction*, 3(1), 3–30. 3.2절 ‘Conversations for Action’, 7–8쪽, 그림 1과 아래 두 문단. 같은 대화 모형을 다룹니다. 화면의 상태와 로그 예시는 수업에서 정했습니다.

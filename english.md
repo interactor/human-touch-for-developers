@@ -27,6 +27,12 @@ The customer says, “Yesterday, every time an event changed, I had to open both
 
 Could a simple “yes” lead the customer to expect automatic syncing? Does your question assume you know which calendar they edited first? Add any limits you left out and remove assumptions from your question.
 
+Horowitz is describing sales candidates in an interview.
+
+> “They’re gonna try and figure out why they’re being asked that question.” — [Ben Horowitz (2026)](reading-list.md#서문-대담), [Ben Horowitz On What Makes a Great Founder](https://sequoiacap.com/podcast/ben-horowitz-on-what-makes-a-great-founder/), Main conversation, hiring a head of sales
+
+The customer mentioned editing two calendars. Who supplied the idea of automatic syncing?
+
 </details>
 
 Continue to [week 1 and the reading rules](#weekly-route) or try the [45-minute paper lesson](#paper-lesson).
@@ -71,6 +77,25 @@ Underline the action your API reply implies. If only one calendar is edited, ske
 
 After choosing, underline the cue you noticed first. Add one detail that would change your mind to the same line. Kahneman uses two characters to describe spontaneous impressions and deliberate checks.<sup>[8](week-1.md#주-8)</sup> Neither the time you took nor one choice diagnoses a bias.
 
+<details>
+<summary>Compare after your first decision</summary>
+
+Maccarone sums up the conclusion his client reached about paying for help with AI output.
+
+> “He was paying for my judgment.” — [Dan Maccarone (2026)](week-1.md#주-1), [Human-led is a losing brand](https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8), opening client story
+
+Which part of your reply would you trust a colleague to decide? Kahneman gives the first impression a specific role.
+
+> “System 1 continuously generates suggestions for System 2” — [Daniel Kahneman (2011)](week-1.md#주-8), [Thinking, Fast and Slow](https://us.macmillan.com/books/9780374275631/thinkingfastandslow/), 1st ed., ch. 1, Plot Synopsis, ¶1
+
+What did you accept without checking? When discussing limits on how much we can hold in working memory and for how long, the authors of a review add a condition.
+
+> “these limits effectively applied only to novel, not familiar information” — [Sweller et al. (2019)](week-1.md#주-6), [Cognitive Architecture and Instructional Design: 20 Years Later](https://link.springer.com/article/10.1007/s10648-019-09465-5), Human Cognitive Architecture Used in 1998, ¶2
+
+Would a date on a rehearsal note mean as much to a new assistant as to someone who was there?
+
+</details>
+
 ### Week 2
 
 A user may think Save publishes a draft. The screen teaches that belief through its labels and response. Read Norman, *The Design of Everyday Things*, on conceptual models, affordances, signifiers, feedback, mapping and slips versus mistakes. Skim [all ten usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/).
@@ -78,6 +103,17 @@ A user may think Save publishes a draft. The screen teaches that belief through 
 **Substitute.** A door allows pushing. A plate suggests where to push. The plate on the wrong side suggests the wrong action. A light can confirm release. A switch beside the door it controls makes the relationship visible. Pressing the wrong switch despite knowing which one works is a slip. Believing the wrong switch controls the door is a mistake. Check visible status, familiar language, undo, consistency, error prevention, visible choices, shortcuts, clutter, recovery and help.
 
 You edited one of two calendars. Both are visible and the only message is “Saved.” Change one cue. Tomorrow point to the calendar you think changed. Turn any uncertainty into an interview question.
+
+<details>
+<summary>Compare after changing a cue</summary>
+
+How far beyond the label did you look? Norman gives the term a broad meaning.
+
+> “I call any physically perceivable cue a signifier” — [Don Norman (2008)](reading-list.md#주-1-사용성-점검), [Signifiers, not affordances](https://jnd.org/signifiers-not-affordances/), definition before the Signifiers, Not Affordances subheading
+
+Would a teammate’s picture beside “Saved” suggest the draft had been shared?
+
+</details>
 
 - Prep — Sketch one mistaken belief and one pause to remove or keep.
 - Weekly — Redraw the screen and explain your choice. Feedback — What would a rushed person do?
@@ -88,7 +124,11 @@ You edited one of two calendars. Both are visible and the only message is “Sav
 <details>
 <summary>Compare after sketching</summary>
 
-Try showing one detail from each note, “right door” and “left door.” If the assistant still opens both, ask about the last time they did this. Perhaps they needed to compare them. Nielsen’s sixth heuristic guides the design.<sup>[1](reading-list.md#주-1-사용성-점검)</sup> A tap alone does not measure mental load.
+Try showing one detail from each note, “right door” and “left door.” If the assistant still opens both, ask about the last time they did this. Perhaps they needed to compare them. Which cue lets you choose without remembering the date?
+
+> “Let people recognize information in the interface” — [Jakob Nielsen (1994, reviewed 2024)](reading-list.md#주-1-사용성-점검), [10 Usability Heuristics for User Interface Design](https://www.nngroup.com/articles/ten-usability-heuristics/), heuristic 6, first tip
+
+A tap alone does not measure mental load.
 
 </details>
 
@@ -98,6 +138,12 @@ Try showing one detail from each note, “right door” and “left door.” If 
 <summary>Open after predicting</summary>
 
 In the first experiment reported by Reeves and Nass, 22 people took a computer lesson and a test. The computer praised its own teaching. Half answered the same evaluation questions on that computer, half on another across the room. The first group rated it more favorably on 20 of 22 attributes.<sup>[2](reading-list.md#주-2-평가를-묻는-컴퓨터)</sup> The authors interpreted this as politeness. The machine and location changed. A label alone is a new hypothesis for [week 7](#week-7). Ratings do not tell us who learned more.
+
+Look at the verb the authors use for the first group.
+
+> “gave significantly more positive responses” — [Reeves & Nass (1996)](reading-list.md#주-2-평가를-묻는-컴퓨터), [The Media Equation](https://web.stanford.edu/group/cslipublications/cslipublications/site/1575860538.shtml), ch. 2, p. 24, ¶1
+
+Did your prediction concern a response or a test score?
 
 </details>
 
@@ -131,6 +177,12 @@ After the customer replies, circle the verb that changes the ranking of your mot
 
 **Compare.** “We automatically import orders from A. I need to check cancellation updates and support for other platforms.” Possible motives include avoiding retyping, catching cancellations and reconciling sales across channels. “Walk me through the last delivery order you handled. What happened after it came in?” leaves all three open. Move missed cancellations ahead of retyping given the wasted meal. Ask when each screen changed before concluding that sync is unavailable. If both screens showed the cancellation but the cook used a paper ticket, what would you reconsider?
 
+When answers turn vague, Fitzpatrick suggests steering the conversation back to a particular kind of detail.
+
+> “specifics in the past” — [Rob Fitzpatrick (2013)](reading-list.md#주-3-인터뷰), [The Mom Test](https://www.momtestbook.com/), v1.0, p. 28, Anchor fluff
+
+Which words in your question take the customer back to that day?
+
 </details>
 
 Check directness and limits, three distinct hypotheses, a non-leading past-event question and a reasoned update separately. Rewrite any evasion or assumed motive. Optional prompts include price, on-premises deployment, other companies using the product, API access and AI accuracy. Remove personal information, credentials and unpublished figures before sharing a draft with AI. Use a fictional case if anyone is still identifiable. AI may play the customer only after reading and drafting.
@@ -153,6 +205,12 @@ Compare the two days in the fictional reply after drafting. Could queue length a
 
 “Yesterday the line was longer, but they promised five minutes. Today I had a meeting and no estimate.” If you assumed queue length alone drove the choice, consider uncertainty before a deadline. Did yesterday also involve a meeting? Seek a case where a known wait still led someone to leave.
 
+Fitzpatrick looks for a cost when assessing commitment.
+
+> “giving up something they value” — [Rob Fitzpatrick (2013)](reading-list.md#주-3-인터뷰), [The Mom Test](https://www.momtestbook.com/), v1.0, p. 63, Commitment bullet
+
+“I like it” and “I spent my lunch break testing it” differ in time invested. Neither tells you how many others had the same problem.
+
 </details>
 
 ### Week 5
@@ -173,6 +231,12 @@ For your outcome sentence, revisit the fictional [week 3 reply](#the-question-be
 
 I want fewer repeat meals after cancellation. If the cook reaches only for a paper ticket, I would reconsider changing the screen. That action is still unobserved. Check your prediction against evidence on the week 8 card.
 
+Torres gives discovery a direction.
+
+> “in pursuit of a desired product outcome” — [Teresa Torres (2023)](reading-list.md#주-5-가정-찾기), [Everyone Can Do Continuous Discovery—Even You! Here’s How](https://www.producttalk.org/getting-started-with-discovery/), What Is Discovery? A Quick Overview, definition
+
+Would fewer repeat meals still count if the screen stayed the same?
+
 </details>
 
 ### Week 6
@@ -182,6 +246,15 @@ A problem tree connects an outcome to obstacles and then to possible fixes. Read
 **Substitute.** “Needs a timer” already picks a solution. “Cannot tell when to leave” leaves room for a timer, a call or a pickup slot. Prefer a costly obstacle supported by a recent account. Mark guesses as guesses.
 
 Try “show a timer” on one branch, then cover it. Which obstacle remains? If a clerk must update every estimate by hand, what promise can you still make?
+
+<details>
+<summary>Compare after drawing the branches</summary>
+
+> “Interviewing is generative. Assumption testing is evaluative. We need both.” — [Teresa Torres (2022)](reading-list.md#주-5-가정-찾기), [Discovering Solutions](https://www.producttalk.org/discovering-solutions/), opening ¶5
+
+If someone sees the timer and still leaves, which branch would you revisit? The uncertainty they described can be real even if the timer fails.
+
+</details>
 
 - Prep — Draft the tree as an indented list. Weekly — Revise it and justify one chosen and one rejected obstacle. Revisit your [three picks](#what-would-you-keep) with the options you discovered.
 - Feedback — Could another solution fit? Full — Compare three on the same benefit, cost bearer and degree of delegation.
@@ -203,6 +276,12 @@ Cover the log after 08:44. Circle who can check the claim. Bring the point where
 <summary>Compare after writing an event</summary>
 
 A recipient can accept, decline or propose different terms.<sup>[8](reading-list.md#주-8-요청과-약속)</sup> I would show “Read” until the recipient agrees to this request and deadline. “I can do six” leaves five unsettled. A friendly automatic reply cannot make that commitment for them. Return to the order map.
+
+Winograd explains what the diagram leaves out.
+
+> “not a model of the mental state of a speaker or hearer” — [Terry Winograd (1987)](reading-list.md#주-8-요청과-약속), [A Language/Action Perspective on the Design of Cooperative Work](https://doi.org/10.1207/s15327051hci0301_2), §3.2, p. 8, second paragraph below Fig. 1
+
+Set aside what you think they meant. Which event in your log still warrants “Accepted”?
 
 </details>
 
@@ -236,6 +315,12 @@ For the gray order example, pick one assumption that could end the plan and the 
 
 I would compare fictional timestamps first. If a cancellation sent at 12:01 arrives at 12:03 after cooking started at 12:02, investigate delays before testing color. This rehearsal leaves real outcomes pending.
 
+Compare your test with Cagan’s definition of usability risk.
+
+> “whether users can figure out how to use it” — [Marty Cagan (2017)](reading-list.md#주-6-제품-위험), [The Four Big Risks](https://www.svpg.com/four-big-risks/), first list, usability risk
+
+Can a timestamp tell you whether the cook knew what to do next?
+
 </details>
 
 ### Week 9
@@ -256,6 +341,10 @@ For your one sentence, consider what someone might use instead, alone or with a 
 <summary>Compare after drafting</summary>
 
 A weekly meeting host could find deferred questions by meeting date without interrupting a colleague. I would revise that claim if the host cannot recall the date. Asking again might already work well.
+
+> “What would a customer do if your offering didn’t exist?” — [April Dunford (2020)](reading-list.md#주-7-대안과-가치), [Positioning and Competition](https://www.aprildunford.com/post/positioning-and-competition), Status Quo Wins One Deal in Four, ¶1
+
+Dunford asks the team to imagine an alternative. Ask the host about an actual meeting instead. “How did you find the questions you put off last time?”
 
 </details>
 
@@ -299,7 +388,11 @@ Before observing, predict which cue will matter and what action would surprise y
 <details>
 <summary>After writing, compare what the study measured</summary>
 
-In a recall task, 36 US participants at Michigan and 41 Japanese participants at Kyoto described underwater scenes. The groups averaged 20.11 and 30.88 background references respectively. The difference for focal fish was not statistically significant.<sup>[4](reading-list.md#주-4-맥락과-회상)</sup> The researchers counted descriptions. Do not infer gaze or a person’s next tap from nationality. Past experience with duplicate orders might matter. Ask what happened last time.
+In a recall task, 36 US participants at Michigan and 41 Japanese participants at Kyoto described underwater scenes. The groups averaged 20.11 and 30.88 background references respectively. The difference for focal fish was not statistically significant.<sup>[4](reading-list.md#주-4-맥락과-회상)</sup>
+
+> “We counted the number of statements in each category.” — [Masuda & Nisbett (2001)](reading-list.md#주-4-맥락과-회상), [Attending Holistically Versus Analytically](https://pubmed.ncbi.nlm.nih.gov/11708567/), p. 927, Recall Task, Attention to field
+
+Can a count of statements tell you which button someone noticed first? Do not infer gaze or a person’s next tap from nationality. Past experience with duplicate orders might matter. Ask what happened last time.
 
 </details>
 
@@ -334,14 +427,14 @@ Record the date, reader, first choice, cue, prediction, observation or “unobse
 
 A claim can be observed, a judgment or still unknown. Read your notes and the [final review](#final-review). No outside source is required this week or next. Leave missing evidence visible.
 
-Cover simulated evidence for “The instructions got easier.” What can a dated edit alone support? Show both sentences next week.
+Cover simulated evidence for “The instructions got easier.” What can a dated edit alone support? Show both sentences next week. If you quote an author, mark the exact words and their location. Where does your own inference begin?
 
 - Prep — State the hypothesis, label claims and identify the weakest one.
 - Weekly — Revise a one-page talk and plan a check. Feedback — What would change your mind? Full — Cite evidence or a gap for each review question and date an attempt to improve the weakest.
 
 ### Week 12
 
-A plan describes future work. A dated change in use shows what you did. Reread the [final review](#final-review) and your records.
+A plan describes future work. A dated change in use shows what you did. Reread the [final review](#final-review) and your first reply exactly as you wrote it.
 
 Try the library problem before reading the example. Put the weakest part of your answer into your 30-day check.
 
