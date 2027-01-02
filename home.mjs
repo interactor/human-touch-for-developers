@@ -8,11 +8,11 @@ export function home(e,pages,revision){
   const prefix=e?'en/':''
   const go=(k,label,hash)=>link(prefix+k,label,hash)
   const questions = e ? [
-    ['Show the question','Who else is in the room?','The host found it quickly. Did the person who wrote it want today’s guest to see it too? How could they choose who sees it?'],
+    ['Show the question','Who else is in the room?','The host found it quickly. Did the person who wrote it want today’s client to see it too? How could they choose who sees it?'],
     ['Ask before showing it','Who sees that prompt?','“Open the performance review question?” appears on the wall. The prompt itself gives away the subject. Where could the assistant ask in private?'],
     ['Wait until I ask','How will I know it’s there?','The screen stays blank. The colleague who raised a difficult subject last time puts up a hand again. Where might the host find a private reminder?']
   ]:[
-    ['지난 질문을 바로 띄운다','오늘 회의에는 누가 와 있나요?','진행자는 질문을 찾는 시간을 아꼈습니다. 그런데 질문을 쓴 사람은 오늘 처음 온 손님에게도 그 말을 들려주고 싶었을까요? 공개할 사람을 다시 고를 수 있게 해 볼까요?'],
+    ['지난 질문을 바로 띄운다','오늘 회의에는 누가 와 있나요?','진행자는 질문을 찾는 시간을 아꼈습니다. 그런데 질문을 쓴 사람은 오늘 처음 온 고객에게도 그 말을 들려주고 싶었을까요? 공개할 사람을 다시 고를 수 있게 해 볼까요?'],
     ['띄워도 될지 먼저 묻는다','그 확인 창은 누구 눈에 보이나요?','회의실 벽에 “지난번 인사 평가 질문을 열까요?”가 떴습니다. 허락을 구하는 문장에 벌써 내용이 담겼네요. 어디서, 어떤 말로 물으면 좋을까요?'],
     ['내가 찾을 때까지 기다린다','남겨 둔 질문이 있다는 걸 어떻게 알까요?','화면에는 아무것도 뜨지 않았습니다. 지난번에 어렵게 말을 꺼낸 동료가 또 손을 듭니다. 진행자만 알아볼 수 있는 신호를 어디에 둘까요?']
   ]
@@ -47,8 +47,8 @@ export function home(e,pages,revision){
   <section class="scene spread" id="try">
     <div><h2 class="said">${t('“늘 드시던 걸로요?”','“The usual?”')}</h2>
     <p class="folio">${t('10장','Chapter 10')}</p>
-     <p>${t('단골 식당에서 내 차례가 됐는데 메뉴판이 보이지 않습니다. 사장님이 나한테만 들리게 묻습니다. 고개를 끄덕이니 주문표가 주방으로 넘어갑니다.','It’s your turn at the lunch counter and you can’t find the menu. The owner leans in so only you can hear. One nod and your order’s in the kitchen.')}</p>
-     <p>${t('오후 회의를 진행하려고 노트북을 프로젝터에 연결합니다. AI 비서가 지난번에 미뤄 둔 질문을 찾았습니다. 오늘 처음 온 손님도 화면을 보고 있습니다.','That afternoon you plug in the projector to lead a meeting. Your assistant finds a question you put off last time. A first-time guest is watching the screen.')}</p>
+     <p>${t('새로 들어온 팀원과 단골 국숫집에서 줄을 섰습니다. 내 차례가 되자 사장님이 묻습니다. “네” 한마디로 주문이 끝났습니다. 팀원은 그제야 메뉴판을 올려다봅니다.','You’re in line at your regular noodle place with someone who joined the team this week. The owner asks, you say “Please,” and that’s your whole order. Your teammate is only now looking up at the menu.')}</p>
+     <p>${t('오후 회의를 진행하려고 노트북을 프로젝터에 연결합니다. AI 비서가 지난번에 미뤄 둔 질문을 찾았습니다. 오늘 처음 온 고객사 분도 화면을 보고 있습니다.','That afternoon you plug in the projector to lead a meeting. Your assistant finds a question you put off last time. A client who’s here for the first time is watching the screen.')}</p>
     </div>
     <div>
      <h3>${t('비서가 어떻게 하면 좋을까요?','What should the assistant do?')}</h3>

@@ -26,6 +26,8 @@ for(const key of ['','en/',...Object.keys(pages)]){
   const copy=[d.title,d.body.textContent,d.querySelector('meta[name="description"]').getAttribute('content'),
     ...[...d.querySelectorAll('[aria-label]')].map(el=>el.getAttribute('aria-label'))].join(' ')
   assert.doesNotMatch(copy,/첫 장문|각장 번호|장의의|주차|12주|이번 주|수업을 위해 지|교안에서 만든 장면|가상 예시|창작 예시|\b(?:12|twelve)[ -]weeks?\b|\bweeks? \d+|each week|weekly (?:sheet|route)|fictional (?:day|example)|are fictional/i,key)
+  // Scene details the 2027-01-02 rewrite dropped. Korean resources linked from English pages are covered too.
+  assert.doesNotMatch(copy,/우유|몇 팩|모임에 들고|김밥 봉지|시계탑|‘투입’|영수증 사진|오늘 마트 들러|길 안내를 맡은|\b(?:milk|potluck|clock tower|who leads the walk)\b|book deposited/i,key)
   const brand=d.querySelector('header .brand')
   assert.equal(brand.getAttribute('aria-label'),'Human Touch for Developers',key)
   assert.equal(brand.getAttribute('href'),url(key.startsWith('en/')?'en/':''),key)
@@ -56,6 +58,8 @@ for(const key of ['','en/',...Object.keys(pages)]){
     assert.equal(d.querySelector('.after a').getAttribute('href'),url(key+'start'))
     const reveal=start.querySelector('article details')
     assert.match(reveal.textContent,key?/cleaners/:/세탁소/)
+    // Each likely reply has to lead somewhere before the story moves on.
+    for(const reply of key?['“Yes”','“Why?”','“Not today,”']:['“응”','“왜?”','“오늘은 못 가”']) assert(reveal.textContent.includes(reply),reply)
     assert.match(start.querySelector('article a[href="'+root+story+'"]').parentNode.textContent,key?/A few days later/:/며칠 뒤/)
     const copy=start.querySelector('article').cloneNode(true)
     copy.querySelector('details').remove()
