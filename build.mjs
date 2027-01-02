@@ -6,7 +6,7 @@ import {pages,sources,index} from './data.mjs'
 import {home} from './home.mjs'
 
 const hash=file=>createHash('sha256').update(sources[file]).digest('hex')
-const names={start:'첫 10분',theatre:'1장 장보기 이야기',meeting:'8장 회의 초대',review:'발표와 평가',closing:'마지막 장',guide:'진행자 시간표',preface:'서문'}
+const names={start:'첫 10분',theatre:'1장 단톡방 이야기',meeting:'8장 회의 초대',review:'발표와 평가',closing:'마지막 장',guide:'진행자 시간표',preface:'서문'}
 const pathKo=['preface','start','theatre',...weeks,'review','closing']
 const pathEn=['preface','start',...weeks,'review','closing'].map(k=>'en/'+k)
 const pairs={

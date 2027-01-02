@@ -27,15 +27,15 @@ export function home(e,pages,revision){
    <img class="touch" width="1080" height="1080" fetchpriority="high" src="${root}assets/touch.webp?v=${revision}" alt="${t('노란 손의 검지가 펼친 손바닥에 살짝 닿습니다.','A yellow fingertip gently touches an open palm.')}">
    <div class="intro">
    <p class="opening"><span>${t('우리는 오랫동안 컴퓨터를 이해하는 법을 배웠습니다.','We have spent years learning how computers work.')}</span> <span>${t('그 컴퓨터를 쓰는 사람은 얼마나 이해하고 있을까요?','How well do we know the people using them?')}</span></p>
-   <p>${t('동생에게 보낼 답장 한 줄에서 시작해, 둘이 쓸 메모 앱의 첫 화면을 그려 봅니다.','Start with a text to your sister. Then design the first screen of a notes app you’d use together.')}</p>
+   <p>${t('친구에게 보낼 답장 한 줄에서 시작해, 셋이 쓰는 단톡방의 첫 화면을 정해 봅니다.','Start with a text to a friend. Then decide what a group chat for three should show first.')}</p>
    <div class="actions"><a class="primary" href="${url(prefix+'start')}">${t('첫 수업 시작하기','Start the first lesson')}</a><a href="#course">${t('목차 보기','Browse chapters')}</a></div>
    </div>
   </section>
   <section class="thread">
     <p>${plain(lesson[at-1])}</p>
     <blockquote class="said">${plain(lesson[at].slice(2))}</blockquote>
-    <form class="reply" autocomplete="off" hidden><textarea spellcheck="false" rows="2" maxlength="120" aria-label="${t('동생에게 보낼 답장','Your reply to your sister')}" placeholder="${t('뭐라고 답할까요?','What would you say?')}"></textarea><button>${t('답장 쓰기','Write reply')}</button></form>
-    <div class="after" tabindex="-1" hidden><p><strong>${t('동생은 왜 물었을까요?','Why might she be asking?')}</strong> ${t('답장은 저장되지 않습니다. 방금 쓴 말 그대로 이어 가세요.','Your reply isn’t saved. Keep what you wrote in mind.')}</p>${go('start',t('동생의 다음 문자 읽기 →','Read her next text →'))}</div>
+    <form class="reply" autocomplete="off" hidden><textarea spellcheck="false" rows="2" maxlength="120" aria-label="${t('유진에게 보낼 답장','Your reply to Yujin')}" placeholder="${t('뭐라고 답할까요?','What would you say?')}"></textarea><button>${t('답장 쓰기','Write reply')}</button></form>
+    <div class="after" tabindex="-1" hidden><p><strong>${t('유진은 왜 물었을까요?','Why might Yujin be asking?')}</strong> ${t('답장은 저장되지 않습니다. 방금 쓴 말 그대로 이어 가세요.','Your reply isn’t saved. Keep what you wrote in mind.')}</p>${go('start',t('유진의 다음 메시지 읽기 →','Read Yujin’s next text →'))}</div>
   </section>
   <section class="spread band" id="course">
     <div><h2>${t('어떤 판단이 달라질까요?','What might you reconsider?')}</h2>
@@ -68,7 +68,7 @@ export function home(e,pages,revision){
      t('2–3명이 먼저 각자 답합니다. 진행자는 마지막에 말합니다. 내 답을 공개하기 어렵다면 교안 속 답장을 함께 고쳐도 좋습니다.','Work in twos or threes. Write independently and let the host speak last. Edit a reply from the book together if you’d rather keep your own private.'),
      [go(t('together','guide'),t('모임 열기','Start a group'),t('#모임-열기','#start-a-group')),go('guide',t('진행자 시간표','Session plan'),t('#진행자-시간표','#session-plan'))])}
    ${study(t('답을 쓴 뒤에만, 선택형 AI 코치','Optional AI coach, after you write'),
-     t('한 사람은 빠르게 남기려고 녹음을 골랐다가 계산대 앞에서 말하기가 꺼려져 질문 고정으로 바꿉니다. 코치는 묻습니다. “다음 회의 직전에 무엇부터 보게 될까요?”','A shopper picks voice notes for speed, then switches to pinning a question when speaking in line feels awkward. The coach asks, “What will you look at first just before your next meeting?”'),
+     t('한 사람은 빠르게 남기려고 녹음을 골랐다가 사람 많은 지하철에서 말하기가 꺼려져 질문 고정으로 바꿉니다. 코치는 묻습니다. “다음 회의 직전에 무엇부터 보게 될까요?”','A commuter picks voice notes for speed, then switches to pinning a question when talking on a packed train feels awkward. The coach asks, “What will you look at first just before your next meeting?”'),
      [go(t('coach','worksheets'),t('기록 없이 코치 써 보기','Try the no-notes prompt'),t('','#coach'))])}
    </div>
   </section>

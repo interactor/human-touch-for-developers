@@ -21,6 +21,10 @@ const book=html=>parseHTML('<html><body>'+html+'</body></html>').document.body
 // Contrived story turns dropped on 2027-01-02, each checked only where that story is told.
 // Match the old turn, never an everyday word. Milk, a receipt or a clock tower is fine in another scene.
 const dropped=[
+  // The shared grocery list, and every later page that leaned on it. A library trip with a sibling stays.
+  [/^(en\/)?(start|preface|together|guide|picks|worksheets|modules|coach\/.*|journal|theatre|week-1|week-5|week-12)?$/,
+    /마트|장보기|계란|치약|세탁소 문 닫기|장은 내가|grocer|toothpaste|\beggs?\b|shopping (?:list|screen)|make it to the cleaners|hit the cleaners/i],
+  [/^(en\/)?week-3$/,/나 먼저 왔어\. 어디쯤|“Almost there,”/],
   [/^(en\/)?(start|preface)?$/,/오늘 마트 들러|나도 이제 나가|I’m heading out too/],
   [/^(theatre|week-1|worksheets|modules)$/,/지난주 휴지는 반대|우유를? 몇 팩|모임에 들고 갈|(?:또 ‘우유’가|‘우유’가 두 번)/],
   [/^en\/week-1$/,/Last week it was toilet paper|for the potluck|the milk was going to two places/],
@@ -70,13 +74,15 @@ for(const key of ['','en/',...Object.keys(pages)]){
     const story=key?'en/week-1/#chapter-1':'theatre/'
     assert.equal(d.querySelector('.after a').getAttribute('href'),url(key+'start'))
     const reveal=start.querySelector('article details')
-    assert.match(reveal.textContent,key?/cleaners/:/세탁소/)
+    // The reason for asking and the head count stay folded until the reader has answered.
+    const reason=key?/Jimin|book for three/:/지민|예약|세 명/
+    assert.match(reveal.textContent,reason)
     // Each likely reply has to lead somewhere before the story moves on.
-    for(const reply of key?['“Yes”','“Why?”','“Not today,”']:['“응”','“왜?”','“오늘은 못 가”']) assert(reveal.textContent.includes(reply),reply)
-    assert.match(start.querySelector('article a[href="'+root+story+'"]').parentNode.textContent,key?/A few days later/:/며칠 뒤/)
-    const copy=start.querySelector('article').cloneNode(true)
-    copy.querySelector('details').remove()
-    assert.doesNotMatch(copy.textContent,/세탁소|cleaners/)
+    for(const reply of key?['“Nothing much”','“Why?”','“I have plans,”','“I’ll sit this one out.']:['“별거 없어”','“왜?”','“약속 있어”','“이번엔 쉴래.']) assert(reveal.textContent.includes(reply),reply)
+    assert.match(start.querySelector('article a[href="'+root+story+'"]').parentNode.textContent,key?/the next month/:/다음 달/)
+    const before=start.querySelector('article').textContent.split(reveal.textContent)[0]
+    assert.doesNotMatch(before,reason)
+    for(const copy of [d.querySelector('.thread').textContent,d.querySelector('.hero').textContent]) assert.doesNotMatch(copy,reason)
     const quote=preface[key?1:0]
     assert(Object.values(sources).some(source=>source.includes(quote)),quote)
     continue
@@ -165,7 +171,25 @@ for(const [path,d] of docs){
   }
 }
 for(const [,asset] of read('assets/site.css').matchAll(/url\(([^)]+)\)/g)) assert(statSync('docs/assets/'+asset).size>1000)
-for(const key of ['theatre','en/week-1']) assert(docs.get(url(key)).querySelector('.screens'),key)
+// The unanswered group chat. Jimin's line is in plain sight, what happened at the restaurant is not.
+for(const [key,floor,read,after] of [
+  ['theatre','2층',/읽음/,/계단|시키고 있었지|물을 따라/],
+  ['en/week-1','second floor',/Read/,/stairs|We were ordering|first floor/]
+]){
+  const article=docs.get(url(key)).querySelector('article')
+  const [evening,compared]=article.querySelectorAll('details')
+  const before=article.textContent.split(evening.textContent)[0]
+  assert(article.querySelector('.said').textContent.includes(floor),key)
+  assert.doesNotMatch(before,after,key)
+  assert.match(evening.textContent,after,key)
+  // Each screen must cost something: one hides who has read it, the other pushes the floor off the top.
+  const rows=[...evening.querySelectorAll('.screens tbody tr')].map(tr=>[...tr.children].map(td=>td.textContent))
+  assert.equal(rows.length,3,key)
+  const [plain,status]=[0,1].map(i=>rows.map(row=>row[i]).join(' '))
+  assert(plain.includes(floor) && !read.test(plain),key)
+  assert(!status.includes(floor) && read.test(status),key)
+  for(const idea of ['System 1','novel, not familiar information']) assert(compared.textContent.includes(idea),key)
+}
 console.log({pages:docs.size,chapters:24,links,anchors,notes,folds,external:ext.size})
 for(const [key,{md}] of Object.entries(pages)){
   const d=docs.get(url(key))
