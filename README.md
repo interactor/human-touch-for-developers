@@ -33,9 +33,9 @@ npm test는 원고별 본문과 생성 HTML의 글자 순서, 접힌 해설, 개
 
 ## 디자인
 
-[심벌과 이름 사용법](brand/) · [이전과 현재, 한영 적용 시안](verification/brand.png)
+[심벌과 이름 사용법](brand/) · [심벌과 글자 조합, 아이콘](verification/brand.png)
 
-- 회색 말풍선과 고운돋움은 장면 속 사람의 말과 화면에 보이는 글이다. 노란색은 독자가 답할 차례에만 쓴다. 답장 칸, 굵은 질문, 답을 쓴 뒤 여는 해설, 첫 수업 단추가 여기에 든다.
+- 회색 말풍선과 고운돋움은 장면 속 사람의 말과 화면에 보이는 글이다. 노란색은 손과 독자가 답할 차례에 쓴다. 답장 칸, 굵은 질문, 답을 쓴 뒤 여는 해설, 첫 수업 단추가 여기에 든다.
 - course.mjs의 render가 원고의 생김새만 보고 표시를 붙인다. 출처 링크가 없는 인용은 장면, 있는 인용은 출처 인용이다. 굵은 글씨가 물음표로 끝나면 독자에게 묻는 질문이고, 굵은 말 뒤에 전각 빈칸이 오거나 마침표로 끝나면 실습 단계다. 시각으로 시작하는 두 칸 표는 나란히 놓은 두 화면이 된다. 원고에 웹 전용 표기를 넣지 않는다.
 - 첫 화면의 문자는 첫 10분 원고에서 가져온다. 독자가 쓴 답장은 보내거나 저장하지 않는다.
 
@@ -45,4 +45,4 @@ npm test는 원고별 본문과 생성 HTML의 글자 순서, 접힌 해설, 개
 
 ## 화면 확인
 
-2027-01-01 로컬 빌드를 Chromium 기반 ego-browser로 확인한 [한국어 데스크톱](verification/desktop.png) · [영어 데스크톱](verification/desktop-en.png) · [한국어 모바일](verification/mobile.png) · [영어 모바일](verification/mobile-en.png) · [한국어 교안](verification/reader.png) · [영어 교안](verification/reader-en.png) · [화면 고르기](verification/choice.png). 캡처는 게시 폴더 밖에 둔다.
+2027-01-02 로컬 빌드를 Chromium 기반 ego-browser로 확인한 [한국어 데스크톱](verification/desktop.png) · [영어 데스크톱](verification/desktop-en.png) · [한국어 모바일](verification/mobile.png) · [영어 모바일](verification/mobile-en.png) · [한국어 교안](verification/reader.png) · [영어 교안](verification/reader-en.png) · [화면 고르기](verification/choice.png). 캡처는 게시 폴더 밖에 둔다.

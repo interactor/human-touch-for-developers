@@ -6,6 +6,15 @@ import {root,url,files,weeks} from './course.mjs'
 import {pages,sources} from './data.mjs'
 import {preface} from './home.mjs'
 const docs=new Map()
+const manifest=JSON.parse(readFileSync('docs/assets/site.webmanifest'))
+for(const purpose of ['any','maskable']){
+  for(const size of [192,512]){
+    const icon=manifest.icons.find(i=>i.purpose===purpose && i.sizes===size+'x'+size)
+    const png=readFileSync('docs/assets/'+icon.src.split('?')[0])
+    assert.equal(png.readUInt32BE(16),size)
+    assert.equal(png.readUInt32BE(20),size)
+  }
+}
 const read=f=>readFileSync('docs/'+f,'utf8')
 const text=el=>el.textContent.replaceAll('**','').replace(/\s+/gu,'')
 const book=html=>parseHTML('<html><body>'+html+'</body></html>').document.body
@@ -21,7 +30,18 @@ for(const key of ['','en/',...Object.keys(pages)]){
   assert.equal(brand.getAttribute('aria-label'),'Human Touch for Developers',key)
   assert.equal(brand.getAttribute('href'),url(key.startsWith('en/')?'en/':''),key)
   assert.equal(brand.querySelector('img').getAttribute('alt'),'',key)
-  assert.deepEqual([...d.querySelectorAll('link[rel="icon"]')].map(el=>el.getAttribute('sizes')),['16x16','32x32','any'],key)
+  assert.deepEqual([...d.querySelectorAll('link[rel="icon"]')].map(el=>el.getAttribute('sizes')),['16x16 32x32 48x48','16x16','32x32','any'],key)
+  const meta=property=>d.querySelector('meta[property="'+property+'"]').getAttribute('content')
+  assert.equal(meta('og:url'),'https://interactor.github.io'+url(key))
+  assert.equal(meta('og:title'),d.title)
+  const image=new URL(meta('og:image'))
+  assert.equal(image.origin+image.pathname,'https://interactor.github.io'+root+'assets/share.png')
+  assert.equal(d.querySelector('meta[name="twitter:image"]').getAttribute('content'),image.href)
+  assert(manifest.icons.every(icon=>icon.src.endsWith(image.search)))
+  for(const el of d.querySelectorAll('link[rel="icon"],link[rel="manifest"],link[rel="apple-touch-icon"],.brand img,.touch')){
+    assert(image.search && (el.getAttribute('href')||el.getAttribute('src')).endsWith(image.search),key)
+  }
+  assert.equal(d.querySelectorAll('img.touch[alt]:not([alt=""])').length,pages[key]?0:1,key)
   assert.equal(d.querySelectorAll('h1').length,1,key)
   assert.equal(d.querySelectorAll('.choices details[open]').length,0,key)
   const ids=[...d.querySelectorAll('[id]')].map(h=>h.id)

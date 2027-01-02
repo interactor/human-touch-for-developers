@@ -3,7 +3,7 @@ import {link,root,plain,weeks,url} from './course.mjs'
 export const preface=['오후에 떠올린 아이디어를 저녁에 직접 써 볼 수 있다면, 한참 뒤에나 할 줄 알았던 고민도 그날 저녁에 시작됩니다. 이대로 내보낼까. 한 번 더 고칠까. 애초에 이걸 만드는 게 맞았을까.',
   'Later you’ll decide what an assistant can do with your list and when it should wait for you.']
 
-export function home(e,pages){
+export function home(e,pages,revision){
   const t=(ko,en)=>e?en:ko
   const prefix=e?'en/':''
   const go=(k,label,hash)=>link(prefix+k,label,hash)
@@ -23,18 +23,19 @@ export function home(e,pages){
   const study=(title,text,links)=>`<div><h3>${title}</h3><p>${text}</p><p class="links">${links.join('')}</p></div>`
   return `<main id="main" class="home">
   <section class="hero">
-   <div class="intro">
    <h1 lang="en">Human Touch <span>for Developers</span></h1>
+   <img class="touch" width="1080" height="1080" fetchpriority="high" src="${root}assets/touch.webp?v=${revision}" alt="${t('노란 손의 검지가 펼친 손바닥에 살짝 닿습니다.','A yellow fingertip gently touches an open palm.')}">
+   <div class="intro">
    <p>${t('우리는 오랫동안 컴퓨터를 이해하는 법을 배웠습니다. 그 컴퓨터를 쓰는 사람은 얼마나 이해하고 있을까요?','We have spent years learning how computers work. How well do we know the people using them?')}</p>
    <p>${t('일상의 선택을 따라가며 제품에 무엇을 남길지 정합니다.','Follow everyday decisions from a shopping list to the products you build.')}</p>
    <div class="actions"><a class="primary" href="${url(prefix+'start')}">${t('첫 수업 시작하기','Start the first lesson')}</a><a href="#course">${t('목차 보기','Browse chapters')}</a></div>
    </div>
-   <div class="thread">
+  </section>
+  <section class="thread">
     <p>${plain(lesson[at-1])}</p>
     <blockquote class="said">${plain(lesson[at].slice(2))}</blockquote>
     <form class="reply" autocomplete="off" hidden><textarea spellcheck="false" rows="2" maxlength="120" aria-label="${t('동생에게 보낼 답장','Your reply to your sister')}" placeholder="${t('뭐라고 답할까요?','What would you say?')}"></textarea><button>${t('답장 쓰기','Write reply')}</button></form>
     <div class="after" tabindex="-1" hidden><p><strong>${t('동생은 왜 물었을까요?','Why might she be asking?')}</strong> ${t('답장은 저장되지 않습니다. 종이에 옮겨 적고 이어 가세요.','Your reply isn’t saved. Copy it onto paper and keep going.')}</p>${go('start',t('첫 수업에서 이어 쓰기 →','Continue in the first lesson →'))}</div>
-   </div>
   </section>
   <section class="scene" id="try">
     <h2 class="said">${t('“지난번 것으로 드릴까요?”','“The usual?”')}</h2>
