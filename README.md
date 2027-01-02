@@ -35,7 +35,9 @@ npm test는 원고별 본문과 생성 HTML의 글자 순서, 접힌 해설, 개
 
 [심벌과 이름 사용법](brand/) · [심벌과 글자 조합, 아이콘](verification/brand.png)
 
-- 회색 말풍선과 고운돋움은 장면 속 사람의 말과 화면에 보이는 글이다. 노란색은 손과 독자가 답할 차례에 쓴다. 답장 칸, 굵은 질문, 답을 쓴 뒤 여는 해설, 첫 수업 단추가 여기에 든다.
+- 대표 이미지의 두 손을 화면 규칙으로 쓴다. 아이보리는 펼친 손바닥처럼 누군가 건넨 말과 자료를 담는다. 먹색 테두리는 누르거나 쓸 수 있는 곳이다. 노랑은 손이 닿는 곳, 곧 시작과 답장 단추, 독자에게 묻는 질문, 지금 고르거나 펼친 것에만 쓴다. 본문 링크는 먹색 밑줄이고 가리키면 노랗게 바뀐다.
+- 대표 이미지와 큰 이름은 첫 화면에 한 번만 쓴다. 교안에서는 상단의 작은 심벌과 이름만 둔다. 고운돋움은 제목과 사람의 말, Pretendard는 본문이다. 첫 화면 이름은 로고와 같은 99 대 64 비례다.
+- main의 README.md와 english.md에서 `<!-- github-header -->`와 `<!-- /github-header -->` 사이는 GitHub 전용 머리글이다. 웹에서는 course.mjs의 manuscript가 원래 한 줄 제목으로 바꾼다.
 - course.mjs의 render가 원고의 생김새만 보고 표시를 붙인다. 출처 링크가 없는 인용은 장면, 있는 인용은 출처 인용이다. 굵은 글씨가 물음표로 끝나면 독자에게 묻는 질문이고, 굵은 말 뒤에 전각 빈칸이 오거나 마침표로 끝나면 실습 단계다. 시각으로 시작하는 두 칸 표는 나란히 놓은 두 화면이 된다. 원고에 웹 전용 표기를 넣지 않는다.
 - 첫 화면의 문자는 첫 10분 원고에서 가져온다. 독자가 쓴 답장은 보내거나 저장하지 않는다.
 
@@ -45,4 +47,4 @@ npm test는 원고별 본문과 생성 HTML의 글자 순서, 접힌 해설, 개
 
 ## 화면 확인
 
-2027-01-02 로컬 빌드를 Chromium 기반 ego-browser로 확인한 [한국어 데스크톱](verification/desktop.png) · [영어 데스크톱](verification/desktop-en.png) · [한국어 모바일](verification/mobile.png) · [영어 모바일](verification/mobile-en.png) · [한국어 교안](verification/reader.png) · [영어 교안](verification/reader-en.png) · [화면 고르기](verification/choice.png). 캡처는 게시 폴더 밖에 둔다.
+2027-01-02 로컬 빌드를 Chromium 기반 ego-browser로 확인한 [한국어 데스크톱](verification/desktop.png) · [영어 데스크톱](verification/desktop-en.png) · [한국어 모바일](verification/mobile.png) · [영어 모바일](verification/mobile-en.png) · [한국어 교안](verification/reader.png) · [영어 교안](verification/reader-en.png) · [목차](verification/contents.png) · [이전 디자인과 비교](verification/before-after.png) · [화면 고르기](verification/choice.png). 캡처는 게시 폴더 밖에 둔다.

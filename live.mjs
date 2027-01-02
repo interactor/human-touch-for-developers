@@ -20,7 +20,7 @@ export async function refresh(source,key,file){
     const menu=document.querySelector('.toc')
     menu.hidden=!toc
     menu.querySelector('nav').innerHTML=toc
-    document.title=page.title+' · Human Touch for Developers'
+    if(!key.endsWith('preface')) document.title=page.title+' · Human Touch for Developers'
   }
   for (const a of document.querySelectorAll('[data-week]')){
     const week=parts.find(p=>p.key===a.dataset.week)

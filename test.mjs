@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import {readFileSync,statSync} from 'node:fs'
 import {parseHTML} from 'linkedom'
 import {marked} from 'marked'
-import {root,url,files,weeks} from './course.mjs'
+import {root,url,files,weeks,manuscript,split} from './course.mjs'
 import {pages,sources} from './data.mjs'
 import {preface} from './home.mjs'
 const docs=new Map()
@@ -72,9 +72,15 @@ for(const key of ['','en/',...Object.keys(pages)]){
   assert.equal(article.querySelectorAll('sup a').length,pages[key].md.split('<sup>').length-1,key)
 }
 for(const file of Object.keys(files)){
-  const source=sources[file].replace(/^---\n[\s\S]*?\n---\n/,'')
+  const source=manuscript(file,sources[file]).replace(/^---\n[\s\S]*?\n---\n/,'')
   const contents=Object.values(pages).filter(p=>p.file===file).map(p=>text(docs.get(url(p.key)).querySelector('article'))).join('')
   assert.equal(contents,text(book(marked.parse(source))),file)
+}
+for(const file of ['README.md','english.md']){
+  const plain=manuscript(file,sources[file])
+  const title=plain.match(/^# .+$/m)[0]
+  const banner='<!-- github-header -->\n<p align="center"><img src="banner.png" alt="Banner"></p>\n\n'+title+'\n<!-- /github-header -->'
+  assert.deepEqual(split(file,plain.replace(title,banner)),split(file,plain),file)
 }
 function koreanStoryOrWeek(prefix,week){
   if(prefix && week==='week-1') return 'theatre'

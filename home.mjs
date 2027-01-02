@@ -26,8 +26,8 @@ export function home(e,pages,revision){
    <h1 lang="en">Human Touch <span>for Developers</span></h1>
    <img class="touch" width="1080" height="1080" fetchpriority="high" src="${root}assets/touch.webp?v=${revision}" alt="${t('노란 손의 검지가 펼친 손바닥에 살짝 닿습니다.','A yellow fingertip gently touches an open palm.')}">
    <div class="intro">
-   <p>${t('우리는 오랫동안 컴퓨터를 이해하는 법을 배웠습니다. 그 컴퓨터를 쓰는 사람은 얼마나 이해하고 있을까요?','We have spent years learning how computers work. How well do we know the people using them?')}</p>
-   <p>${t('일상의 선택을 따라가며 제품에 무엇을 남길지 정합니다.','Follow everyday decisions from a shopping list to the products you build.')}</p>
+   <p class="opening"><span>${t('우리는 오랫동안 컴퓨터를 이해하는 법을 배웠습니다.','We have spent years learning how computers work.')}</span> <span>${t('그 컴퓨터를 쓰는 사람은 얼마나 이해하고 있을까요?','How well do we know the people using them?')}</span></p>
+   <p>${t('일상의 선택을 따라가며 제품에 무엇을 남길지 정합니다.','Follow everyday decisions into the products you build.')}</p>
    <div class="actions"><a class="primary" href="${url(prefix+'start')}">${t('첫 수업 시작하기','Start the first lesson')}</a><a href="#course">${t('목차 보기','Browse chapters')}</a></div>
    </div>
   </section>
@@ -37,10 +37,16 @@ export function home(e,pages,revision){
     <form class="reply" autocomplete="off" hidden><textarea spellcheck="false" rows="2" maxlength="120" aria-label="${t('동생에게 보낼 답장','Your reply to your sister')}" placeholder="${t('뭐라고 답할까요?','What would you say?')}"></textarea><button>${t('답장 쓰기','Write reply')}</button></form>
     <div class="after" tabindex="-1" hidden><p><strong>${t('동생은 왜 물었을까요?','Why might she be asking?')}</strong> ${t('답장은 저장되지 않습니다. 종이에 옮겨 적고 이어 가세요.','Your reply isn’t saved. Copy it onto paper and keep going.')}</p>${go('start',t('첫 수업에서 이어 쓰기 →','Continue in the first lesson →'))}</div>
   </section>
-  <section class="scene" id="try">
-    <h2 class="said">${t('“지난번 것으로 드릴까요?”','“The usual?”')}</h2>
+  <section class="spread band" id="course">
+    <div><h2>${t('어떤 판단이 달라질까요?','What might you reconsider?')}</h2>
+    <p>${t('한 장면을 읽고, 사람이 한 일을 관찰합니다. 먼저 내 판단을 적고 작은 실험을 해 보세요. 동료와 서로의 근거를 비평하거나 내 답을 직접 반박합니다.','Read a scene. Observe what someone did. Write down your judgment and run a small experiment. Critique each other’s evidence or challenge your own answer.')}</p>
+    <p>${t('어디서 멈췄는지 기억나지 않으면 마지막으로 고른 답부터 찾아보세요.','Lost your place? Find the last choice you made and pick up there.')}</p>
+    ${go('guide',t('준비물과 모임 진행안','Preparation and facilitation'),t('#진행자-시간표',''))}</div>
+    <div class="list">${weeks.map((k,i)=>`<a href="${url(prefix+k)}"><span>${i+1}</span><strong data-week="${prefix+k}">${plain(pages[prefix+k].title)}</strong></a>`).join('')}</div>
+  </section>
+  <section class="scene spread" id="try">
+    <div><h2 class="said">${t('“지난번 것으로 드릴까요?”','“The usual?”')}</h2>
     <p class="folio">${t('10장','Chapter 10')}</p>
-    <div class="moments">
      <p>${t('점심시간, 단골 식당에 줄이 길어요. 주인이 내게만 들리게 묻습니다. 메뉴판을 다시 볼 필요도 없고, 나를 기억해 줘서 기분이 좋습니다.','There’s a line at your favorite lunch counter. The cook leans in so only you can hear. You don’t have to scan the menu. It feels good to be remembered.')}</p>
      <p>${t('오후 회의에서 노트북을 프로젝터에 연결합니다. AI 비서도 지난번 일을 기억해요. 미뤄 둔 질문이 하나 있습니다. 오늘은 외부 손님도 와 있어요.','That afternoon you connect your laptop to a projector. Your AI assistant remembers, too. There’s a question left over from the last meeting. Today you have guests.')}</p>
     </div>
@@ -50,13 +56,6 @@ export function home(e,pages,revision){
        ${go('week-10',t('10장에서 내 화면 그려 보기 →','Sketch your screen in Chapter 10 →'),t('#지난번-것으로-드릴까요','#the-usual'))}
        <button type="button" hidden>${t('다시 고르기','Choose again')}</button></div></details>`).join('')}</div>
     </div>
-  </section>
-  <section class="spread" id="course">
-    <div><h2>${t('어떤 판단이 달라질까요?','What might you reconsider?')}</h2>
-    <p>${t('한 장면을 읽고, 사람이 한 일을 관찰합니다. 먼저 내 판단을 적고 작은 실험을 해 보세요. 동료와 서로의 근거를 비평하거나 내 답을 직접 반박합니다.','Read a scene. Observe what someone did. Write down your judgment and run a small experiment. Critique each other’s evidence or challenge your own answer.')}</p>
-    <p>${t('어디서 멈췄는지 기억나지 않으면 마지막으로 고른 답부터 찾아보세요.','Lost your place? Find the last choice you made and pick up there.')}</p>
-    ${go('guide',t('준비물과 모임 진행안','Preparation and facilitation'),t('#진행자-시간표',''))}</div>
-    <div class="list">${weeks.map((k,i)=>`<a href="${url(prefix+k)}"><span>${i+1}</span><strong data-week="${prefix+k}">${plain(pages[prefix+k].title)}</strong></a>`).join('')}</div>
   </section>
   <section id="study">
    <div class="lead"><h2>${t('종이와 펜이면 됩니다.','Bring paper and a pen.')}</h2>

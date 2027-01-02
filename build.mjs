@@ -27,7 +27,7 @@ function make(key,page){
   const file=page?.file||t('curriculum.md','english.md')
   const book=t('목차','Course'),toc=t('이 글의 목차','On this page')
   const brand='Human Touch for Developers'
-  const title=page?plain(key==='preface'?names.preface:page.title)+' · '+brand:brand
+  const title=page?plain(local(key)==='preface'?t(names.preface,'Preface'):page.title)+' · '+brand:brand
   const publicURL='https://interactor.github.io'
   const share=publicURL+root+'assets/share.png?v='+revision
   const imageAlt=t('Human Touch for Developers — 노란 검지가 펼친 손바닥에 닿는 모습','Human Touch for Developers — a yellow fingertip touching an open palm')
@@ -38,7 +38,7 @@ function make(key,page){
   const prev=key==='meeting'?'week-7':path[pos-1]
   const next=key==='meeting'?'week-8':local(key)==='guide'?prefix+'start':
     key.startsWith('coach/')?'coach':pos<0?prefix+'guide':path[pos+1]
-  const label=k=>key==='meeting' && k==='week-8'?'8장 실습 마무리':weeks.includes(local(k))?t(local(k).slice(5)+'장','Chapter '+local(k).slice(5)):names[k]||pages[k]?.title
+  const label=k=>key==='meeting' && k==='week-8'?'8장 실습 마무리':weeks.includes(local(k))?t(local(k).slice(5)+'장','Chapter '+local(k).slice(5)):local(k)==='preface'?t(names.preface,'Preface'):names[k]||pages[k]?.title
   const time=n?'<div class="time">'+go('guide',t('모임 진행 예시','Sample session'),t('#진행자-시간표','#session-plan'))+'</div>':''
   const tools=[go('guide',t('장별 안내','Study guide')),go('worksheets',t('워크시트','Worksheet')),
     e?go('picks','Feature choices'):link('worksheets','취향 노트','#취향-노트'),
@@ -91,7 +91,7 @@ function make(key,page){
   <header><a class="brand" href="${url(prefix)}" lang="en" aria-label="${brand}"><img width="36" height="36" alt="" src="${root}assets/mark.svg?v=${revision}">Human Touch</a>
   <nav>${go('',book,'#course')}${go('',t('공부 방법','How to study'),'#study')}<a class="language" href="${other(key)}" lang="${t('en','ko')}">${t('English','한국어')}</a></nav></header>
   ${reader||home(e,pages,revision)}
-  <footer><a href="${git}">${brand} ↗</a><div>${page?'<a href="'+git+'/blob/main/'+file+'">'+t('원고','Source')+'</a> · ':''}${link('license','CC BY 4.0')} · ${t('외부 인용 제외','Quotations excluded')} · <a href="${root}assets/notices.txt">${t('서체와 제작 정보','Credits')}</a></div></footer>
+  <footer><nav aria-label="${t('학습 자료','Study resources')}">${go('start',t('첫 10분','First ten minutes'))}${tools.join('')}</nav><div class="colophon"><a href="${git}" lang="en">${brand} ↗</a><div>${page?'<a href="'+git+'/blob/main/'+file+'">'+t('원고','Source')+'</a> · ':''}${link('license','CC BY 4.0')} · ${t('외부 인용 제외','Quotations excluded')} · <a href="${root}assets/notices.txt">${t('서체와 제작 정보','Credits')}</a></div></div></footer>
   </body></html>`
   const dir='docs/'+key
   mkdirSync(dir,{recursive:true})

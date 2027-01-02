@@ -35,11 +35,16 @@ weeks.forEach((key,i)=>{
   breaks['english.md']['Chapter '+(i+1)]='en/'+key
 })
 
+// GitHub shows a banner where the web edition already has its own header. Put the plain title back.
+const titles={'README.md':'# human-touch-for-developers','english.md':'# Human Touch for Developers'}
+export const manuscript=(file,source)=>titles[file]
+  ? source.replace(/<!-- github-header -->[\s\S]*?<!-- \/github-header -->/,titles[file]) : source
+
 // Preserve the source order and GitHub's per-file heading IDs across page boundaries.
 export function split(file,source) {
   let key=files[file]
   const parts={[key]:''}
-  for(const line of source.replace(/^---\n[\s\S]*?\n---\n/,'').split('\n')){
+  for(const line of manuscript(file,source).replace(/^---\n[\s\S]*?\n---\n/,'').split('\n')){
     const title = line.match(/^#{2,3} (.+)$/)?.[1]
     if (Object.hasOwn(breaks[file]||{},title)) key=breaks[file][title]
     parts[key]=(parts[key]||'')+line+'\n'
