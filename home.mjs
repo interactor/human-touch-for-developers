@@ -1,20 +1,20 @@
 import {link,root,plain,weeks,url} from './course.mjs'
 
-export const preface=['오후에 떠올린 아이디어를 저녁에 직접 써 볼 수 있다면, 한참 뒤에나 할 줄 알았던 고민도 그날 저녁에 시작됩니다. 이대로 내보낼까. 한 번 더 고칠까. 애초에 이걸 만드는 게 맞았을까.',
-  'Later you’ll decide what an assistant can do with your list and when it should wait for you.']
+export const preface=['점심 먹다 떠올린 기능을 저녁에 벌써 써 봅니다. 그러자 고민이 시작됩니다. 이대로 내보낼까? 한 번 더 고칠까? 애초에 이걸 만드는 게 맞았을까?',
+  'You have an idea over lunch. By dinner you’ve got a working version. Ship it? Give it another pass? Should you be building it at all?']
 
 export function home(e,pages,revision){
   const t=(ko,en)=>e?en:ko
   const prefix=e?'en/':''
   const go=(k,label,hash)=>link(prefix+k,label,hash)
   const questions = e ? [
-    ['Show the question','Who else is in the room?','The host saved a minute. A guest has just seen a question someone meant to ask in private. How could the author change the audience?'],
-    ['Ask before showing it','Who sees that prompt?','The host sees a prompt on the projector. Even the title gives away the subject. What could you ask without giving it away?'],
-    ['Wait until I ask','How will I know it’s there?','The screen stays blank. A colleague has to raise a difficult subject all over again. Where might the host find a private reminder?']
+    ['Show the question','Who else is in the room?','The host found it quickly. Did the person who wrote it want today’s guest to see it too? How could they choose who sees it?'],
+    ['Ask before showing it','Who sees that prompt?','“Open the performance review question?” appears on the wall. The prompt itself gives away the subject. Where could the assistant ask in private?'],
+    ['Wait until I ask','How will I know it’s there?','The screen stays blank. The colleague who raised a difficult subject last time puts up a hand again. Where might the host find a private reminder?']
   ]:[
     ['지난 질문을 바로 띄운다','오늘 회의에는 누가 와 있나요?','진행자는 질문을 찾는 시간을 아꼈습니다. 그런데 질문을 쓴 사람은 오늘 처음 온 손님에게도 그 말을 들려주고 싶었을까요? 공개할 사람을 다시 고를 수 있게 해 볼까요?'],
-    ['띄워도 될지 먼저 묻는다','그 질문은 누구에게 보이나요?','빔프로젝터에 “지난번 인사 평가 질문을 열까요?”가 떴습니다. 허락을 구하는 문장에 벌써 내용이 담겼네요. 어디서, 어떤 말로 물으면 좋을까요?'],
-    ['내가 찾을 때까지 기다린다','남겨 둔 질문이 있다는 걸 어떻게 알까요?','화면에는 아무것도 뜨지 않았습니다. 어렵게 말을 꺼냈던 동료는 오늘도 같은 이야기를 해야 합니다. 진행자만 알아볼 수 있는 신호를 어디에 둘까요?']
+    ['띄워도 될지 먼저 묻는다','그 확인 창은 누구 눈에 보이나요?','회의실 벽에 “지난번 인사 평가 질문을 열까요?”가 떴습니다. 허락을 구하는 문장에 벌써 내용이 담겼네요. 어디서, 어떤 말로 물으면 좋을까요?'],
+    ['내가 찾을 때까지 기다린다','남겨 둔 질문이 있다는 걸 어떻게 알까요?','화면에는 아무것도 뜨지 않았습니다. 지난번에 어렵게 말을 꺼낸 동료가 또 손을 듭니다. 진행자만 알아볼 수 있는 신호를 어디에 둘까요?']
   ]
   // The opening scene comes from the manuscript, so the home page and the first lesson ask the same thing.
   const lesson=pages[prefix+'start'].md.split(/\n{2,}/)
@@ -27,7 +27,7 @@ export function home(e,pages,revision){
    <img class="touch" width="1080" height="1080" fetchpriority="high" src="${root}assets/touch.webp?v=${revision}" alt="${t('노란 손의 검지가 펼친 손바닥에 살짝 닿습니다.','A yellow fingertip gently touches an open palm.')}">
    <div class="intro">
    <p class="opening"><span>${t('우리는 오랫동안 컴퓨터를 이해하는 법을 배웠습니다.','We have spent years learning how computers work.')}</span> <span>${t('그 컴퓨터를 쓰는 사람은 얼마나 이해하고 있을까요?','How well do we know the people using them?')}</span></p>
-   <p>${t('일상의 선택을 따라가며 제품에 무엇을 남길지 정합니다.','Follow everyday decisions into the products you build.')}</p>
+   <p>${t('동생에게 보낼 답장 한 줄에서 시작해, 둘이 쓸 메모 앱의 첫 화면을 그려 봅니다.','Start with a text to your sister. Then design the first screen of a notes app you’d use together.')}</p>
    <div class="actions"><a class="primary" href="${url(prefix+'start')}">${t('첫 수업 시작하기','Start the first lesson')}</a><a href="#course">${t('목차 보기','Browse chapters')}</a></div>
    </div>
   </section>
@@ -35,20 +35,20 @@ export function home(e,pages,revision){
     <p>${plain(lesson[at-1])}</p>
     <blockquote class="said">${plain(lesson[at].slice(2))}</blockquote>
     <form class="reply" autocomplete="off" hidden><textarea spellcheck="false" rows="2" maxlength="120" aria-label="${t('동생에게 보낼 답장','Your reply to your sister')}" placeholder="${t('뭐라고 답할까요?','What would you say?')}"></textarea><button>${t('답장 쓰기','Write reply')}</button></form>
-    <div class="after" tabindex="-1" hidden><p><strong>${t('동생은 왜 물었을까요?','Why might she be asking?')}</strong> ${t('답장은 저장되지 않습니다. 종이에 옮겨 적고 이어 가세요.','Your reply isn’t saved. Copy it onto paper and keep going.')}</p>${go('start',t('첫 수업에서 이어 쓰기 →','Continue in the first lesson →'))}</div>
+    <div class="after" tabindex="-1" hidden><p><strong>${t('동생은 왜 물었을까요?','Why might she be asking?')}</strong> ${t('답장은 저장되지 않습니다. 방금 쓴 말 그대로 이어 가세요.','Your reply isn’t saved. Keep what you wrote in mind.')}</p>${go('start',t('동생의 다음 문자 읽기 →','Read her next text →'))}</div>
   </section>
   <section class="spread band" id="course">
     <div><h2>${t('어떤 판단이 달라질까요?','What might you reconsider?')}</h2>
-    <p>${t('한 장면을 읽고, 사람이 한 일을 관찰합니다. 먼저 내 판단을 적고 작은 실험을 해 보세요. 동료와 서로의 근거를 비평하거나 내 답을 직접 반박합니다.','Read a scene. Observe what someone did. Write down your judgment and run a small experiment. Critique each other’s evidence or challenge your own answer.')}</p>
+    <p>${t('결제를 눌렀는데 화면이 멈췄습니다. 한 번 더 누를까요? 카페 직원은 무슨 말로 손님을 안심시킬 수 있을까요? 내 답을 먼저 골라 보고, 혼자 또는 동료와 종이에 화면을 그려 시험합니다.','You tap Pay and the app freezes. Tap again? What could the barista tell you for sure? Pick your answer and try the screen on paper, alone or with a friend.')}</p>
     <p>${t('어디서 멈췄는지 기억나지 않으면 마지막으로 고른 답부터 찾아보세요.','Lost your place? Find the last choice you made and pick up there.')}</p>
     ${go('guide',t('준비물과 모임 진행안','Preparation and facilitation'),t('#진행자-시간표',''))}</div>
     <div class="list">${weeks.map((k,i)=>`<a href="${url(prefix+k)}"><span>${i+1}</span><strong data-week="${prefix+k}">${plain(pages[prefix+k].title)}</strong></a>`).join('')}</div>
   </section>
   <section class="scene spread" id="try">
-    <div><h2 class="said">${t('“지난번 것으로 드릴까요?”','“The usual?”')}</h2>
+    <div><h2 class="said">${t('“늘 드시던 걸로요?”','“The usual?”')}</h2>
     <p class="folio">${t('10장','Chapter 10')}</p>
-     <p>${t('점심시간, 단골 식당에 줄이 길어요. 주인이 내게만 들리게 묻습니다. 메뉴판을 다시 볼 필요도 없고, 나를 기억해 줘서 기분이 좋습니다.','There’s a line at your favorite lunch counter. The cook leans in so only you can hear. You don’t have to scan the menu. It feels good to be remembered.')}</p>
-     <p>${t('오후 회의에서 노트북을 프로젝터에 연결합니다. AI 비서도 지난번 일을 기억해요. 미뤄 둔 질문이 하나 있습니다. 오늘은 외부 손님도 와 있어요.','That afternoon you connect your laptop to a projector. Your AI assistant remembers, too. There’s a question left over from the last meeting. Today you have guests.')}</p>
+     <p>${t('단골 식당에서 내 차례가 됐는데 메뉴판이 보이지 않습니다. 사장님이 나한테만 들리게 묻습니다. 고개를 끄덕이니 주문표가 주방으로 넘어갑니다.','It’s your turn at the lunch counter and you can’t find the menu. The owner leans in so only you can hear. One nod and your order’s in the kitchen.')}</p>
+     <p>${t('오후 회의를 진행하려고 노트북을 프로젝터에 연결합니다. AI 비서가 지난번에 미뤄 둔 질문을 찾았습니다. 오늘 처음 온 손님도 화면을 보고 있습니다.','That afternoon you plug in the projector to lead a meeting. Your assistant finds a question you put off last time. A first-time guest is watching the screen.')}</p>
     </div>
     <div>
      <h3>${t('비서가 어떻게 하면 좋을까요?','What should the assistant do?')}</h3>

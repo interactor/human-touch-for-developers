@@ -52,11 +52,23 @@ for(const key of ['','en/',...Object.keys(pages)]){
     const start=docs.get(url(key+'start'))||parseHTML(read(key+'start/index.html')).document
     assert.equal(d.querySelector('.thread .said').textContent,start.querySelector('article .said').textContent.trim())
     assert(d.querySelector('.reply').hasAttribute('hidden') && d.querySelector('.after').hasAttribute('hidden'))
+    const story=key?'en/week-1/#chapter-1':'theatre/'
+    assert.equal(d.querySelector('.after a').getAttribute('href'),url(key+'start'))
+    const reveal=start.querySelector('article details')
+    assert.match(reveal.textContent,key?/cleaners/:/세탁소/)
+    assert.match(start.querySelector('article a[href="'+root+story+'"]').parentNode.textContent,key?/A few days later/:/며칠 뒤/)
+    const copy=start.querySelector('article').cloneNode(true)
+    copy.querySelector('details').remove()
+    assert.doesNotMatch(copy.textContent,/세탁소|cleaners/)
     const quote=preface[key?1:0]
     assert(Object.values(sources).some(source=>source.includes(quote)),quote)
     continue
   }
   const article=d.querySelector('article')
+  if(key==='closing'||key==='en/closing'){
+    const cue=key==='closing'?'잠깐만요':'Who did I just ask to wait'
+    assert.equal(article.textContent.split(cue).length,2,key)
+  }
   const toc=d.querySelector('.toc')
   assert.equal(toc.hasAttribute('hidden'),!toc.querySelector('a'),key)
   assert.equal(pages[key].md.split('<details>').length,pages[key].md.split('</details>').length,key)
