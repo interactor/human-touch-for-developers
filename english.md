@@ -1,11 +1,14 @@
 <!-- github-header -->
 <a name="human-touch-for-developers"></a>
 <h1 align="center">
-  <img src="assets/human-touch.png" width="600" alt="Human Touch for Developers — A yellow fingertip touches an open palm">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/human-touch-dark.png">
+    <img src="assets/human-touch.png" width="600" alt="Human Touch for Developers — A yellow fingertip touches an open palm">
+  </picture>
 </h1>
 
 <p align="center">
-  <a href="https://interactor.github.io/human-touch-for-developers/en/start/"><strong>Start the first lesson</strong></a> ·
+  <a href="https://interactor.github.io/human-touch-for-developers/en/start/"><strong>First lesson</strong></a> ·
   <a href="https://interactor.github.io/human-touch-for-developers/en/#course">Chapters</a> ·
   <a href="README.md">한국어</a>
 </p>

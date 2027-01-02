@@ -1,7 +1,10 @@
 <!-- github-header -->
 <a name="human-touch-for-developers"></a>
 <h1 align="center">
-  <img src="assets/human-touch.png" width="600" alt="Human Touch for Developers — 노란 검지가 펼친 손바닥에 닿습니다">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/human-touch-dark.png">
+    <img src="assets/human-touch.png" width="600" alt="Human Touch for Developers — 노란 검지가 펼친 손바닥에 닿습니다">
+  </picture>
 </h1>
 
 <p align="center">
