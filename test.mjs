@@ -75,13 +75,14 @@ for(const key of ['','en/',...Object.keys(pages)]){
     assert.equal(d.querySelector('.after a').getAttribute('href'),url(key+'start'))
     const reveal=start.querySelector('article details')
     // The reason for asking and the head count stay folded until the reader has answered.
-    const reason=key?/Jimin|book for three/:/지민|예약|세 명/
+    const reason=key?/Jimin|book|three of you|for three|dinner plans/:/지민|예약|세 명|셋이|저녁을 먹기로/
     assert.match(reveal.textContent,reason)
     // Each likely reply has to lead somewhere before the story moves on.
     for(const reply of key?['“Nothing much”','“Why?”','“I have plans,”','“I’ll sit this one out.']:['“별거 없어”','“왜?”','“약속 있어”','“이번엔 쉴래.']) assert(reveal.textContent.includes(reply),reply)
-    assert.match(start.querySelector('article a[href="'+root+story+'"]').parentNode.textContent,key?/the next month/:/다음 달/)
-    const before=start.querySelector('article').textContent.split(reveal.textContent)[0]
-    assert.doesNotMatch(before,reason)
+    assert.match(start.querySelector('article a[href="'+root+story+'"]').parentNode.textContent,key?/a month later/:/한 달쯤/)
+    const closed=start.querySelector('article').cloneNode(true)
+    closed.querySelector('details').remove()
+    assert.doesNotMatch(closed.textContent,reason)
     for(const copy of [d.querySelector('.thread').textContent,d.querySelector('.hero').textContent]) assert.doesNotMatch(copy,reason)
     const quote=preface[key?1:0]
     assert(Object.values(sources).some(source=>source.includes(quote)),quote)

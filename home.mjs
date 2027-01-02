@@ -27,7 +27,7 @@ export function home(e,pages,revision){
    <img class="touch" width="1080" height="1080" fetchpriority="high" src="${root}assets/touch.webp?v=${revision}" alt="${t('노란 손의 검지가 펼친 손바닥에 살짝 닿습니다.','A yellow fingertip gently touches an open palm.')}">
    <div class="intro">
    <p class="opening"><span>${t('우리는 오랫동안 컴퓨터를 이해하는 법을 배웠습니다.','We have spent years learning how computers work.')}</span> <span>${t('그 컴퓨터를 쓰는 사람은 얼마나 이해하고 있을까요?','How well do we know the people using them?')}</span></p>
-   <p>${t('친구에게 보낼 답장 한 줄에서 시작해, 셋이 쓰는 단톡방의 첫 화면을 정해 봅니다.','Start with a text to a friend. Then decide what a group chat for three should show first.')}</p>
+   <p>${t('친구에게 보낼 답장 한 줄에서 시작해, 친구들과 쓰는 단톡방의 첫 화면을 정해 봅니다.','Start with a text to a friend. Then decide what your group chat should show first.')}</p>
    <div class="actions"><a class="primary" href="${url(prefix+'start')}">${t('첫 수업 시작하기','Start the first lesson')}</a><a href="#course">${t('목차 보기','Browse chapters')}</a></div>
    </div>
   </section>
