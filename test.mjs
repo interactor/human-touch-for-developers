@@ -18,6 +18,19 @@ for(const purpose of ['any','maskable']){
 const read=f=>readFileSync('docs/'+f,'utf8')
 const text=el=>el.textContent.replaceAll('**','').replace(/\s+/gu,'')
 const book=html=>parseHTML('<html><body>'+html+'</body></html>').document.body
+// Contrived story turns dropped on 2027-01-02, each checked only where that story is told.
+// Match the old turn, never an everyday word. Milk, a receipt or a clock tower is fine in another scene.
+const dropped=[
+  [/^(en\/)?(start|preface)?$/,/오늘 마트 들러|나도 이제 나가|I’m heading out too/],
+  [/^(theatre|week-1|worksheets|modules)$/,/우유를? 몇 팩|모임에 들고 갈|(?:또 ‘우유’가|‘우유’가 두 번)/],
+  [/^en\/week-1$/,/for the potluck|the milk was going to two places/],
+  [/^(en\/)?week-2$/,/저번에 몇 팩|붙여 둔 영수증 사진|the milk carton a shake|receipt photo you saved/],
+  [/^(en\/)?week-3$/,/아, 시계탑|내가 보낸 거였네|I sent you that one/],
+  [/^(en\/)?week-5$/,/TV 마이크부터 껐|마이크가 꺼져 있습니다|mute the TV microphone|Microphone off\./],
+  [/^(en\/)?week-6$/,/김밥 봉지를 치|봉지가 왜 남았|why that bag is still there/],
+  [/^(meeting|(en\/)?week-8)$/,/길 안내를 맡은 사람을 바꿔|change who leads the walk/],
+  [/^(worksheets|(en\/)?week-1[12])$/,/‘투입’이라고|딱 두 글자가 보입니다|receipt says “Book deposited/]
+]
 let links=0,anchors=0,notes=0,folds=0,ext=new Set()
 for(const key of ['','en/',...Object.keys(pages)]){
   const {document:d}=parseHTML(read(key+'/index.html'))
@@ -26,8 +39,7 @@ for(const key of ['','en/',...Object.keys(pages)]){
   const copy=[d.title,d.body.textContent,d.querySelector('meta[name="description"]').getAttribute('content'),
     ...[...d.querySelectorAll('[aria-label]')].map(el=>el.getAttribute('aria-label'))].join(' ')
   assert.doesNotMatch(copy,/첫 장문|각장 번호|장의의|주차|12주|이번 주|수업을 위해 지|교안에서 만든 장면|가상 예시|창작 예시|\b(?:12|twelve)[ -]weeks?\b|\bweeks? \d+|each week|weekly (?:sheet|route)|fictional (?:day|example)|are fictional/i,key)
-  // Scene details the 2027-01-02 rewrite dropped. Korean resources linked from English pages are covered too.
-  assert.doesNotMatch(copy,/우유|몇 팩|모임에 들고|김밥 봉지|시계탑|‘투입’|영수증 사진|오늘 마트 들러|길 안내를 맡은|\b(?:milk|potluck|clock tower|who leads the walk)\b|book deposited/i,key)
+  for(const [where,story] of dropped) if(where.test(key)) assert.doesNotMatch(copy,story,key)
   const brand=d.querySelector('header .brand')
   assert.equal(brand.getAttribute('aria-label'),'Human Touch for Developers',key)
   assert.equal(brand.getAttribute('href'),url(key.startsWith('en/')?'en/':''),key)
