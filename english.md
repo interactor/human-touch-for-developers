@@ -53,7 +53,7 @@ Horowitz was describing candidates for a sales job. How would you find out why Y
 
 </details>
 
-It’s a Saturday the next month, and this time the three of you have dinner plans. [You’re on the subway, opening the group chat.](#chapter-1)
+It’s a Saturday about a month later. [You’re on the subway, opening a group chat.](#chapter-1)
 
 ## Reading guide
 
@@ -108,7 +108,7 @@ If your chapter numbers already match, retain your earlier work. Count each firs
 
 **They read it. Nobody answered.**
 
-You’re having dinner with Yujin and Jimin this Saturday. The table’s booked for seven and you just missed a train. You open the group chat and send two messages.
+You’re having dinner with Yujin and Jimin this Saturday. The table’s booked for seven and you just missed a train. You check your arrival time on a map, then open the group chat and send two messages.
 
 > Jimin · I’m here. They put us on the second floor.<br>
 > Me · I’ll be about 10 minutes late.<br>
@@ -170,11 +170,11 @@ If you chose the right one, you might want to add a “Got it” button next to 
 
 Treat my first answer as a suggestion and I have something to check. If they opened the chat, does that mean they took in what I said? A quick choice can be right. Staring at the spot where the number was won’t show me what’s happening at the restaurant.
 
-Before I wrote that I’d be late, I’d switched to the map to see when I’d get there. Ten minutes late, and what did Jimin say? Holding information in mind while using it takes **working memory**. The demands on it are called **cognitive load**. In their review of learning, Sweller and colleagues qualify the limits on capacity and duration. [Human Cognitive Architecture Used in 1998, ¶¶2, 4](week-1.md#주-6)
+When I opened the chat, the arrival time I’d just looked up was gone from the screen. Ten past seven, so tell them ten minutes late. Holding information in mind while using it takes **working memory**. The demands on it are called **cognitive load**. In their review of learning, Sweller and colleagues qualify the limits on capacity and duration. [Human Cognitive Architecture Used in 1998, ¶¶2, 4](week-1.md#주-6)
 
 > “these limits effectively applied only to novel, not familiar information” — [Sweller et al. (2019)](week-1.md#주-6), [Cognitive Architecture and Instructional Design: 20 Years Later](https://link.springer.com/article/10.1007/s10648-019-09465-5), Human Cognitive Architecture Used in 1998, ¶2
 
-On my way home I don’t have to count the stops. At a restaurant I’ve never been to, I can lose track of the floor I just read about. If I could check my arrival time with Jimin’s message still on screen, would I have to come back to the chat as often? That’s something I can test. Someone who never goes back might still be repeating “second floor, second floor” under their breath. [Counting return trips alone can’t tell us the mental effort involved.](week-1.md#주-6)
+On my way home I have a pretty good idea when I’ll get there. Heading somewhere new, I can lose the time I just looked up. If my arrival time stayed on screen while I typed, would I have to go back to the map as often? That’s something I can test. Someone who never goes back might still be repeating “ten minutes, ten minutes” under their breath. [Counting return trips alone can’t tell us the mental effort involved.](week-1.md#주-6)
 
 The message you can tap and the reply field are parts of the **interface**. When you say you’ll be late, watch the number disappear and decide not to call after all, you can trace the **interaction** from your goal through the response to what you do next. [Definitions and sources](reading-list.md#tv가-듣고-답할-때)
 
