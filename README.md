@@ -1,4 +1,18 @@
-# human-touch-for-developers
+<!-- github-header -->
+<a name="human-touch-for-developers"></a>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/human-touch-dark.png">
+    <img src="assets/human-touch.png" width="600" alt="Human Touch for Developers — 노란 검지가 펼친 손바닥에 닿습니다">
+  </picture>
+</h1>
+
+<p align="center">
+  <a href="https://interactor.github.io/human-touch-for-developers/start/"><strong>첫 수업 시작하기</strong></a> ·
+  <a href="https://interactor.github.io/human-touch-for-developers/#course">목차</a> ·
+  <a href="english.md">English</a>
+</p>
+<!-- /github-header -->
 
 우리는 오랫동안 컴퓨터를 이해하는 법을 배웠습니다.
 
