@@ -41,7 +41,7 @@ You haven’t decided yet.
 <details>
 <summary>Once you’ve written your reply and question, read what comes in before you hit Send</summary>
 
-> I’m heading out too. If you’re going, I’ll hit the cleaners first. They close at eight.
+> I’m heading out now. If you’re going, I’ll hit the cleaners first. They close at eight.
 
 **3 minutes.** Your sister’s about to leave. Where will she go when your reply comes in? Will “Yes” send her to the cleaners? After “Not today,” she may have to pick one errand or the other. If you asked “Why?” she’s just told you, and now she’s waiting for your answer. Add anything she still needs to know.
 
@@ -346,7 +346,7 @@ Choose a method. A tap log can count recorded presses, observation can reveal an
 
 #### A silent remote
 
-You’re babysitting your niece overnight and she’s finally asleep. You settle into the sofa, put on headphones and mute the TV microphone. You press Search on the remote. The screen says, “Microphone off. Say Help for other ways to search.” One word. Exactly what you’re trying to avoid. Which episode did you watch last night? How can you choose, stop a wrong episode and check your correction without speaking? Try again without sight or sound, one at a time. What must you know and control?
+You’re babysitting your niece overnight and she’s finally asleep. You settle into the sofa, put on headphones and turn on the TV. You press Search on the remote. The screen says, “Say a title. For other ways to search, say Help.” One word. Exactly what you’re trying to avoid. Which episode did you watch last night? How can you choose, stop a wrong episode and check your correction without speaking? Try again without sight or sound, one at a time. What must you know and control?
 
 <details>
 <summary>Look for a dead end</summary>
