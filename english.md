@@ -133,11 +133,9 @@ She put both cartons in the fridge and turned around.
 
 “Did you get toothpaste?”
 
-Toothpaste was third on the list. Neither of us had bought any.
+Toothpaste was third on the list. I’d been thinking about the eggs and forgot it. She figured I’d get it.
 
-Last week it was toilet paper, the other way around. It sat on the list for three days. We both saw it. I thought she’d get it and she thought I would.
-
-If you skipped the eggs, tonight worked out fine. Would it have worked the week we needed toilet paper? **When you saw “eggs” still on the list, what did you think it told you?** That nobody had bought them yet? That your sister would?
+If you skipped the eggs, tonight worked out fine. Your sister had them. Nobody had the toothpaste. **When you saw “eggs” still on the list, what did you think it told you?** That nobody had bought them yet? That your sister would?
 
 Now you get to decide what the app shows first. You have a basket in one hand and room for three rows on your phone.
 
@@ -588,7 +586,9 @@ That afternoon I’m running a meeting. I plug in the projector and open my note
 <details>
 <summary>After deciding who should see what</summary>
 
-I liked that the owner remembered. Then I noticed what the owner hadn’t said. “The usual” doesn’t name a dish. My teammate still doesn’t know what I eat there. I’d like the host to recognize where we left off and decide who gets to see the question and when. Even if an advertiser offered to pay for automatic previews, I’d turn them down.
+I liked that the owner remembered. Then I noticed what the owner hadn’t said. “The usual” doesn’t name a dish. My teammate still doesn’t know what I eat there. In a meeting, I’d like only the host to recognize where we left off, then decide who gets to see the question and when.
+
+A team that meets with the same people every week might want something else. If last week’s question were already up when the screen came on, nobody would have to wait while the host looked for it. The whole team might pay for that. But one week a client joins them, like today. Will the host remember to turn the setting off that morning? I wouldn’t sell it, even to a team that’s ready to pay. I’d have the question waiting on the host’s own device and put it on the big screen only when the host chooses to share.
 
 - **Name and opening.** “Next Page.” Show “One pending question · View privately” without the text. Let the host end screen sharing first.
 - **Voice and features.** “Share now?” Separate preview from projection. Declining keeps the question.
@@ -603,7 +603,7 @@ What if the owner had asked, “Extra large again?” Did I like being recognize
 
 **Brand 10 of 12.** Start with one place you know. If you have nine earlier encounters, compare them now. Complete this comparison with your own experiences before finishing the course.
 
-Give two encounters the same verb. If you like being recognized, when might a customer prefer a fresh start? Choose a person and occasion, what they should be able to do, how you hope they will feel, a value to protect and something you would refuse even if it sold well.
+Give two encounters the same verb. If you like being recognized, when might a customer prefer a fresh start? Choose a person and occasion, what they should be able to do, how you hope they will feel, a value to protect and something you would refuse even if it sold well. Who would ask for it, and what would it make easier for them?
 
 For your one sentence, consider what someone might use instead, alone or with a teammate. Draft the question “How did you find your earlier questions in the last meeting?” Allow for no such occasion. One possible answer is “I searched the chat for “schedule” and got so many hits I just asked the person next to me.” Write who benefits from what difference over that alternative.<sup>[7](reading-list.md#주-7-대안과-가치)</sup>
 
