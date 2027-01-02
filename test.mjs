@@ -22,13 +22,14 @@ const book=html=>parseHTML('<html><body>'+html+'</body></html>').document.body
 // Match the old turn, never an everyday word. Milk, a receipt or a clock tower is fine in another scene.
 const dropped=[
   [/^(en\/)?(start|preface)?$/,/오늘 마트 들러|나도 이제 나가|I’m heading out too/],
-  [/^(theatre|week-1|worksheets|modules)$/,/우유를? 몇 팩|모임에 들고 갈|(?:또 ‘우유’가|‘우유’가 두 번)/],
-  [/^en\/week-1$/,/for the potluck|the milk was going to two places/],
+  [/^(theatre|week-1|worksheets|modules)$/,/지난주 휴지는 반대|우유를? 몇 팩|모임에 들고 갈|(?:또 ‘우유’가|‘우유’가 두 번)/],
+  [/^en\/week-1$/,/Last week it was toilet paper|for the potluck|the milk was going to two places/],
   [/^(en\/)?week-2$/,/저번에 몇 팩|붙여 둔 영수증 사진|the milk carton a shake|receipt photo you saved/],
   [/^(en\/)?week-3$/,/아, 시계탑|내가 보낸 거였네|I sent you that one/],
   [/^(en\/)?week-5$/,/TV 마이크부터 껐|마이크가 꺼져 있습니다|mute the TV microphone|Microphone off\./],
   [/^(en\/)?week-6$/,/김밥 봉지를 치|봉지가 왜 남았|why that bag is still there/],
   [/^(meeting|(en\/)?week-8)$/,/길 안내를 맡은 사람을 바꿔|change who leads the walk/],
+  [/^(journal|(en\/)?week-10)$/,/광고비를 받더라도|광고 수익이 생겨도|an advertiser offered to pay/],
   [/^(worksheets|(en\/)?week-1[12])$/,/‘투입’이라고|딱 두 글자가 보입니다|receipt says “Book deposited/]
 ]
 let links=0,anchors=0,notes=0,folds=0,ext=new Set()
