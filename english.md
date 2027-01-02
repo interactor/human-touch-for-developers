@@ -16,7 +16,7 @@
 
 We have spent years learning how computers work. How much time have we spent understanding the people using them?
 
-Your sister texts, “Going to the store today?” Your reply could change her route home. Later you’ll decide what an assistant can do with your list and when it should wait for you.
+Your sister texts, “Are you going to the store today?” Your reply could change her route home. Later you’ll decide what an assistant can do with your list and when it should wait for you.
 
 You have an idea over lunch. By dinner you’ve got a working version. Ship it? Give it another pass? Should you be building it at all?
 
@@ -30,9 +30,9 @@ In the [official interview](https://sequoiacap.com/podcast/ben-horowitz-on-what-
 
 You’re packing up to leave work when your sister texts. You live together, share a grocery list and usually leave the shopping to whoever gets off work first.
 
-> Going to the store today?
+> Are you going to the store today?
 
-You’d been thinking of stopping at the store near home.
+You haven’t decided yet.
 
 **2 minutes.** What would you text back? If you already typed a reply on the home page, use that one.
 
@@ -41,11 +41,11 @@ You’d been thinking of stopping at the store near home.
 <details>
 <summary>Once you’ve written your reply and question, read what comes in before you hit Send</summary>
 
-> I’m heading out too. If you’re going, I’ll swing by the cleaners.
+> I’m heading out too. If you’re going, I’ll hit the cleaners first. They close at eight.
 
-**3 minutes.** Your sister’s about to leave. Can she tell which way to go from your reply? Add anything she still needs to know.
+**3 minutes.** Your sister’s about to leave. Where will she go when your reply comes in? Will “Yes” send her to the cleaners? After “Not today,” she may have to pick one errand or the other. If you asked “Why?” she’s just told you, and now she’s waiting for your answer. Add anything she still needs to know.
 
-**2 minutes.** Read “I was thinking about it” and “Yep, I’ve got the shopping covered” out loud. Which would send you straight to the cleaners? What did she actually say, and what did you fill in?
+**2 minutes.** Read “Yeah, I was thinking about it” and “Yep, I’ve got the shopping covered” out loud. Which would send you straight to the cleaners? If you can’t go, try “Not today” next to “Not today. I’ll do it tomorrow.” What did she actually say, and what did you fill in?
 
 Horowitz was describing candidates for a sales job. How would you find out why your sister was asking?
 
@@ -53,7 +53,7 @@ Horowitz was describing candidates for a sales job. How would you find out why y
 
 </details>
 
-A few days later, it’s your turn to shop. [This time you have a question for her.](#chapter-1)
+A few days later, you’re on your way home. Neither of you has said who’s doing the shopping. [You stop at the store and open the list.](#chapter-1)
 
 ## Reading guide
 
@@ -106,88 +106,94 @@ If your chapter numbers already match, retain your earlier work. Count each firs
 
 <a name="week-1"></a>
 
-**How many cartons of milk?**
+**Should you pick up eggs?**
 
-You reach for the milk at the store near home, then check your shopping list. Milk is right at the top. Below the bread, there it is again.
+You’ve stopped at the store near home to grab something for dinner. While you’re there, you open the shopping list you share with your sister. Eggs are at the top. You added them this morning after you ate the last one, and nothing’s changed since.
 
-**One carton or two?**
+Your sister’s probably on her way home by now too. Nobody’s said who’s shopping today.
 
-You and your sister live together. You both add things to the same list as you run out. Today you said you’d do the shopping on your way home.
+**Do you buy the eggs?**
 
-What would you do before putting anything in your basket? Write down why. If you’d check with your sister first, write the text you’d send.
+Grab some, skip them or ask first. Write down what you’d do and why. If you’d ask your sister, write the text you’d send.
 
 <details>
-<summary>Once you’ve decided, rewind to breakfast</summary>
+<summary>Once you’ve decided, head home for the evening</summary>
 
-That morning I tipped the carton over my coffee and got maybe three drops. I rinsed it, glanced at the clock, typed “milk” and ran out the door.
+I texted “Want me to get eggs?” and hung around the egg shelf for a minute. No reply. I took a carton to the checkout.
 
-Back in the dairy aisle, I notice my sister’s name on the newer entry and call her.
+When I got home, my sister was unpacking groceries on the kitchen table. There was a carton of eggs.
 
-“Hey, I put milk on the list because I used the last of it. Did you need some for something else?”
+“Oh. I got some too.”
 
-“No, I just saw we were out. One’s fine.”
+“They were still on the list.”
 
-As I put the carton in my basket, I remember last Saturday. I’d added milk first that day too, so I figured we’d doubled up. When I got home with one carton, my sister took it from me at the door and started putting on her shoes.
+“My hands were full. I couldn’t cross them off. I only just saw your text.”
 
-“Wait, this one’s for the potluck tonight. Where’s ours?”
+She put both cartons in the fridge and turned around.
 
-I put my shoes back on, too.
+“Did you get toothpaste?”
 
-Same names, same order. Today we both noticed we were out. On Saturday the milk was going to two places. **When did I know one would do today? When I saw her name or when I heard her answer?**
+Toothpaste was third on the list. Neither of us had bought any.
 
-Now you get to decide what the notes app shows first. You have a basket in one hand and room for three rows on your phone.
+Last week it was toilet paper, the other way around. It sat on the list for three days. We both saw it. I thought she’d get it and she thought I would.
 
-| Separate | Grouped |
+If you skipped the eggs, tonight worked out fine. Would it have worked the week we needed toilet paper? **When you saw “eggs” still on the list, what did you think it told you?** That nobody had bought them yet? That your sister would?
+
+Now you get to decide what the app shows first. You have a basket in one hand and room for three rows on your phone.
+
+| Just the items | Who did what |
 |---|---|
-| 18:05 Sister · Milk | Milk · 2 notes ▸ |
-| 13:10 Me · Bread | 13:10 Me · Bread |
-| 08:10 Me · Milk | 07:50 Sister · Toothpaste |
+| Eggs | Eggs · Not marked as bought |
+| Bread | 18:50 Sister · Opened the list |
+| Toothpaste | 08:10 Me · Added |
 
-On the left, scroll for “07:50 Sister · Toothpaste.” On the right, tap Milk to see her 18:05 entry and mine from 08:10. Both designs keep every note.
+On the left, you can take in all three items at once. Tap one to see who added it and when. On the right, you can see what’s happened with the eggs, but you have to scroll for the bread and toothpaste.
 
-Which screen would keep you from walking right past the toothpaste? Which one would you want if you were checking whether you’d remembered to add milk this morning before you called your sister?
+Which screen would keep you from forgetting the toothpaste? Which one would you want if you were wondering whether your sister had already bought the eggs?
 
 **Pick the first screen.** Predict your first move and name one thing you still won’t know.
 
 </details>
 
 <details>
-<summary>After choosing a screen, look in the basket</summary>
+<summary>After choosing a screen, go back to the egg shelf</summary>
 
-I chose the right one. I didn’t want to make another trip for toothpaste. But imagine I’d written “Milk 2.” I counted notes. Someone shopping might come home with two cartons. I wrote “2 notes” instead. Will that help? I don’t know yet.
+I chose the left one. We’ll get through the extra eggs. That night I was squeezing the last of the toothpaste out of the tube. Still, I keep looking at “18:50 Sister · Opened the list.” Would I have taken that to mean she was at the store? She could have been checking what we’d run out of. And is she okay with me seeing every time she opens the list?
 
-On the left, I could let you ask “What’s it for?” right on your sister’s entry. Until she replies, you could stare at those two lines all day and still not tell Saturday from today.
+If you chose the right one, you might want to add an “I’ll get it” button next to the eggs. My sister had her hands too full to cross them off. Would she have tapped that? On a day when nothing’s marked, does it mean nobody bought them or nobody tapped?
 
-“Two entries, two cartons” and “We always double up, one will do” can both spring to mind. Kahneman gives intuition and deliberate scrutiny the roles of two characters, System 1 and System 2. They’re fictional characters, not regions of the brain. [Chapter 1, Two Systems and Useful Fictions](week-1.md#주-8)
+“It’s on the list, so nobody’s bought it” and “Somebody will pick it up” can both spring to mind. Kahneman gives intuition and deliberate scrutiny the roles of two characters, System 1 and System 2. They’re fictional characters, not regions of the brain. [Chapter 1, Two Systems and Useful Fictions](week-1.md#주-8)
 
 > “System 1 continuously generates suggestions for System 2” — [Daniel Kahneman (2011)](week-1.md#주-8), [Thinking, Fast and Slow](https://us.macmillan.com/books/9780374275631/thinkingfastandslow/), 1st ed., ch. 1, Plot Synopsis, ¶1
 
-Treat my first answer as a suggestion and I have something to check. What makes me think today is like Saturday? A quick choice can be right. Standing in the aisle longer won’t tell me my sister’s plans.
+Treat my first answer as a suggestion and I have something to check. If it’s still on the list, does that mean nobody’s bought it? A quick choice can be right. Standing by the eggs longer won’t show me what’s in my sister’s basket.
 
-Suppose you text instead of calling. Close the list to write a message. Who wrote what, and when? Holding information in mind while using it takes **working memory**. The demands on it are called **cognitive load**. In their review of learning, Sweller and colleagues qualify the limits on capacity and duration. [Human Cognitive Architecture Used in 1998, ¶¶2, 4](week-1.md#주-6)
+To text her, I closed the list. Eggs and what else? Holding information in mind while using it takes **working memory**. The demands on it are called **cognitive load**. In their review of learning, Sweller and colleagues qualify the limits on capacity and duration. [Human Cognitive Architecture Used in 1998, ¶¶2, 4](week-1.md#주-6)
 
 > “these limits effectively applied only to novel, not familiar information” — [Sweller et al. (2019)](week-1.md#주-6), [Cognitive Architecture and Instructional Design: 20 Years Later](https://link.springer.com/article/10.1007/s10648-019-09465-5), Human Cognitive Architecture Used in 1998, ¶2
 
-I could find the milk with my eyes closed. I’ve already forgotten the time on her note. Would keeping it visible while we text save me a trip back to the list? That’s something I can test. Someone who never goes back might still be repeating the time under their breath. [Counting return trips alone can’t tell us the mental effort involved.](week-1.md#주-6)
+I could find the eggs in this store with my eyes closed. I’ve already lost the third item on today’s list. Would keeping the list on screen while we text save me a trip back to it? That’s something I can test. Someone who never goes back might still be repeating the items under their breath. [Counting return trips alone can’t tell us the mental effort involved.](week-1.md#주-6)
 
-The note you can tap and the reply field are parts of the **interface**. When you tap a note, read a reply and put a carton back, you can trace the **interaction** from your goal through the response to what you do next. [Definitions and sources](reading-list.md#tv가-듣고-답할-때)
+The row you can tap and the reply field are parts of the **interface**. When you tap a row, read a reply and put the eggs back, you can trace the **interaction** from your goal through the response to what you do next. [Definitions and sources](reading-list.md#tv가-듣고-답할-때)
 
-I’d let shoppers expand “2 notes” and ask right there. If people keep opening the group just to see the names, I’d try separate rows again. What would change your mind?
+On the left screen, I’d let shoppers tap “Eggs” and ask right there with the list still showing. If people keep tapping just to see who did what, I’d go back to the right one. What would change your mind?
 
-At checkout I send my sister a photo. A carton of milk, a loaf of bread, a tube of toothpaste.
+The next day my sister texted first.
 
-“You saw the toothpaste!”
+“At the store. I’ll get the toothpaste.”
+
+I never opened the list that day. If the two of you text like this, what’s left for your screen to help with?
 
 </details>
 
 #### Try your screen on paper
 
-Keep the screen you chose in the story. Point to where you’d look as you pass the toothpaste. Now find your sister’s entry to ask her a question. What made you pause? What did you need to remember? Compare with a partner or flip the paper and try the other screen alone.
+Keep the screen you chose in the story. Before you head to the checkout, check whether you’ve missed anything. Where does your finger go? Now find out whether your sister’s already bought the eggs. What made you pause? What did you need to remember? Compare with a partner or flip the paper and try the other screen alone.
 
 <details>
 <summary>Compare after trying both errands</summary>
 
-I could see her name at once on the left and the toothpaste on the right. But what if she replies “Just get the usual”? Would I want to see who wrote the note or how much we bought last time? I know where I pointed. Difficulty remembering is one possible explanation.
+I could see the toothpaste on the left and the time my sister opened the list on the right. But what if she replies “Just get the usual”? Where would I look up which eggs we bought last time? I know where I pointed. Difficulty remembering is one possible explanation.
 
 </details>
 
@@ -198,7 +204,7 @@ Keep that decision and your [three feature picks](#what-would-you-keep) with rea
 <details>
 <summary>Optional · When else might you want to check before choosing?</summary>
 
-**“Play what I watched yesterday.”** You speak to your TV with a guest in the room. You stopped two videos yesterday. Draw the next moment before comparing paths.
+**“Play what I watched yesterday.”** You’re on the sofa with a friend who’s over for the weekend, talking to the TV. You stopped two videos yesterday. Draw the next moment before comparing paths.
 
 </details>
 
@@ -207,7 +213,7 @@ Keep that decision and your [three feature picks](#what-would-you-keep) with rea
 
 On the left, draw the microphone, spoken feedback, list and stop key. These are parts of the **user interface**, the means of getting information and controlling the system. On the right, trace the **interaction** through those same parts. Start with the viewer’s goal, follow the request and the response, then show what the viewer makes of it and does next. [ISO 9241-115:2024 §§3.5.1, 3.5.3, 3.5.5 and Dix et al., chapter 3, slide handout p. 5](reading-list.md#tv가-듣고-답할-때).
 
-Try immediate playback, a wrong opening tune, “Stop” and a return to the list without losing your place. Or offer titles first and let the viewer choose. What could a guest see? What does asking every time cost when only one video qualifies? Apply the same trace to tapping a note. [Choi et al. (2013), HCI Korea, pp. 47–50, abstract](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02100298) report task models tested with a Wizard of Oz prototype and identify when dialogue arises and three response approaches. We do not infer the specific approaches or outcomes.
+Try immediate playback, a wrong opening tune, “Stop” and a return to the list without losing your place. Or offer titles first and let the viewer choose. What could your friend see? What does asking every time cost when only one video qualifies? Apply the same trace to tapping a note. [Choi et al. (2013), HCI Korea, pp. 47–50, abstract](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE02100298) report task models tested with a Wizard of Oz prototype and identify when dialogue arises and three response approaches. We do not infer the specific approaches or outcomes.
 
 What if you have the remote but can only stop playback by speaking? In [Chapter 5](#a-silent-remote) we take voice away.
 
@@ -219,14 +225,14 @@ What if you have the remote but can only stop playback by speaking? In [Chapter 
 
 **Would you pay ₩4,000 a month for the 30 days you had for free?**
 
-It’s Saturday morning. On her way out to buy groceries, your sister gives the milk carton a shake. “We’re out already? How many did we get last time?” You pull up the receipt photo you saved with the shopping list. It’s from a week ago Friday, eight days ago.
+It’s Saturday morning and there’s no hot water. The boiler’s flashing the same code as last week. “What did the repair guy say to do if it happened again?” your sister asks with a towel around her hair. You find the note you wrote that day. “Same code again means a new part. Call right away.” His number’s underneath. You wrote it a week ago Friday, eight days ago.
 
-When you close the photo, the app asks you to pick a plan. Until now you’ve had 30 days of storage for free. Starting tomorrow, new notes last seven days for free or 30 days for ₩4,000 a month. You can export them before they expire on either plan. Nothing happens to the photo you just opened. **Which plan would you pick? What’s the most you’d pay per month?** Write it down without buying anything.
+You hang up and close the note. The app asks you to pick a plan. Until now you’ve had 30 days of storage for free. Starting tomorrow, new notes last seven days for free or 30 days for ₩4,000 a month. You can export them before they expire on either plan. Nothing happens to the note you just opened. **Which plan would you pick? What’s the most you’d pay per month?** Write it down without buying anything.
 
 <details>
 <summary>Compare after writing</summary>
 
-“Seven days? We couldn’t have looked that up today.” I’m about to tap the paid plan when my sister points to the kitchen calendar. “Let’s stick the receipt up there. When was the last time we even looked at one?” Who’s going to remember to do that?
+“Seven days? We’d have lost that by now.” I’m about to tap the paid plan when my sister takes a magnet off the fridge. “Let’s just stick his number on the boiler. Have you ever gone back to any other note from last week?” Would I rather pay than remember to do that every time?
 
 Make two cards. Change just the headline, “Keep 23 extra days” or “Lose 23 days on the free plan.” Or change just a random comparison number before estimating (₩2,000 or ₩8,000, clearly not a previous price), or only the starting plan with no existing notes or switching costs. Give each willing reader one random version. Alone, use the second to challenge your first choice. Cover the card. Can you state the next bill and deletion date?
 
@@ -234,7 +240,7 @@ Make two cards. Change just the headline, “Keep 23 extra days” or “Lose 23
 
 </details>
 
-If someone chooses free expecting the photo on day eight, what would you make clearer? Would you let an assistant infer consent to renew? Revisit your ceiling after trying an export. Leave effects unknown until you have evidence. Next, what else escaped your notice?
+If someone chooses free expecting the note on day eight, what would you make clearer? Would you let an assistant infer consent to renew? Revisit your ceiling after trying an export. Leave effects unknown until you have evidence. Next, what else escaped your notice?
 
 Keep one pair of cards with a reason you might change your mind. Use sample prices only. Who pays in time to export their notes? Keep refusal and cancellation accessible. Save the cards for Chapter 9. **Brand 2 of 12.** With similar quality and features, what would make you choose this one?
 
@@ -244,16 +250,16 @@ Keep one pair of cards with a reason you might change your mind. Use sample pric
 
 **What else was beside the box?**
 
-You step off the train and your phone rings before you even clear the platform. “I’m outside the station. Where did we say we’d meet?” You say, “Hang on, I wrote it down.” Two notes have the title “Meeting point.” You wrote one yesterday. She sent the other a week ago. **With her still on the line, which one do you open first? Why?**
+You step off the train and your phone rings before you even clear the platform. “I’m here. Where are you?” “Almost there,” you say. Then it hits you that you can’t remember where you’re meeting. You keep your friend on the line and open your notes. Two are called “Seoul Station.” You wrote the top one yesterday and the other a week ago. **Which one do you open first? Why?**
 
 <details>
 <summary>Open the notes after choosing</summary>
 
-Yesterday I wrote “Same place.” The next note says “By the clock tower at Seoul Station.” Just as I tap it, my friend says, “Oh, the clock tower! I sent you that one.” Did she look for her name? I’d have to ask, “How did you find it just now?”
+Yesterday’s note says “Moved to 1. Same place.” The older one says “12:00, outside the bakery, Seoul Station.” If you opened yesterday’s first, was it because it was newer or because it was on top? In a list that always puts the newest first, one tap can’t tell you.
 
 </details>
 
-“Which exit is that? I’ll look it up.” She hangs up. Where would your finger go first on each of the four search pages below if you wanted to type “Seoul Station”? Predict a first touch for each. You don’t need to visit the sites.
+“Outside the bakery, right? Be there in a sec.” You hang up, start walking and realize you don’t know which way the bakery is. You open a search page to find a station map. Where would your finger go first on each of the four search pages below if you wanted to type “Seoul Station”? Predict a first touch for each. You don’t need to visit the sites.
 
 | Home | Prediction | First touch | Later recollection |
 |---|---|---|---|
@@ -287,12 +293,12 @@ Separate prediction, first action and later recollection for each home. Mark mis
 
 **Would you open the same invitation from a friend?**
 
-You’re kicking off your shoes after Sunday’s group walk when a friend sends an invitation to try a shared notes app. “Can you put that trail you mentioned in here? We’re picking a walk for next month.” **Would you open the link tonight?** Now set the personal message aside. Compare two identical invitations, one from your friend and one from the app team. Which would you send? Who would ask for an invite, post a route or come back tomorrow?
+You’re kicking off your shoes after Sunday’s group walk when a friend sends an invitation to try a shared notes app. “Can you put that trail you mentioned in here? It’ll just get buried in the group chat.” **Would you open the link tonight?** Now set the personal message aside. Compare two identical invitations, one from your friend and one from the app team. Which would you send? Who would ask for an invite, post a route or come back tomorrow?
 
 <details>
 <summary>Compare after writing</summary>
 
-I open the link, type the name of the riverside trail and delete it. What if they ask me to lead? I always miss the turn under the bridge. Meanwhile someone else posts a route. “I’d rather not do this one alone. Anybody up for it?” If we add a list of popular routes, how will we tell whether the sender made a difference?
+I open the link, type the name of the riverside trail and delete it. If they pick it, I’ll have to lead. I always miss the turn under the bridge. Meanwhile someone else posts a route. “I’d rather not do this one alone. Anybody up for it?” If we add a list of popular routes, how will we tell whether the sender made a difference?
 
 [Naver ended its trending query service on February 25, 2021](reading-list.md#검색-순위와-초대). The operator discussed changing information choices. Reporting described manipulation controversies. Neither establishes a single motive or cause. A contemporary Whale review describes extra friend codes. A planner remembers strong interest in a community. That impression cannot measure adoption.
 
@@ -325,12 +331,12 @@ Did your prediction concern a response or a test score?
 
 **Did a second tap mean the first one failed?**
 
-You’re waiting for the bus together after a walk. Your friend tilts the phone your way. “Let’s meet by the river next time.” Your friend taps Save, glances at your tiny photo beside it and taps Save again. “Did you get it?” Your phone is quiet. **Would you block the second tap?** What do you think your friend expected? For the paper test choose this scene or [the silent TV](#a-silent-remote).
+You’re waiting for the bus together after a walk. “Let me write down the next one before I forget.” In that shared notes app, your friend types “Second Saturday, 10 am, by the river” and taps Save. A glance at your phone. Another tap on Save. “Is it showing up on yours?” It isn’t. **Would you block the second tap?** What do you think your friend expected? For the paper test choose this scene or [the silent TV](#a-silent-remote).
 
 <details>
 <summary>Compare after writing</summary>
 
-“Why’d you tap it again?” “Your picture came up. I thought you’d get a copy.” Now you know what your friend was waiting for. Do you know whether the first save failed? A slip could be a finger landing on the wrong button. What you can do, what suggests you can do it and what happens after you tap are three separate things.
+All I saw was Save, a glance at my phone, then Save again. “Why’d you tap it again?” “Your picture’s right next to the button. I thought it’d go to you too.” Now you know what your friend was waiting for. Do you know whether the first save failed? A slip could be a finger landing on the wrong button. What you can do, what suggests you can do it and what happens after you tap are three separate things.
 
 > “I call any physically perceivable cue a signifier” — [Don Norman (2008)](reading-list.md#주-1-사용성-점검), [Signifiers, not affordances](https://jnd.org/signifiers-not-affordances/), definition before the Signifiers, Not Affordances subheading
 
@@ -340,7 +346,7 @@ Choose a method. A tap log can count recorded presses, observation can reveal an
 
 #### A silent remote
 
-The child beside you has finally fallen asleep. You settle into the sofa, put on headphones and mute the TV microphone. You’re looking for help on the remote when the screen says, “Say Help for other ways to watch.” One word. Exactly what you’re trying to avoid. Which episode did you watch last night? How can you choose, stop a wrong episode and check your correction without speaking? Try again without sight or sound, one at a time. What must you know and control?
+You’re babysitting your niece overnight and she’s finally asleep. You settle into the sofa, put on headphones and mute the TV microphone. You press Search on the remote. The screen says, “Microphone off. Say Help for other ways to search.” One word. Exactly what you’re trying to avoid. Which episode did you watch last night? How can you choose, stop a wrong episode and check your correction without speaking? Try again without sight or sound, one at a time. What must you know and control?
 
 <details>
 <summary>Look for a dead end</summary>
@@ -373,12 +379,12 @@ Would you still block the action? Mark the step you can’t explain until you as
 
 Keep a trace separate from interpretation, including how to check and correct the result on an alternative route. If you chose Save, ask a consenting reader to make a note available to a friend or use the trace above. Bring the uncertain moment to Chapter 6. **Brand 5 of 12.** What cue was there when your hand moved or hesitated?
 
-**Optional. Try this screen in place of your own.** Go back to the milk entries. Now the names only appear when you open a note. You see “18:05 Milk” and “08:10 Milk.” You want to reply to your sister’s entry. Sketch one change. In your decision, name the visible cue, a possible error and the first note you expect them to open. What would change your mind?
+**Optional. Try this screen in place of your own.** Someone added coffee to the shopping list. Beans or pods? You’d ask whoever wrote it, but the names only appear when you open an entry. You see “18:05 Coffee” and “08:10 Detergent.” Sketch one change that would tell you who to ask without opening anything. In your decision, name the visible cue, a possible error and the first move you expect. What would change your mind?
 
 <details>
 <summary>Compare after sketching</summary>
 
-Restore “Sister” beside 18:05 and “Me” beside 08:10. If someone still opens both, ask about the last time they did this. Perhaps they wanted to compare comments. Can they identify the author without remembering the time?
+Put “Sister” beside 18:05 and “Me” beside 08:10. If someone still opens the coffee entry first, ask about the last time they did this. Perhaps they wanted to see if she’d added a comment. Can they identify the author without having to remember?
 
 > “Let people recognize information in the interface” — [Jakob Nielsen (1994, reviewed 2024)](reading-list.md#주-1-사용성-점검), [10 Usability Heuristics for User Interface Design](https://www.nngroup.com/articles/ten-usability-heuristics/), heuristic 6, first tip
 
@@ -392,7 +398,7 @@ A tap alone does not measure mental load.
 
 **Why ask about incoming orders?**
 
-You reach for a bag on the counter at the lunch shop. “Oh, that’s someone else’s. I’ll roll yours now.” The owner knows you’re building an ordering app. She pulls it up on her phone. “Do delivery orders come through here too?” You’ve seen orders from delivery app A come through automatically. You haven’t checked cancellations or other services. **What would you tell her while you wait for your gimbap?** Has she said why that bag is still there?
+You’re waiting for gimbap to go. The tablet for delivery app A goes off on the counter. The owner stops rolling, pulls off her plastic gloves and accepts the order. She tears off the ticket, hands it to the cook and reaches for new gloves. She knows you’re building an ordering app for small restaurants. “That app of yours, would delivery orders come through there too?” You’ve seen orders from delivery app A come through automatically. You haven’t checked cancellations or other services. **What would you tell her while you wait?** If you already have a hunch about why she’s asking, did she say it or did you see something and fill in the rest?
 
 #### The Question Behind the Question
 
@@ -403,14 +409,14 @@ Keep the part of your reply you know. Flag unknowns and write three possible rea
 <details>
 <summary>Read the customer’s reply after drafting</summary>
 
-“We rolled the same order twice yesterday. It was cancelled on A, but it was still up on the kitchen screen.” Rank your explanations again. What moved up or stayed put, and why? Decide before you read on.
+“We threw out two rolls yesterday. The customer had cancelled, but we didn’t find out until they were made.” Rank your explanations again. What moved up or stayed put, and why? Decide before you read on.
 
 </details>
 
 <details>
 <summary>Compare after updating your hypotheses</summary>
 
-**Compare.** “Orders from A show up here. I’ll have to check what happens with cancellations and the other apps.” Maybe she’s tired of retyping orders, missing cancellations or trying to make the sales totals match. “Do you remember the last delivery order you got? What did you do when it came in?” leaves room for any of those stories. I’d look into missed cancellations first. I haven’t seen the kitchen screen myself. When did each screen change? What if both showed the cancellation but the cook was reading a paper ticket?
+**Compare.** “Orders from A show up here. I’ll have to check what happens with cancellations and the other apps.” Maybe she’s tired of taking her gloves on and off, missing cancellations or trying to make the sales totals match. “Do you remember the last delivery order you got? What did you do when it came in?” leaves room for any of those stories. I’d look into missed cancellations first. I haven’t watched the kitchen at work. When did the cancellation reach the tablet? What if it was already there and the cook was going by the paper ticket?
 
 When answers turn vague, Fitzpatrick suggests steering the conversation back to a particular kind of detail.
 
@@ -423,9 +429,9 @@ Which words in your question take the customer back to that day?
 <details>
 <summary>Check the next day after revising your question</summary>
 
-The next day, the owner has her back to the screen, reading a paper ticket. Is that what happened the day they made the order twice? Separate what you saw today from what she told you yesterday. What could rule out your explanation?
+You stop by at lunch the next day. The cook has his back to the tablet and is rolling gimbap from a paper ticket. Is that what happened the day they threw out two rolls? Separate what you saw today from what she told you yesterday. What could rule out your explanation?
 
-If she saw the cancellation before cooking and the paper ticket was issued later, investigate the handoff. What would a change of color on the screen fix?
+If the owner saw the cancellation before the cook started, look at how the news gets from the counter to the kitchen. What would a change of color on the screen fix?
 
 Fitzpatrick looks for a cost when assessing commitment.
 
@@ -437,7 +443,7 @@ Fitzpatrick looks for a cost when assessing commitment.
 
 **Optional.** Instead of the kitchen follow-up, draft a question for someone who never posted an invitation request. How did they first encounter a new browser? Sketch a private way to volunteer. Self-selection remains. Or ask why a customer left the queue. “Yesterday’s line was longer but they promised five minutes. Today I had a meeting and no estimate.” How could you test whether length alone mattered?
 
-Revisit your first reply. Keep only the owner’s words in the assistant’s summary and flag the next action to check. We still don’t know why the bag was there. In Chapter 9 we’ll check when the message arrived. First, what does the customer do when the reply never arrives?
+Revisit your first reply. Keep only the owner’s words in the assistant’s summary and flag the next action to check. She never said the gloves were a nuisance. In Chapter 9 we’ll check when the message arrived. First, what does the customer do when the reply never arrives?
 
 Separate what you heard from what you saw. Revise the question and one hypothesis. Check a second occasion and name a counterexample. One speaker cannot establish a pattern. What action would you interrupt next? **Brand 6 of 12.** What did you do last time? Which intention did you supply yourself?
 
@@ -452,14 +458,14 @@ Separate what you heard from what you saw. Revise the question and one hypothesi
 <details>
 <summary>Compare after writing</summary>
 
-You show the barista your phone. “Did my order go through?” The barista checks the rail. “Nothing on our list yet.” The line grows behind you. Is it safe to order at the counter? Both records fit what the barista said.
+You show the barista your phone. “Did my order go through?” The barista checks the order screen. “Hmm, nothing’s come through yet.” The line grows behind you. Is it safe to order at the counter? Both records fit what the barista said.
 
 | Check | A | B |
 |---|---|---|
 | Payment service | One approval, lost reply | Request confirmed absent, no approval |
 | Café | Acceptance unknown | No order confirmed |
 
-In A, look up the same order with the café. If it’s missing, someone needs to take charge and agree with the buyer on a reversal or a way to recover the order. In B, offer the option to pay again. An empty rail alone proves neither case. You want to check but there’s no way to look up the order. That’s a gulf of execution. You find it and all it says is “Processed.” Payment or order? That’s a gulf of evaluation.
+In A, look up the same order with the café. If it’s missing, someone needs to take charge and agree with the buyer on a reversal or a way to recover the order. In B, offer the option to pay again. Not seeing it on that screen proves neither case. You want to check but there’s no way to look up the order. That’s a gulf of execution. You find it and all it says is “Processed.” Payment or order? That’s a gulf of evaluation.
 
 Dix et al. (2004, 3rd ed., [chapter 3 slides, p. 4](https://www.hcibook.com/e3-docs/slides/notes-pdf/e3-chap-03-3up.pdf#page=4)) distinguish the gulf of execution (turning an intention into action) from evaluation (reading the result). Check visibility, recovery, task transfer and the work your shortcut creates for others. [Chapter 7 slides, p. 3](https://www.hcibook.com/e3-docs/slides/notes-pdf/e3-chap-07-3up.pdf#page=3) and [Korean notes on chapters 3, 4, 7 and 13](reading-list.md#상호작용).
 
@@ -477,9 +483,9 @@ Draw a recovery path and assign the handoff. Whose work increases if the buyer s
 
 **Done. But are we finished?**
 
-It’s 2:10 on Saturday afternoon at the library. A friend wants to meet Minsu for half an hour today to plan next month’s walk. “One room left. If we book it and don’t show up, nobody else gets it.” Your friend switches from the booking page to the scheduling assistant. A green check. “Done.” **“So I can book the room, right?”** What would you ask your friend first?
+It’s 2:10 on Tuesday afternoon. Your coworker at the next desk swivels around. She’s asked the office scheduling assistant to set up half an hour tomorrow with Minsu from another team to get ready for a client presentation. “There’s only one room free at three. If I book it and we don’t use it, nobody else gets it.” She points to the assistant’s window. A green check. “Done.” **“So I can book the room, right?”** What would you ask her first?
 
-A says “Send Minsu an invitation for 3 pm.” B says “Agree on a time with Minsu and schedule a meeting.” Both meetings last 30 minutes today in Seoul. A permits one send. B permits booking only after agreement. Write two completion tests and name the person accountable.
+A says “Send Minsu an invitation for 3 pm tomorrow.” B says “Find a time tomorrow that works for Minsu and schedule a meeting.” Both meetings last 30 minutes in Seoul. A permits one send. B permits booking only after agreement. Write two completion tests and name the person accountable.
 
 <details>
 <summary>Compare after writing</summary>
@@ -492,17 +498,17 @@ Winograd’s human Conversation for Action separates request, promise, report an
 
 A coordinator promising to ask is no promise from Minsu. Refusal may close a request unfulfilled. A 3:30 counteroffer requires renewed agreement if the requester is only free until 3:30. Match both replies to the current time and duration before booking. If the time changes, reopen the agreement and have the coordinator check both responses against the new version. The coordinator reports the event ID. A 15-minute booking fails the test and reopens the work. Withdrawal can end the conversation while cleanup remains. Assign an owner for cancellation and notice. Let the attendee decline without disclosing why. Direct evidence can spare an extra confirmation click. Silence is no consent to attend. [Winograd, pp. 8–9](reading-list.md#주-8-요청과-약속) and [RFC 5546, sections 3.2.2, 3.2.3 and 3.2.7](https://www.rfc-editor.org/rfc/rfc5546.html#section-3.2.2) ([Korean notes](reading-list.md#일정-데이터)).
 
-Compare the walking group with a team meeting. A manager hears “I’ll try” as agreement. Could Minsu safely decline? Before recording anything, ask privately how to mark it and offer “undecided,” refusal or a counteroffer without a reason. If a coordinator already shared an incorrect acceptance, have them correct it to unconfirmed and notify recipients without revealing private circumstances. Apply any new answer only to its matching invitation.
+Now picture Minsu’s side. In front of the whole team, his manager asks if he can make it at three. “I’ll try,” he says. Would it mean the same in a private message to your coworker? Could he safely decline? Before recording anything, ask privately how to mark it and offer “undecided,” refusal or a counteroffer without a reason. If a coordinator already shared an incorrect acceptance, have them correct it to unconfirmed and notify recipients without revealing private circumstances. Apply any new answer only to its matching invitation.
 
 Roles and recovery rules in this case are our design choices. Our extension lets AI propose times and hands exceptions back to the human coordinator. A delayed acceptance for an earlier slot must not close the new request.
 
 </details>
 
-Now they’ve agreed on a time. Did they ask you to book a room? Did they agree to put the host’s private question on the wall?
+Now they’ve agreed on a time and the meeting’s about to start. Did anyone agree to put your coworker’s private question on the wall?
 
 #### I asked you to find it
 
-Your laptop is mirrored on the library meeting room wall. The last question reads “Should we change who leads the walk?”
+Your coworker’s laptop is mirrored on the meeting room wall. The last note she wrote to herself reads “Should we get someone else to present?” Minsu is the presenter. He’s sitting across from her.
 
 **First instruction.** “Find my last question when the meeting starts.”
 
@@ -530,7 +536,7 @@ Let people or external agents using an app with no AI look up current state and 
 
 </details>
 
-Return to your friend’s phone. I’d show dispatch and Minsu’s reply separately, then ask who should book. Which part of your first decision still holds? In the next chapter, a cancellation reaches a kitchen. Will it arrive in time?
+Go back to your coworker’s screen. I’d have the assistant show what was sent and what Minsu said separately. I’d tell her, “Has he said yes? Let’s check that first.” If she’s worried about losing the room, she could hold it until five and release it if there’s no reply. Who’d release it? Which part of your first decision still holds? In the next chapter, a cancellation reaches a kitchen. Will it arrive in time?
 
 Test both requests with an outdated reply or withdrawal. Keep actor, version, evidence, recovery and one risk under each. Rewrite one instruction and show a failing case. **Brand 8 of 12.** What did you take as a promise? What actually got done?
 
@@ -540,7 +546,7 @@ Test both requests with an outdated reply or withdrawal. Keep actor, version, ev
 
 **Which assumption could sink the plan?**
 
-“Stop! That roll was cancelled!” The cook stops slicing the gimbap. “This one? I’ve still got the ticket.” The owner at the counter knew. The cook just found out. What would you change to get the news there before the next roll is made? Try a screen change, a different paper ticket or a check before cooking.
+“Wait, they cancelled that one!” It’s the lunch rush at the gimbap shop. The owner’s looking at the tablet on the counter. The cook puts down the knife. “This one? I’ve got the ticket right here.” What would you change to get the news there before the next roll is made? Try a screen change, a different paper ticket or a check before cooking.
 
 Choose one case to test. For storage instead, try a new headline, a deletion date or a preview before saving. Both options allow export. Seven days free or thirty for ₩4,000 a month. Pick an outcome, the assumption most likely to undo your choice, a cheap check and a stop rule.
 
@@ -573,16 +579,16 @@ Keep three options, a risk card, the cheapest check and a result or pending date
 
 #### The usual?
 
-It’s my turn at the lunch counter. There’s a line behind me and the menu’s gone from its usual spot on the wall. The owner leans in. “The usual?” Only I can hear. I nod. Before I’ve even spotted the menu, my order’s in the kitchen.
+It’s lunchtime at the noodle place near the office. I’m in line with someone who joined our team this week. When it’s my turn, the owner recognizes me. “The usual?” “Please.” That’s my whole order. My new teammate is only now looking up at the menu.
 
-That afternoon I’m running a meeting. I plug in the projector and open my notes. The question we put off last time fills the wall. A guest who’s never been here before looks up.
+That afternoon I’m running a meeting. I plug in the projector and open my notes. The question we put off last time fills the wall. A client who’s here for the first time looks up.
 
 **How much of that welcome at lunch belongs in a notes app?** Draw the first screen and write what it says if the connection drops. If you picked an action for the assistant on the home page, start with that choice.
 
 <details>
 <summary>After deciding who should see what</summary>
 
-The owner remembered my order without announcing it to the line. I’d like the host to recognize where we left off and decide who gets to see the question and when. Even if an advertiser offered to pay for automatic previews, I’d turn them down.
+I liked that the owner remembered. Then I noticed what the owner hadn’t said. “The usual” doesn’t name a dish. My teammate still doesn’t know what I eat there. I’d like the host to recognize where we left off and decide who gets to see the question and when. Even if an advertiser offered to pay for automatic previews, I’d turn them down.
 
 - **Name and opening.** “Next Page.” Show “One pending question · View privately” without the text. Let the host end screen sharing first.
 - **Voice and features.** “Share now?” Separate preview from projection. Declining keeps the question.
@@ -593,7 +599,7 @@ My promise is “At the next meeting I can open the question privately first.”
 
 </details>
 
-Would I have liked the cook calling my order out to the whole queue? Maybe what I valued was a low voice. Should the assistant speak or leave a quiet mark on my device?
+What if the owner had asked, “Extra large again?” Did I like being recognized, or did I like that nobody else heard what I was having? Should the assistant speak or leave a quiet mark on my device?
 
 **Brand 10 of 12.** Start with one place you know. If you have nine earlier encounters, compare them now. Complete this comparison with your own experiences before finishing the course.
 
@@ -660,14 +666,14 @@ Record the date, reader, first choice, cue, prediction, observation or “unobse
 
 **Will it still work at the next meeting?**
 
-“Could we meet tomorrow instead? Same time?” My calendar’s clear. I’m about to type “Sure” when I remember the question I saved at our last meeting. Next Page promised “At the next meeting I can open the question privately first.” I opened it on my own the day I saved it. Today is day seven. Free notes expire tonight.
+“Could we meet tomorrow instead? Same time?” My calendar’s clear. I’m about to type “Sure” when another text comes in. “We ran out of time for something last week. Let’s start with that tomorrow.” The question we put off is in my notes app. Next Page promised “At the next meeting I can open the question privately first.” I opened it on my own the day I saved it. Today is day seven. Free notes expire tonight.
 
-Another text. “We’ll still have that question tomorrow, right?” **What would you say?** Tomorrow is day eight. Would you keep, revise or drop the promise? Why?
+**What would you do before you reply?** Tomorrow is day eight. Would you keep, revise or drop the promise? Why?
 
 <details>
 <summary>Compare after your decision</summary>
 
-“The time works for me, but the note expires tonight.” I’d drop the promise under these conditions. Why should the host pay because the meeting moved? I’d show the expiry date before saving and offer a private copy if the host wants one. That won’t bring back a deleted note. Suppose the host gets a warning on the evening of day six and saves a copy. Can they open it privately on day eight? I’d test that with the same question.
+I’d copy the question into my paper notebook, then reply, “Sounds good. Let’s start with that.” That takes care of what I told my colleague. What the app told me is another matter. Under these conditions I’d drop its promise. Why should the host have to copy a note by hand every time a meeting moves? I’d show the expiry date before saving and offer a private copy if the host wants one. That won’t bring back a deleted note. Suppose the host gets a warning on the evening of day six and saves a copy. Can they open it privately on day eight? I’d test that with the same question.
 
 </details>
 
@@ -679,7 +685,7 @@ Moving a paper clock tests a rule. Using your real folded note again counts as o
 
 **Brand 11 of 12.** What would you want to find unchanged on your next visit?
 
-What was missing from “I saved it”? Revisit your answer before taking the same question to a library book drop in the next chapter.
+What was missing from the app’s “Saved”? Look again at what you’d do before replying. In the next chapter, you’ve just returned a library book and your account still says you have it.
 
 Retest the exact Chapter 10 promise on the same task. Show both dated attempts, source and limits. Cover one piece of evidence. Does the strongest objection change your verdict? Keep, revise or drop the promise and apply the verdict to the actual screen or message. Save before and after, including a reason for any unchanged part. Test the revision separately. Bring your first choice to Chapter 12.
 
@@ -689,7 +695,7 @@ Retest the exact Chapter 10 promise on the same task. Show both dated attempts, 
 
 **If you choose the same thing, what changed?**
 
-You’ve hit your borrowing limit. You drop one book into the library return slot. Your bus is due at 2:10, ten minutes from now. The 2:00 receipt says “Book deposited.” Your sister hurries over from the shelves with a book. “Found it! Can we borrow this now?”
+It’s 2:00 on Saturday. While your sister looks for a book, you drop one of yours into the library return slot. She left her card at home, so you’re borrowing hers on your account today. But you were at your five-book limit. You check your account on your phone. “5 of 5 borrowed.” The bus home is due in ten minutes. Your sister comes back from the shelves. “Found it! Can we borrow this now?”
 
 #### Try a different field
 
@@ -698,7 +704,7 @@ You’ve hit your borrowing limit. You drop one book into the library return slo
 <details>
 <summary>After answering, open the 14:03 update</summary>
 
-Your account now shows one available loan. The receipt still says “Book deposited.” Revise or keep your answer. What remains unknown?
+You refresh your account. “4 of 5 borrowed.” Revise or keep your answer. What remains unknown?
 
 </details>
 
@@ -707,13 +713,13 @@ Your account now shows one available loan. The receipt still says “Book deposi
 
 On the first text to your sister and both library answers, independently underline the known limit, the evidence that would change the call and the next action. Compare one disagreement against the record, or repeat tomorrow alone.
 
-“Probably” became “I’ll get the groceries. Can you make it to the cleaners before they close?” At 14:00, “It just says I dropped it off. I’ll ask at the desk before the bus gets here.” At 14:03, “I’ve got room for one more. Let’s see if we can borrow that one.” The account tells me how many books I can borrow. It doesn’t tell me whether anyone inspected the return or whether this particular book can go home with us. Without the update I’d still be guessing about my limit.
+“Probably” became “I’ll get the groceries. Can you make it to the cleaners before they close?” At 14:00, “I just returned one but it still says five. I’ll ask at the desk before the bus gets here.” At 14:03, “I’ve got room for one more now. Let’s take it to the desk and see.” The account tells me I have room for one more. It doesn’t tell me whether this particular book can go home with us. Without the update I’d still be guessing about my limit.
 
 </details>
 
 What can a library assistant safely report? Read the [first text](#first-ten-minutes) again. Which way might your sister have walked after reading your reply? Would she take the book to the desk or put it back on the shelf now? Compare what she could count on you to do with what you still needed to check. Revisit your screen and features separately.
 
-Cover the original. Revisit the [shopping list](#chapter-1). Decide what to buy or ask. Then compare the two screens again before revealing the commentary and pick [three features](#what-would-you-keep) from the original list. Only then allow new options like pinning. If you missed Chapter 1, start now without inventing a past answer. Compare reasons against actual use. Which observation supported a choice you kept? Which condition would reverse it?
+Cover the original. Go back to the [shopping list](#chapter-1) in the store. The eggs you added this morning are still on it. Decide whether to buy them or what to ask. Then compare the two screens again before revealing the commentary and pick [three features](#what-would-you-keep) from the original list. Only then allow new options like pinning. If you missed Chapter 1, start now without inventing a past answer. Compare reasons against actual use. Which observation supported a choice you kept? Which condition would reverse it?
 
 **Brand 12 of 12.** With the last scene in view, which example challenges your description of your taste?
 
@@ -734,7 +740,7 @@ I liked voice capture for speed on day one. I kept a folded, dated cover and dro
 
 </details>
 
-Before the bus comes, how much can an assistant say from the receipt alone? Choose the last sentence you’d say to your sister.
+Before the bus comes, how much can an assistant say from that account screen alone? Choose the last sentence you’d say to your sister.
 
 Show three pairs of choices, the tested promise and the actual before and after. Present both decisions and your transfer test. Put your first assumption beside the words or scene that challenged it, the feature you changed or dropped and what remains unknown. Decide what to check next. Use the [final review](#final-review). Read the [closing chapter](#what-remains-when-the-computer-disappears) before the session. After presenting, return to the meeting from Chapter 11 and decide when the assistant should step back. Include it in your next check.
 
