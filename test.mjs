@@ -76,11 +76,19 @@ for(const file of Object.keys(files)){
   const contents=Object.values(pages).filter(p=>p.file===file).map(p=>text(docs.get(url(p.key)).querySelector('article'))).join('')
   assert.equal(contents,text(book(marked.parse(source))),file)
 }
-for(const file of ['README.md','english.md']){
+// The repository heading has an image and a legacy anchor, but no text heading.
+for(const [file,title] of [['README.md','human-touch-for-developers'],['english.md','Human Touch for Developers']]){
   const plain=manuscript(file,sources[file])
-  const title=plain.match(/^# .+$/m)[0]
-  const banner='<!-- github-header -->\n<p align="center"><img src="banner.png" alt="Banner"></p>\n\n'+title+'\n<!-- /github-header -->'
-  assert.deepEqual(split(file,plain.replace(title,banner)),split(file,plain),file)
+  const banner=`<!-- github-header -->
+<a name="human-touch-for-developers"></a>
+<h1><picture><img src="banner.png" alt="Human Touch for Developers"></picture></h1>
+<p align="center"><a href="README.md">한국어</a></p>
+<!-- /github-header -->`
+  assert.equal(plain.split('\n')[0],'# '+title,file)
+  assert.deepEqual(split(file,plain.replace('# '+title,banner)),split(file,plain),file)
+  const article=docs.get(url(files[file])).querySelector('article')
+  assert.equal(article.querySelector('h1#human-touch-for-developers')?.textContent,title,file)
+  assert.equal(article.querySelector('picture, img, p[align="center"]'),null,file)
 }
 function koreanStoryOrWeek(prefix,week){
   if(prefix && week==='week-1') return 'theatre'
